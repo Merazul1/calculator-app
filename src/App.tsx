@@ -25,6 +25,8 @@ const PercentageArticle = lazy(() => import('./components/calculators/Percentage
 const CompoundInterestCalculator = lazy(() => import('./components/calculators/CompoundInterestCalculator').then(m => ({ default: m.CompoundInterestCalculator })));
 const CompoundArticle = lazy(() => import('./components/calculators/CompoundArticle').then(m => ({ default: m.CompoundArticle })));
 const CompoundArticleEs = lazy(() => import('./components/calculators/CompoundArticleEs').then(m => ({ default: m.CompoundArticleEs })));
+const IndexFundsCalculatorEs = lazy(() => import('./components/calculators/IndexFundsCalculatorEs').then(m => ({ default: m.IndexFundsCalculatorEs })));
+const IndexFundsArticleEs = lazy(() => import('./components/calculators/IndexFundsArticleEs').then(m => ({ default: m.IndexFundsArticleEs })));
 const SalaryCalculator = lazy(() => import('./components/calculators/SalaryCalculator').then(m => ({ default: m.SalaryCalculator })));
 
 // Lazy-loaded Legal & trust pages
@@ -175,7 +177,7 @@ export default function App() {
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
         {/* Breadcrumb Navigation on Tool Pages */}
-        {isToolPage && (
+        {(isToolPage || currentPage === 'indexfunds') && (
           <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6 font-medium">
             <button
               onClick={() => handleNavigate('home')}
@@ -186,7 +188,9 @@ export default function App() {
             </button>
             <ChevronRight className="w-3.5 h-3.5 text-slate-300 dark:text-slate-600 rtl:rotate-180" />
             <span className="text-slate-900 dark:text-white font-semibold">
-              {t.tools[currentPage as ToolId].name}
+              {currentPage === 'indexfunds'
+                ? 'Calculadora de Fondos Indexados'
+                : t.tools[currentPage as ToolId].name}
             </span>
           </div>
         )}
@@ -239,6 +243,19 @@ export default function App() {
               )}
 
               {/* Bottom Ad Unit */}
+              <AdSlot currentLang={currentLang} format="in-article" />
+            </div>
+          </Suspense>
+        )}
+
+        {/* Dedicated Spanish Index Funds Calculator (/es/calculadora-fondos-indexados) */}
+        {currentPage === 'indexfunds' && (
+          <Suspense fallback={<LoadingSpinner />}>
+            <div className="space-y-8">
+              <AdSlot currentLang={currentLang} format="leaderboard" />
+              <IndexFundsCalculatorEs />
+              <AdSlot currentLang={currentLang} format="in-article" />
+              <IndexFundsArticleEs onNavigate={handleNavigate} />
               <AdSlot currentLang={currentLang} format="in-article" />
             </div>
           </Suspense>

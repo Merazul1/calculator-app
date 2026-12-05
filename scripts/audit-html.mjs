@@ -73,8 +73,9 @@ console.log('\n--- AUDITING MULTILINGUAL & HREFLANG INTEGRATION ---');
 const loanHtml = fs.readFileSync(path.resolve(distDir, 'loan.html'), 'utf-8');
 const esLoanHtml = fs.readFileSync(path.resolve(distDir, 'es/loan.html'), 'utf-8');
 const esCompoundHtml = fs.readFileSync(path.resolve(distDir, 'es/compound.html'), 'utf-8');
+const esIndexFundsHtml = fs.readFileSync(path.resolve(distDir, 'es/calculadora-fondos-indexados.html'), 'utf-8');
 
-for (const [slug, html] of [['es/loan', esLoanHtml], ['es/compound', esCompoundHtml]]) {
+for (const [slug, html] of [['es/loan', esLoanHtml], ['es/compound', esCompoundHtml], ['es/calculadora-fondos-indexados', esIndexFundsHtml]]) {
   const titleM = html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
   const descM = html.match(/<meta name="description" content="(.*?)"/i)?.[1] || '';
   const h1M = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/gi) || []).map(m => m.replace(/<[^>]+>/g, '').trim());

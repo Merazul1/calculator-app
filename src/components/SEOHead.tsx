@@ -62,7 +62,10 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
     let title = `${t.siteName} - ${t.tagline}`;
     let desc = 'Free online calculators for mortgage loans, car payments, live currency exchange, BMI (kg & cm), and annual to gross salary in 7 global languages.';
 
-    if (isTool) {
+    if (currentPage === 'indexfunds') {
+      title = 'Calculadora de Fondos Indexados | SmartCalcLab Español';
+      desc = 'Simula tus inversiones en fondos indexados (MSCI World, S&P 500) con interés compuesto, impacto real de comisiones TER e inflación año a año.';
+    } else if (isTool) {
       const tool = t.tools[currentPage as ToolId];
       title = `${tool.seo.title} | ${t.siteName}`;
       desc = tool.seo.metaDesc;
@@ -139,7 +142,74 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
       document.head.appendChild(schemaScript);
     }
 
-    if (isTool) {
+    if (currentPage === 'indexfunds') {
+      const indexSchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'SoftwareApplication',
+            'name': 'Calculadora de Fondos Indexados e Interés Compuesto',
+            'operatingSystem': 'All',
+            'applicationCategory': 'FinanceApplication',
+            'description': desc,
+            'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR' },
+          },
+          {
+            '@type': 'BreadcrumbList',
+            'itemListElement': [
+              { '@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': absUrl('es', 'home') },
+              { '@type': 'ListItem', 'position': 2, 'name': 'Calculadora de Fondos Indexados', 'item': canonicalUrl },
+            ],
+          },
+          {
+            '@type': 'FAQPage',
+            'mainEntity': [
+              {
+                '@type': 'Question',
+                'name': '¿Qué rentabilidad anual realista puedo usar para simular un fondo indexado?',
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Históricamente, índices globales como el MSCI World o el S&P 500 han promediado alrededor de un 7 % a 9 % anual nominal en periodos de 20 a 30 años, aunque con caídas temporales. Para planificar con margen de seguridad, prueba escenarios del 5 % al 7 % neto o descuenta un 2,5 % de inflación.',
+                },
+              },
+              {
+                '@type': 'Question',
+                'name': '¿Cuánto dinero me quita una comisión TER del 1,75 % frente a un 0,20 %?',
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Con 5.000 € iniciales y 300 €/mes al 8 % bruto, un fondo indexado con 0,20 % de TER alcanza 196.052 € en 20 años y 480.880 € en 30 años, frente a 160.188 € y 348.622 € en un fondo tradicional al 1,75 %: una diferencia de 35.864 € a 20 años y 132.258 € a 30 años.',
+                },
+              },
+              {
+                '@type': 'Question',
+                'name': '¿Conviene elegir fondos de acumulación o de distribución?',
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Para aprovechar el interés compuesto a largo plazo suele preferirse un fondo indexado de acumulación, porque reinvierte automáticamente los dividendos dentro del propio fondo sin tributar en cada cobro.',
+                },
+              },
+              {
+                '@type': 'Question',
+                'name': '¿Es mejor invertir todo de golpe o hacer aportaciones mensuales (DCA)?',
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Las aportaciones periódicas mensuales (DCA) encajan con el ahorro del sueldo mensual y compran más participaciones cuando el mercado baja y menos cuando sube.',
+                },
+              },
+              {
+                '@type': 'Question',
+                'name': '¿Cuál es la diferencia entre un fondo indexado y un ETF?',
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Los ETFs cotizan en bolsa en tiempo real durante la sesión, mientras que los fondos indexados tradicionales operan a valor liquidativo diario y en países como España permiten traspasos sin tributación inmediata.',
+                },
+              },
+            ],
+          },
+        ],
+      };
+      schemaScript.textContent = JSON.stringify(indexSchema);
+    } else if (isTool) {
       const tool = t.tools[currentPage as ToolId];
       const faqSchema = {
         '@context': 'https://schema.org',

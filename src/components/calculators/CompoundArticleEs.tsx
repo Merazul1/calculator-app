@@ -245,6 +245,10 @@ export const CompoundArticleEs: React.FC<ArticleEsProps> = ({ onNavigate }) => {
           </a>.
         </p>
         <div className="flex flex-wrap gap-3">
+          <NavLink lang="es" page="indexfunds" onNavigate={nav} className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 text-white border border-indigo-600 font-semibold hover:bg-indigo-700 transition-colors">
+            <Calculator className="w-4 h-4" />
+            <span>Calculadora de Fondos Indexados (TER + Inflación)</span>
+          </NavLink>
           <NavLink lang="es" page="loan" onNavigate={nav} className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-medium hover:border-indigo-500 transition-colors">
             <Calculator className="w-4 h-4 text-indigo-600" />
             <span>Calculadora de Préstamos y Amortización</span>

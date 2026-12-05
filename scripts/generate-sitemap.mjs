@@ -11,6 +11,7 @@ const guideSlugs = [...guidesSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => `gui
 
 const ENGLISH_ONLY = [
   'about', 'contact', 'privacy', 'terms', 'disclaimer', 'guides',
+  'es/calculadora-fondos-indexados',
   ...guideSlugs,
 ]
 

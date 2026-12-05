@@ -1291,7 +1291,7 @@ const MULTILINGUAL_PAGES = [
         </p>
 
         <p style="font-size: 0.85rem; color: #64748b;">
-          Contacto para sugerencias o correcciones: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>. Explora también la <a href="/es/loan" style="color: #2563eb;">Calculadora de Préstamos e Hipotecas</a> y la <a href="/es/salary" style="color: #2563eb;">Calculadora de Sueldo Neto</a>.
+          Contacto para sugerencias o correcciones: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>. Explora también nuestra <a href="/es/calculadora-fondos-indexados" style="color: #2563eb; font-weight: 700;">Calculadora de Fondos Indexados (TER + Inflación)</a>, la <a href="/es/loan" style="color: #2563eb;">Calculadora de Préstamos e Hipotecas</a> y la <a href="/es/salary" style="color: #2563eb;">Calculadora de Sueldo Neto</a>.
         </p>
       </section>
     `,
@@ -1721,17 +1721,199 @@ for (const lang of NON_EN) {
         <p style="font-size: 0.875rem; color: #475569;">${t.tools[k].shortDesc}</p>
       </div>`
   ).join('\n')
+  const extraEsCard = lang === 'es'
+    ? `\n      <div style="padding: 1.5rem; background: #ffffff; border: 1px solid #c7d2fe; border-radius: 1rem;">
+        <h3 style="font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem;"><a href="/es/calculadora-fondos-indexados" style="color: #4f46e5; text-decoration: none;">Calculadora de Fondos Indexados (TER + Inflación)</a></h3>
+        <p style="font-size: 0.875rem; color: #475569;">Simula MSCI World y S&amp;P 500 con aportaciones mensuales, comisiones anuales TER e inflación año por año.</p>
+      </div>`
+    : ''
   const homeHtml = `${langHeader(lang)}
       <main style="max-width: 1100px; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #1e293b;" dir="${DIRS[lang]}">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 1.5rem; line-height: 1.2;">${t.tagline}</h1>
         <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem;">${L.all}</h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-          ${cards}
+          ${cards}${extraEsCard}
         </div>
       </main>`
   html = replaceRoot(html, homeHtml)
   fs.writeFileSync(path.resolve(distDir, `${lang}.html`), html, 'utf-8')
   console.log(`[prerender] Rendered: /${lang}`)
+}
+
+// 6b. Dedicated Spanish Index Funds page: /es/calculadora-fondos-indexados
+{
+  const title = 'Calculadora de Fondos Indexados | SmartCalcLab Español'
+  const desc = 'Simula tus inversiones en fondos indexados (MSCI World, S&P 500) con interés compuesto, impacto real de comisiones TER e inflación año a año.'
+  const canon = 'https://smartcalclab.com/es/calculadora-fondos-indexados'
+  const h1 = 'Calculadora de Fondos Indexados e Interés Compuesto'
+  const faqs = [
+    {
+      q: '¿Qué rentabilidad anual realista puedo usar para simular un fondo indexado?',
+      a: 'Históricamente, índices globales como el MSCI World o el S&P 500 han promediado alrededor de un 7 % a 9 % anual nominal en periodos de 20 a 30 años, aunque con caídas temporales. Para planificar con margen de seguridad, prueba escenarios del 5 % al 7 % neto o descuenta un 2,5 % de inflación.'
+    },
+    {
+      q: '¿Cuánto dinero me quita una comisión TER del 1,75 % frente a un 0,20 %?',
+      a: 'Con 5.000 € iniciales y 300 €/mes al 8 % bruto, un fondo indexado con 0,20 % de TER alcanza 196.052 € en 20 años y 480.880 € en 30 años, frente a 160.188 € y 348.622 € en un fondo tradicional al 1,75 %: una diferencia de 35.864 € a 20 años y 132.258 € a 30 años.'
+    },
+    {
+      q: '¿Conviene elegir fondos de acumulación o de distribución?',
+      a: 'Para aprovechar el interés compuesto a largo plazo suele preferirse un fondo indexado de acumulación, porque reinvierte automáticamente los dividendos dentro del propio fondo sin tributar en cada cobro.'
+    },
+    {
+      q: '¿Es mejor invertir todo de golpe o hacer aportaciones mensuales (DCA)?',
+      a: 'Las aportaciones periódicas mensuales (DCA) encajan con el ahorro del sueldo mensual y compran más participaciones cuando el mercado baja y menos cuando sube.'
+    },
+    {
+      q: '¿Cuál es la diferencia entre un fondo indexado y un ETF?',
+      a: 'Los ETFs cotizan en bolsa en tiempo real durante la sesión, mientras que los fondos indexados tradicionales operan a valor liquidativo diario y en países como España permiten traspasos sin tributación inmediata.'
+    }
+  ]
+
+  let html = template
+  html = html.replace(/<html lang=".*?" dir=".*?">/, '<html lang="es" dir="ltr">')
+  html = html.replace(/<title>.*?<\/title>/, () => `<title>${attr(title)}</title>`)
+  html = html.replace(/<meta name="title" content=".*?" \/>/, () => `<meta name="title" content="${attr(title)}" />`)
+  html = html.replace(/<meta name="description" content=".*?" \/>/, () => `<meta name="description" content="${attr(desc)}" />`)
+  html = html.replace(/<meta property="og:title" content=".*?" \/>/, () => `<meta property="og:title" content="${attr(title)}" />`)
+  html = html.replace(/<meta property="og:description" content=".*?" \/>/, () => `<meta property="og:description" content="${attr(desc)}" />`)
+  html = html.replace(/<meta property="og:url" content=".*?" \/>/, () => `<meta property="og:url" content="${canon}" />`)
+  html = html.replace(/<meta property="og:locale" content=".*?" \/>/, () => '<meta property="og:locale" content="es_ES" />')
+  html = html.replace(/<meta name="twitter:title" content=".*?" \/>/, () => `<meta name="twitter:title" content="${attr(title)}" />`)
+  html = html.replace(/<meta name="twitter:description" content=".*?" \/>/, () => `<meta name="twitter:description" content="${attr(desc)}" />`)
+  html = html.replace(/<meta name="twitter:url" content=".*?" \/>/, () => `<meta name="twitter:url" content="${canon}" />`)
+  html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="${canon}" />`)
+
+  const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': 'https://smartcalclab.com/#website',
+        'url': 'https://smartcalclab.com/',
+        'name': 'SmartCalcLab',
+        'inLanguage': 'es'
+      },
+      {
+        '@type': 'WebApplication',
+        '@id': `${canon}#webapp`,
+        'name': h1,
+        'url': canon,
+        'inLanguage': 'es',
+        'applicationCategory': 'FinanceApplication',
+        'operatingSystem': 'All',
+        'description': desc,
+        'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR' }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          { '@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': 'https://smartcalclab.com/es' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Calculadora de Fondos Indexados', 'item': canon }
+        ]
+      },
+      {
+        '@type': 'FAQPage',
+        'mainEntity': faqs.map(f => ({
+          '@type': 'Question',
+          'name': f.q,
+          'acceptedAnswer': { '@type': 'Answer', 'text': f.a }
+        }))
+      }
+    ]
+  }
+  html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n    </script>`)
+
+  const bodyHtml = `${langHeader('es')}
+      <main style="max-width: 1100px; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #1e293b;" dir="ltr">
+        <nav aria-label="Breadcrumb" style="font-size: 0.8125rem; color: #64748b; margin-bottom: 1.5rem;">
+          <a href="/es" style="color: #2563eb; text-decoration: none;">Inicio</a> &gt; <strong>Calculadora de Fondos Indexados</strong>
+        </nav>
+
+        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem; line-height: 1.2;">${h1}</h1>
+        <p style="font-size: 1.125rem; color: #475569; margin-bottom: 2rem;">Simula tus inversiones en fondos indexados (MSCI World, S&amp;P 500) con interés compuesto, comisiones anuales (TER) e inflación año por año.</p>
+
+        <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+          <div style="font-size: 0.8125rem; color: #475569; background: #f8fafc; padding: 0.75rem 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; border: 1px solid #e2e8f0;">
+            Por <a href="/about" style="color: #2563eb; font-weight: 700; text-decoration: none;">Merazul Khan</a> · Fundador y desarrollador de SmartCalcLab · Simulador TER e Inflación
+          </div>
+          <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Por qué un simulador de fondos indexados debe incluir comisiones (TER) e inflación</h2>
+          <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+            La mayoría de las calculadoras genéricas de interés compuesto asumen cero comisiones y olvidan la inflación. Cuando inviertes en fondos indexados o ETFs sobre el MSCI World o el S&amp;P 500, tu rentabilidad neta real depende del rendimiento bruto del mercado menos el <strong>TER (Total Expense Ratio)</strong> anual del fondo y la pérdida de poder adquisitivo por inflación.
+          </p>
+          <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1.25rem;">
+            Con <strong>5.000 € iniciales</strong> y <strong>300 €/mes</strong> al 8 % bruto anual durante 30 años (113.000 € aportados), un fondo indexado con 0,20 % de TER alcanza <strong>480.880 €</strong> (229.256 € en valor real con 2,5 % de inflación), frente a <strong>348.622 €</strong> en un fondo tradicional con 1,75 % de comisión: una diferencia acumulada de <strong>132.258 €</strong> en comisiones.
+          </p>
+          <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1.25rem;">
+            Para planificar con criterio, introduce siempre tres escenarios de rentabilidad bruta (conservador al 6 %, base al 8 % y optimista al 10 %) y fíjate en la columna de <strong>Valor Real</strong>: esa cifra muestra el poder adquisitivo equivalente en euros o dólares de hoy tras descontar la inflación acumulada.
+          </p>
+
+          <div style="overflow-x: auto; margin-bottom: 1.75rem; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+              <thead>
+                <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                  <th style="padding: 0.75rem 1rem;">Horizonte</th>
+                  <th style="padding: 0.75rem 1rem;">Aportado</th>
+                  <th style="padding: 0.75rem 1rem;">Indexado (0,20% TER)</th>
+                  <th style="padding: 0.75rem 1rem;">Banco (1,75% TER)</th>
+                  <th style="padding: 0.75rem 1rem;">Ahorro TER</th>
+                  <th style="padding: 0.75rem 1rem;">Valor Real (2,5% infl.)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">5 años</td><td style="padding: 0.7rem 1rem;">23.000 €</td><td style="padding: 0.7rem 1rem;">29.304 €</td><td style="padding: 0.7rem 1rem;">27.895 €</td><td style="padding: 0.7rem 1rem;">+1.409 €</td><td style="padding: 0.7rem 1rem;">25.901 €</td></tr>
+                <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">10 años</td><td style="padding: 0.7rem 1rem;">41.000 €</td><td style="padding: 0.7rem 1rem;">65.156 €</td><td style="padding: 0.7rem 1rem;">59.163 €</td><td style="padding: 0.7rem 1rem;">+5.993 €</td><td style="padding: 0.7rem 1rem;">50.899 €</td></tr>
+                <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">15 años</td><td style="padding: 0.7rem 1rem;">59.000 €</td><td style="padding: 0.7rem 1rem;">118.041 €</td><td style="padding: 0.7rem 1rem;">101.866 €</td><td style="padding: 0.7rem 1rem;">+16.175 €</td><td style="padding: 0.7rem 1rem;">81.503 €</td></tr>
+                <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">20 años</td><td style="padding: 0.7rem 1rem;">77.000 €</td><td style="padding: 0.7rem 1rem;">196.052 €</td><td style="padding: 0.7rem 1rem;">160.188 €</td><td style="padding: 0.7rem 1rem;">+35.864 €</td><td style="padding: 0.7rem 1rem;">119.645 €</td></tr>
+                <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">25 años</td><td style="padding: 0.7rem 1rem;">95.000 €</td><td style="padding: 0.7rem 1rem;">311.129 €</td><td style="padding: 0.7rem 1rem;">239.839 €</td><td style="padding: 0.7rem 1rem;">+71.290 €</td><td style="padding: 0.7rem 1rem;">167.820 €</td></tr>
+                <tr><td style="padding: 0.7rem 1rem;">30 años</td><td style="padding: 0.7rem 1rem;">113.000 €</td><td style="padding: 0.7rem 1rem;">480.880 €</td><td style="padding: 0.7rem 1rem;">348.622 €</td><td style="padding: 0.7rem 1rem;">+132.258 €</td><td style="padding: 0.7rem 1rem;">229.256 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Fórmula aplicada: rentabilidad neta tras TER e inflación</h2>
+          <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+            Para evitar proyecciones irreales, el simulador descuenta la comisión anual del fondo (<em>TER</em>) mes a mes antes de capitalizar los rendimientos, y después ajusta el resultado por la inflación esperada:
+          </p>
+          <div style="background: #0f172a; color: #fde047; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; padding: 1rem; border-radius: 0.5rem; font-size: 0.875rem; margin-bottom: 1.5rem;">
+            <div>Tasa mensual neta = (Rentabilidad bruta − TER) ÷ 12 ÷ 100</div>
+            <div>Valor real (hoy) = Capital nominal ÷ (1 + Inflación anual)^Años</div>
+          </div>
+
+          <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Qué revisar antes de elegir un fondo indexado</h2>
+          <ul style="font-size: 0.95rem; color: #334155; line-height: 1.7; padding-left: 1.25rem; margin-bottom: 1.5rem;">
+            <li><strong>Índice de referencia:</strong> un fondo MSCI World invierte en más de 1.400 empresas de 23 países desarrollados, mientras que el S&amp;P 500 concentra las 500 mayores empresas de Estados Unidos. Si quieres incluir economías emergentes (China, India, Brasil), puedes usar MSCI ACWI o combinar ambos índices.</li>
+            <li><strong>TER y comisiones de custodia:</strong> revisa tanto los gastos corrientes del fondo (TER entre 0,10 % y 0,30 %) como las posibles comisiones de custodia del bróker o banco, que pueden restar un 0,30 % extra cada año.</li>
+            <li><strong>Horizonte temporal:</strong> la renta variable indexada tiene sentido para dinero que no vayas a necesitar en al menos 7 a 10 años; para metas de corto plazo (como la entrada de una casa en 2 años) existe riesgo de vender en mitad de una caída.</li>
+          </ul>
+
+          <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Errores frecuentes que reducen tu rentabilidad</h2>
+          <ul style="font-size: 0.95rem; color: #334155; line-height: 1.7; padding-left: 1.25rem; margin-bottom: 1.5rem;">
+            <li><strong>Vender en pánico durante caídas del 20 % al 35 %:</strong> la renta variable sufre correcciones cada pocos años; retirar el dinero en mínimos consolida pérdidas e impide aprovechar la recuperación.</li>
+            <li><strong>Pagar un 1,5 % o 2 % en fondos bancarios tradicionales:</strong> muchos fondos comercializados en sucursales replican carteras similares al índice pero cobran comisiones hasta diez veces mayores.</li>
+            <li><strong>Detener tus aportaciones mensuales cuando baja la bolsa:</strong> mantener el ahorro periódico en momentos de caída te permite comprar más participaciones a menor precio, mejorando tu rentabilidad futura.</li>
+          </ul>
+        </section>
+
+        <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+          <h2 style="font-size: 1.375rem; font-weight: 700; color: #0f172a; margin-bottom: 1.5rem;">Preguntas frecuentes sobre fondos indexados</h2>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            ${faqs.map(f => `
+              <div style="border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; background: #f8fafc;">
+                <h3 style="font-weight: 600; font-size: 1rem; color: #0f172a; margin-bottom: 0.5rem;">${f.q}</h3>
+                <p style="font-size: 0.875rem; color: #475569; line-height: 1.6;">${f.a}</p>
+              </div>
+            `).join('')}
+          </div>
+          <p style="font-size: 0.85rem; color: #64748b; margin-top: 1.5rem;">
+            Contacto: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a> · Ver también: <a href="/es/compound" style="color: #2563eb;">Calculadora de Interés Compuesto</a> y <a href="/es/loan" style="color: #2563eb;">Calculadora de Préstamos</a>.
+          </p>
+        </section>
+      </main>`
+  html = replaceRoot(html, bodyHtml)
+  fs.mkdirSync(path.resolve(distDir, 'es', 'calculadora-fondos-indexados'), { recursive: true })
+  fs.writeFileSync(path.resolve(distDir, 'es', 'calculadora-fondos-indexados.html'), html, 'utf-8')
+  fs.writeFileSync(path.resolve(distDir, 'es', 'calculadora-fondos-indexados', 'index.html'), html, 'utf-8')
+  console.log('[prerender] Rendered: /es/calculadora-fondos-indexados')
 }
 
 // 7. hreflang on the English pages (home + 7 tools) so every language version is cross-linked

@@ -3,7 +3,7 @@ import type { Language, PageId } from '../types';
 export const SITE = 'https://smartcalclab.com';
 export const LANG_CODES: Language[] = ['en', 'es', 'pt', 'fr', 'de', 'ar', 'hi'];
 export const VALID_PAGES: PageId[] = [
-  'home', 'loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound', 'salary',
+  'home', 'loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound', 'salary', 'indexfunds',
   'privacy', 'terms', 'about', 'contact', 'disclaimer', 'guides',
 ];
 
@@ -37,10 +37,11 @@ export function parseRoute(pathname: string, search = '', hash = ''): Route {
   if (first === 'guides') return { lang: 'en', page: 'guides', guideSlug: segs[1] ?? null };
 
   let page: PageId = 'home';
+  if (first === 'calculadora-fondos-indexados') return { lang: 'es', page: 'indexfunds', guideSlug: null };
   if (first && VALID_PAGES.includes(first as PageId)) page = first as PageId;
   else if (['auto-loan', 'car-loan', 'car-payment-calculator'].includes(first)) page = 'autoloan';
   else if (['prestamo', 'prestamos', 'calculadora-prestamos', 'calculadora-cuota-prestamo'].includes(first)) page = 'loan';
-  else if (['interes-compuesto', 'calculadora-interes-compuesto', 'calculadora-fondos-indexados', 'calculadora-ahorro-mensual'].includes(first)) page = 'compound';
+  else if (['interes-compuesto', 'calculadora-interes-compuesto', 'calculadora-ahorro-mensual'].includes(first)) page = 'compound';
   else if (/mortgage|lease|real-estate/.test(first)) page = 'loan';
   else if (/dividend|stock-profit|investing/.test(first)) page = 'compound';
   else if (first === 'overview') page = 'about';
@@ -57,6 +58,10 @@ export function parseRoute(pathname: string, search = '', hash = ''): Route {
 // English = unprefixed. Guides + legal pages are English-only URLs.
 export function buildPath(lang: Language, page: PageId, guideSlug: string | null = null): string {
   if (page === 'guides') return guideSlug ? `/guides/${guideSlug}` : '/guides';
+  if (page === 'indexfunds') {
+    if (lang === 'es') return '/es/calculadora-fondos-indexados';
+    return lang === 'en' ? '/compound' : `/${lang}/compound`;
+  }
   const prefix = lang === 'en' || !isLocalizedPage(page) ? '' : `/${lang}`;
   if (page === 'home') return prefix || '/';
   return `${prefix}/${page}`;

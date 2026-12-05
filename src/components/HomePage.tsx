@@ -129,6 +129,34 @@ export const HomePage: React.FC<HomePageProps> = ({
             ))}
           </div>
         )}
+
+        {currentLang === 'es' && onNavigate && (
+          <div className="mt-6 p-5 rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-900/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                Nuevo Simulador Español
+              </span>
+              <h3 className="text-base font-bold text-slate-900 dark:text-white mt-0.5">
+                Calculadora de Fondos Indexados (TER + Inflación)
+              </h3>
+              <p className="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
+                Compara MSCI World / S&amp;P 500 (0,20 % TER) frente a fondos bancarios tradicionales (1,75 %) año por año.
+              </p>
+            </div>
+            <a
+              href="/es/calculadora-fondos-indexados"
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                e.preventDefault();
+                onNavigate('indexfunds');
+              }}
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold whitespace-nowrap transition-colors"
+            >
+              <span>Abrir Simulador</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        )}
       </section>
 
       {/* Featured Educational Guides & Research Hub */}
@@ -143,7 +171,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               Featured Calculation &amp; Financial Guides
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-2xl">
-              Original mathematical breakdowns, statutory benchmark analyses, and step-by-step practical guides published by our research team.
+              Mathematical breakdowns, public formula references, and step-by-step practical guides written by Merazul Khan.
             </p>
           </div>
           {onNavigate && (

@@ -12,6 +12,7 @@ export type ToolId =
 export type PageId = 
   | 'home'
   | ToolId
+  | 'indexfunds'
   | 'privacy' 
   | 'terms' 
   | 'about' 
