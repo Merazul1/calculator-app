@@ -39,6 +39,8 @@ export function parseRoute(pathname: string, search = '', hash = ''): Route {
   let page: PageId = 'home';
   if (first && VALID_PAGES.includes(first as PageId)) page = first as PageId;
   else if (['auto-loan', 'car-loan', 'car-payment-calculator'].includes(first)) page = 'autoloan';
+  else if (['prestamo', 'prestamos', 'calculadora-prestamos', 'calculadora-cuota-prestamo'].includes(first)) page = 'loan';
+  else if (['interes-compuesto', 'calculadora-interes-compuesto', 'calculadora-fondos-indexados', 'calculadora-ahorro-mensual'].includes(first)) page = 'compound';
   else if (/mortgage|lease|real-estate/.test(first)) page = 'loan';
   else if (/dividend|stock-profit|investing/.test(first)) page = 'compound';
   else if (first === 'overview') page = 'about';

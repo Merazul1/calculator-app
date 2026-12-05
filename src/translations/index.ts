@@ -481,13 +481,13 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     tools: {
       loan: {
-        name: 'Calculadora de Préstamos e Hipotecas',
+        name: 'Calculadora de Préstamos e Hipotecas Online',
         shortDesc: 'Calcula tu cuota mensual, intereses acumulados y cuadro de amortización completo.',
         category: 'finance',
         seo: {
-          title: 'Calculadora de Préstamos e Hipotecas',
+          title: 'Calculadora de Préstamos y Cuotas',
           subtitle: 'Simula préstamos personales, hipotecas y créditos bancarios con cuota mensual exacta en España y Latinoamérica.',
-          metaDesc: 'Calculadora de préstamos y simulador de hipoteca gratis. Calcula tu cuota mensual, amortización e intereses totales en segundos.',
+          metaDesc: 'Calcula la cuota mensual, intereses totales y tabla de amortización de tu préstamo o hipoteca. Simulador gratis y sin registro.',
           badge: 'Alta Rentabilidad Financiera',
           introParagraphs: [
             'Conocer el coste real de un crédito bancario antes de firmar es fundamental para proteger tu salud financiera. Ya sea que busques comprar una vivienda mediante hipoteca o financiar un coche o proyecto personal, esta herramienta calcula al instante la cuota mensual (sistema francés de amortización).',
@@ -506,8 +506,11 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
           exampleText: 'Para una hipoteca de 150.000 € a un interés fijo del 3,25% a 25 años (300 meses), la cuota mensual será de 731,43 €. Los intereses totales ascenderán a 69.429 €, con un coste total final de 219.429 €.',
           faqsTitle: 'Preguntas Frecuentes sobre Préstamos',
           faqs: [
-            { q: '¿Qué diferencia hay entre TIN y TAE?', a: 'El TIN es el Tipo de Interés Nominal puro. La TAE (Tasa Anual Equivalente) incluye además comisiones bancarias, gastos y seguros asociados, reflejando el coste real global.' },
-            { q: '¿Conviene amortizar cuota o amortizar plazo?', a: 'Amortizar plazo ahorra muchos más intereses bancarios a lo largo de la vida del préstamo, mientras que amortizar cuota da más desahogo financiero cada mes.' }
+            { q: '¿Qué diferencia hay entre TIN y TAE?', a: 'El TIN (Tipo de Interés Nominal) es el porcentaje puro que cobra el banco por prestar el dinero y el que se usa para calcular la cuota mensual. La TAE (Tasa Anual Equivalente) incluye comisiones de apertura, mantenimiento y el coste de seguros vinculados obligatorios, permitiendo comparar ofertas reales entre bancos.' },
+            { q: '¿Qué es el sistema francés de amortización?', a: 'Es el sistema habitual en España y gran parte de Latinoamérica. Mantiene una cuota total fija cada mes (en préstamos a tipo fijo), pero en los primeros años pagas principalmente intereses sobre el capital pendiente y poco a poco crece la parte destinada a amortizar capital.' },
+            { q: '¿Conviene amortizar cuota o amortizar plazo?', a: 'Amortizar plazo ahorra muchos más intereses totales porque eliminas meses enteros de deuda. Amortizar cuota solo conviene si necesitas aliviar tus gastos mensuales o protegerte ante una subida de tipos.' },
+            { q: '¿Qué porcentaje de mis ingresos debería destinar a la cuota?', a: 'Como regla prudente, la suma de todas tus cuotas de financiación (hipoteca, coche y préstamos personales) no debería superar entre el 30 % y el 35 % de tus ingresos netos mensuales.' },
+            { q: '¿Sirve esta calculadora para préstamos en México, Colombia o Argentina?', a: 'Sí. La fórmula de cuota fija es idéntica en cualquier moneda (euros, pesos o dólares). Ten en cuenta únicamente si tu entidad añade IVA sobre los intereses o seguros obligatorios aparte de la cuota base.' }
           ],
           tips: [
             'Los expertos recomiendan que la cuota de tu hipoteca o préstamo no supere el 30%-35% de tus ingresos netos mensuales.',
@@ -655,13 +658,13 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         }
       },
       compound: {
-        name: 'Calculadora de Interés Compuesto',
+        name: 'Calculadora de Interés Compuesto Online Gratis',
         shortDesc: 'Proyecta el crecimiento de tus ahorros e inversiones a largo plazo gracias al interés compuesto.',
         category: 'finance',
         seo: {
-          title: 'Calculadora y Simulador de Interés Compuesto',
-          subtitle: 'Descubre el poder del interés compuesto con aportaciones mensuales y rentabilidad anual.',
-          metaDesc: 'Calculadora y simulador de interés compuesto gratis. Calcula el crecimiento de tu ahorro con aportes mensuales a 5, 10, 20 o 30 años, con tabla año por año.',
+          title: 'Calculadora de Interés Compuesto',
+          subtitle: 'Simula el crecimiento de tus ahorros e inversiones con aportes mensuales, gráficos y tabla año por año.',
+          metaDesc: 'Calcula tu interés compuesto con aportes mensuales. Simulador gratis sin registro con gráfico, fórmula y tabla año por año.',
           badge: 'Crecimiento Patrimonial',
           introParagraphs: [
             'El interés compuesto es la fuerza financiera que permite hacer crecer el patrimonio con el paso del tiempo. Consiste en reinvertir los beneficios o intereses generados, de modo que en el siguiente periodo se generan intereses sobre los intereses previos.',
@@ -680,8 +683,11 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
           exampleText: 'Si comienzas con 3.000 € y aportas 250 € al mes con una rentabilidad anual del 8% durante 25 años, habrás aportado de tu bolsillo 78.000 €, pero tu capital total final alcanzará los 254.180 €. ¡Más de 176.000 € en intereses generados!',
           faqsTitle: 'Preguntas Frecuentes sobre Interés Compuesto',
           faqs: [
-            { q: '¿Qué es la Regla del 72?', a: 'Es una fórmula mental rápida: divide 72 entre la tasa de interés anual para saber cuántos años tardará tu dinero en duplicarse. Al 8% anual, se duplica cada 9 años.' },
-            { q: '¿Por qué es crucial empezar joven?', a: 'Porque la curva del interés compuesto es exponencial: los mayores rendimientos se producen en los últimos años del periodo.' }
+            { q: '¿Qué es el interés compuesto?', a: 'Es el interés que se calcula sobre el capital inicial más los intereses ya acumulados en períodos anteriores. De ese modo, tu dinero crece sobre una base cada vez mayor, generando un efecto bola de nieve con el paso de los años.' },
+            { q: '¿Cuál es la diferencia entre interés simple e interés compuesto?', a: 'El interés simple se calcula siempre únicamente sobre el capital inicial. El interés compuesto suma los rendimientos al capital acumulado. Con 10.000 al 8 % durante 10 años, el interés simple produce 18.000, mientras que el compuesto anual alcanza 21.589 (y 22.196 con capitalización mensual).' },
+            { q: '¿Cómo se calcula el interés compuesto con aportes mensuales?', a: 'Se suma el crecimiento del capital inicial más el valor futuro de los aportes periódicos: VF = C × (1 + i)^N + A × [((1 + i)^N − 1) / i], donde i = r/n, N = n×t y A es la aportación mensual.' },
+            { q: '¿Qué es la Regla del 72 y cómo se aplica?', a: 'Divide 72 entre la rentabilidad anual esperada para estimar cuántos años tardará tu capital en duplicarse. Al 8 % anual, tu dinero se duplica en unos 9 años (72 ÷ 8 = 9); al 6 % anual tarda aproximadamente 12 años.' },
+            { q: '¿Sirve este simulador para fondos indexados, plazos fijos o ahorro?', a: 'Sí. Introduce la rentabilidad anual esperada como tasa. En renta variable (como fondos indexados globales) el retorno no está garantizado y varía cada año; además, ten en cuenta comisiones (TER), impuestos e inflación.' }
           ],
           tips: [
             'La constancia y el tiempo son más determinantes para el éxito que intentar adivinar los momentos de mercado.',

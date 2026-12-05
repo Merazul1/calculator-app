@@ -12,6 +12,7 @@ import { parseRoute, buildPath } from './lib/routes';
 // Lazy-loaded Calculator components for fast initial load
 const LoanCalculator = lazy(() => import('./components/calculators/LoanCalculator').then(m => ({ default: m.LoanCalculator })));
 const LoanArticle = lazy(() => import('./components/calculators/LoanArticle').then(m => ({ default: m.LoanArticle })));
+const LoanArticleEs = lazy(() => import('./components/calculators/LoanArticleEs').then(m => ({ default: m.LoanArticleEs })));
 const SalaryArticle = lazy(() => import('./components/calculators/SalaryArticle').then(m => ({ default: m.SalaryArticle })));
 const AutoLoanCalculator = lazy(() => import('./components/calculators/AutoLoanCalculator').then(m => ({ default: m.AutoLoanCalculator })));
 const AutoLoanArticle = lazy(() => import('./components/calculators/AutoLoanArticle').then(m => ({ default: m.AutoLoanArticle })));
@@ -23,6 +24,7 @@ const PercentageCalculator = lazy(() => import('./components/calculators/Percent
 const PercentageArticle = lazy(() => import('./components/calculators/PercentageArticle').then(m => ({ default: m.PercentageArticle })));
 const CompoundInterestCalculator = lazy(() => import('./components/calculators/CompoundInterestCalculator').then(m => ({ default: m.CompoundInterestCalculator })));
 const CompoundArticle = lazy(() => import('./components/calculators/CompoundArticle').then(m => ({ default: m.CompoundArticle })));
+const CompoundArticleEs = lazy(() => import('./components/calculators/CompoundArticleEs').then(m => ({ default: m.CompoundArticleEs })));
 const SalaryCalculator = lazy(() => import('./components/calculators/SalaryCalculator').then(m => ({ default: m.SalaryCalculator })));
 
 // Lazy-loaded Legal & trust pages
@@ -219,15 +221,20 @@ export default function App() {
               {/* In-Article Mid Ad Unit */}
               <AdSlot currentLang={currentLang} format="in-article" />
 
-              {/* In-Depth SEO Rich Content */}
-              {currentPage === 'loan' && <LoanArticle />}
-              {currentPage === 'salary' && <SalaryArticle />}
-              {currentPage === 'autoloan' && <AutoLoanArticle />}
-              {currentPage === 'currency' && <CurrencyArticle />}
-              {currentPage === 'bmi' && <BMIArticle />}
-              {currentPage === 'compound' && <CompoundArticle />}
-              {currentPage === 'percentage' && <PercentageArticle />}
-              {!['loan', 'salary', 'autoloan', 'currency', 'bmi', 'compound', 'percentage'].includes(currentPage) && (
+              {/* In-Depth SEO Rich Content (matched to active URL language) */}
+              {currentLang === 'en' && currentPage === 'loan' && <LoanArticle />}
+              {currentLang === 'en' && currentPage === 'salary' && <SalaryArticle />}
+              {currentLang === 'en' && currentPage === 'autoloan' && <AutoLoanArticle />}
+              {currentLang === 'en' && currentPage === 'currency' && <CurrencyArticle />}
+              {currentLang === 'en' && currentPage === 'bmi' && <BMIArticle />}
+              {currentLang === 'en' && currentPage === 'compound' && <CompoundArticle />}
+              {currentLang === 'en' && currentPage === 'percentage' && <PercentageArticle />}
+              {currentLang === 'es' && currentPage === 'loan' && <LoanArticleEs onNavigate={handleNavigate} />}
+              {currentLang === 'es' && currentPage === 'compound' && <CompoundArticleEs onNavigate={handleNavigate} />}
+              {!(
+                currentLang === 'en' ||
+                (currentLang === 'es' && (currentPage === 'loan' || currentPage === 'compound'))
+              ) && (
                 <SEOContentSection seo={t.tools[currentPage as ToolId].seo} />
               )}
 

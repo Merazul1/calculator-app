@@ -136,6 +136,31 @@
       "source": "/overview",
       "destination": "/about",
       "permanent": true
+    },
+    {
+      "source": "/es/interes-compuesto",
+      "destination": "/es/compound",
+      "permanent": true
+    },
+    {
+      "source": "/es/calculadora-interes-compuesto",
+      "destination": "/es/compound",
+      "permanent": true
+    },
+    {
+      "source": "/es/prestamo",
+      "destination": "/es/loan",
+      "permanent": true
+    },
+    {
+      "source": "/es/prestamos",
+      "destination": "/es/loan",
+      "permanent": true
+    },
+    {
+      "source": "/es/calculadora-prestamos",
+      "destination": "/es/loan",
+      "permanent": true
     }
   ],
   "cleanUrls": true,

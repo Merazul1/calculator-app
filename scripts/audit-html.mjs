@@ -72,6 +72,20 @@ for (const tool of tools) {
 console.log('\n--- AUDITING MULTILINGUAL & HREFLANG INTEGRATION ---');
 const loanHtml = fs.readFileSync(path.resolve(distDir, 'loan.html'), 'utf-8');
 const esLoanHtml = fs.readFileSync(path.resolve(distDir, 'es/loan.html'), 'utf-8');
+const esCompoundHtml = fs.readFileSync(path.resolve(distDir, 'es/compound.html'), 'utf-8');
+
+for (const [slug, html] of [['es/loan', esLoanHtml], ['es/compound', esCompoundHtml]]) {
+  const titleM = html.match(/<title>(.*?)<\/title>/i)?.[1] || '';
+  const descM = html.match(/<meta name="description" content="(.*?)"/i)?.[1] || '';
+  const h1M = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/gi) || []).map(m => m.replace(/<[^>]+>/g, '').trim());
+  const canonM = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1] || '';
+  const clean = html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  console.log(`\n/${slug}: words=${clean.split(' ').length}, title(${titleM.length})="${titleM}", desc(${descM.length})="${descM}", H1=${JSON.stringify(h1M)}, canon=${canonM}`);
+  if (h1M.length !== 1 || clean.split(' ').length < 900) {
+    console.error(`[ERROR] /${slug} failed H1 or word count check`);
+    allPassed = false;
+  }
+}
 
 const loanHreflang = [...loanHtml.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => `${m[1]} -> ${m[2]}`);
 console.log('loan.html hreflang tags count:', loanHreflang.length);

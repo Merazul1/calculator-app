@@ -1094,9 +1094,9 @@ const MULTILINGUAL_PAGES = [
     lang: 'es',
     dir: 'ltr',
     canonical: 'https://smartcalclab.com/es/loan',
-    title: 'Calculadora de Préstamos e Hipotecas Online | SmartCalcLab',
-    metaDesc: 'Calculadora de préstamos y simulador de hipoteca gratis. Calcula tu cuota mensual, amortización e intereses totales en segundos.',
-    name: 'Calculadora de Préstamos e Hipotecas',
+    title: 'Calculadora de Préstamos y Cuotas | SmartCalcLab Español',
+    metaDesc: 'Calcula la cuota mensual, intereses totales y tabla de amortización de tu préstamo o hipoteca. Simulador gratis y sin registro.',
+    name: 'Calculadora de Préstamos e Hipotecas Online',
     subtitle: 'Simula préstamos personales, hipotecas y créditos bancarios con cuota mensual exacta en España y Latinoamérica.',
     badge: 'Alta Rentabilidad Financiera',
     shortDesc: 'Calcula tu cuota mensual, intereses acumulados y cuadro de amortización completo.',
@@ -1206,9 +1206,9 @@ const MULTILINGUAL_PAGES = [
     lang: 'es',
     dir: 'ltr',
     canonical: 'https://smartcalclab.com/es/compound',
-    title: 'Calculadora de Interés Compuesto | Inversión y Ahorro | SmartCalcLab',
-    metaDesc: 'Calculadora de interés compuesto gratis. Simula la rentabilidad de tus inversiones y fondos indexados a 5, 10, 20 o 30 años.',
-    name: 'Calculadora de Interés Compuesto',
+    title: 'Calculadora de Interés Compuesto | SmartCalcLab Español',
+    metaDesc: 'Calcula tu interés compuesto con aportes mensuales. Simulador gratis sin registro con gráfico, fórmula y tabla año por año.',
+    name: 'Calculadora de Interés Compuesto Online Gratis',
     subtitle: 'Descubre el poder del interés compuesto con aportaciones mensuales y rentabilidad anual.',
     badge: 'Crecimiento Patrimonial',
     shortDesc: 'Proyecta el crecimiento de tus ahorros e inversiones a largo plazo gracias al interés compuesto.',
@@ -1232,6 +1232,11 @@ const MULTILINGUAL_PAGES = [
         <div style="font-size: 0.8125rem; color: #475569; background: #f8fafc; padding: 0.75rem 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; border: 1px solid #e2e8f0;">
           Por <a href="/about" style="color: #2563eb; font-weight: 700; text-decoration: none;">Merazul Khan</a> · Fundador y desarrollador de SmartCalcLab · Cálculos verificados con capitalización mensual
         </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Ejemplos rápidos: 10.000 al 8 % durante 10 años (simple vs. compuesto)</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Con <strong>10.000</strong> al <strong>8 % anual</strong> durante <strong>10 años</strong>: el interés simple suma <strong>18.000</strong>; compuesto anual llega a <strong>21.589,25</strong>; y compuesto mensual alcanza <strong>22.196,40</strong>. Si además añades <strong>200 al mes</strong> (34.000 aportados en total), el capital final compuesto mensual sube a <strong>58.785,61</strong> (24.785,61 de intereses ganados).
+        </p>
 
         <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Tabla de crecimiento año por año (3.000 € + 250 €/mes al 8% anual)</h2>
         <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
