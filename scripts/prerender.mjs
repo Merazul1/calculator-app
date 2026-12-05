@@ -303,7 +303,7 @@ const LEGAL_PAGES = [
         <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">2. Cookies & Advertising</h2>
         <p>We use Google AdSense to serve ads when you visit our website. Google, as a third-party vendor, uses cookies to serve ads on our site.</p>
         <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">3. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at support@smartcalclab.com.</p>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>.</p>
       </main>
     `
   },
@@ -323,17 +323,17 @@ const LEGAL_PAGES = [
   },
   {
     key: 'about',
-    title: 'About SmartCalcLab & Our Editorial Team',
-    desc: 'Learn about the SmartCalcLab engineering and financial analysis team, our mission, verified calculation standards, and editorial integrity.',
+    title: 'About SmartCalcLab & Founder Merazul Khan',
+    desc: 'Learn about SmartCalcLab, built by founder and developer Merazul Khan to deliver fast, transparent, client-side financial and health calculators.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">About SmartCalcLab</h1>
-        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Empowering Global Decisions with Free, Accurate Tools</p>
-        <p>SmartCalcLab was founded to solve a pervasive problem on the modern web: online calculators were slow, cluttered with intrusive popups, and frequently inaccurate or out of date.</p>
-        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">Our Three Foundational Pillars</h2>
-        <p><strong>1. Instant Client-Side Computation:</strong> All calculations execute in under 10 milliseconds directly inside the user's web browser with zero server delay.</p>
-        <p><strong>2. Absolute Privacy:</strong> We never log, transmit, or monetize your private financial inputs, loan amounts, or medical numbers.</p>
-        <p><strong>3. Rigorous Editorial Standards:</strong> Our formulas are cross-referenced against official publications from the Consumer Financial Protection Bureau (CFPB), Internal Revenue Service (IRS), and World Health Organization (WHO).</p>
+        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Built by Merazul Khan — Fast, Free, Client-Side Calculators</p>
+        <p>SmartCalcLab is created and maintained by <strong>Merazul Khan</strong> (Founder &amp; Developer). Frustrated by calculator sites cluttered with pop-ups, paywalls, and hidden formulas, Merazul built SmartCalcLab so anyone can compute mortgage payments, car loans, salaries, compound interest, currency conversions, BMI, and percentages directly in their browser.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">How Calculations Work</h2>
+        <p><strong>1. Instant Client-Side Computation:</strong> All calculations execute directly inside your browser with zero server delay and zero personal data storage.</p>
+        <p><strong>2. Public Formula References:</strong> Loan amortization, tax brackets, BMI thresholds, and exchange-rate conversions follow published references from the CFPB, IRS Publication 15-T, WHO, and daily ECB / ExchangeRate-API feeds.</p>
+        <p><strong>3. Transparency &amp; Corrections:</strong> All results are for educational and planning purposes only and are not financial, tax, or medical advice. To report a bug or correction, email <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>.</p>
       </main>
     `
   },
@@ -346,7 +346,7 @@ const LEGAL_PAGES = [
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Contact SmartCalcLab</h1>
         <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">We value your feedback, corrections, and inquiries.</p>
         <p>If you notice any formula discrepancies, have suggestions for new calculators, or wish to inquire about partnerships, please reach out to our team:</p>
-        <p style="font-size: 1.125rem; font-weight: 600; color: #2563eb; margin: 1.5rem 0;">Email: support@smartcalclab.com</p>
+        <p style="font-size: 1.125rem; font-weight: 600; color: #2563eb; margin: 1.5rem 0;">Email: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb; text-decoration: none;">contact@smartcalclab.com</a></p>
       </main>
     `
   },
@@ -642,19 +642,19 @@ for (const tool of TOOLS) {
   html = html.replace(/<meta name="twitter:url" content=".*?" \/>/, `<meta name="twitter:url" content="${canonicalUrl}" />`)
 
   const authorBanner = tool.key === 'loan'
-    ? `<span>🛡️ <strong>Author &amp; Quantitative Modeler:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">David Vance</a> (B.S. Applied Math, 10+ yrs mortgage underwriting)</span>
-       <span>Standards: <strong>CFPB French Amortization &amp; Federal Reserve Guidelines</strong></span>`
+    ? `<span><strong>Author:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Merazul Khan</a> (Founder &amp; Developer, SmartCalcLab)</span>
+       <span>Formula Reference: <strong>Standard French Amortization &amp; CFPB Definitions</strong></span>`
     : tool.key === 'salary'
-    ? `<span>🛡️ <strong>Author &amp; Compliance Reviewer:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Sarah Jenkins, CPA</a> (12+ yrs payroll compliance)</span>
-       <span>Standards: <strong>IRS Publication 15-T (2026) &amp; FICA Benchmarks</strong></span>`
+    ? `<span><strong>Author:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Merazul Khan</a> (Founder &amp; Developer, SmartCalcLab)</span>
+       <span>Tax Reference: <strong>IRS Publication 15-T (2026) &amp; FICA Benchmarks</strong></span>`
     : tool.key === 'autoloan'
-    ? `<span>🛡️ <strong>Author &amp; Credit Analyst:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Marcus Thorne</a> (Consumer Lending Specialist)</span>
-       <span>Standards: <strong>Truth in Lending Act (Regulation Z) Disclosures</strong></span>`
+    ? `<span><strong>Author:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Merazul Khan</a> (Founder &amp; Developer, SmartCalcLab)</span>
+       <span>Formula Reference: <strong>Standard Auto Loan Amortization</strong></span>`
     : tool.key === 'bmi'
-    ? `<span>🛡️ <strong>Author &amp; Clinical Consultant:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Dr. Elena Rostova</a> (M.P.H. Health Metrics)</span>
-       <span>Standards: <strong>World Health Organization (WHO) Adult BMI Guidelines</strong></span>`
-    : `<span>🛡️ <strong>Author &amp; Quantitative Reviewer:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">David Vance</a> (Senior Financial Analyst)</span>
-       <span>Standards: <strong>Global Interbank Mid-Market &amp; Compound Benchmarks</strong></span>`
+    ? `<span><strong>Author:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Merazul Khan</a> (Founder &amp; Developer, SmartCalcLab)</span>
+       <span>Reference: <strong>WHO Adult BMI Thresholds (Informational Only)</strong></span>`
+    : `<span><strong>Author:</strong> <a href="/about" style="color: #2563eb; text-decoration: underline; font-weight: 700;">Merazul Khan</a> (Founder &amp; Developer, SmartCalcLab)</span>
+       <span>Reference: <strong>Standard Public Formulas &amp; Live ECB / ExchangeRate-API Feeds</strong></span>`
 
   const articleBodyHtml = articleData?.articleHtml || `
         <article style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
@@ -1101,24 +1101,100 @@ const MULTILINGUAL_PAGES = [
     badge: 'Alta Rentabilidad Financiera',
     shortDesc: 'Calcula tu cuota mensual, intereses acumulados y cuadro de amortización completo.',
     introParagraphs: [
-      'Conocer el coste real de un crédito bancario antes de firmar es fundamental para proteger tu salud financiera. Ya sea que busques comprar una vivienda mediante hipoteca o financiar un coche o proyecto personal, esta herramienta calcula al instante la cuota mensual (sistema francés de amortización).',
-      'Compara diferentes tipos de interés y plazos para descubrir exactamente cuánto pagarás al banco en concepto de intereses.'
+      'Conocer la cuota mensual antes de firmar una hipoteca o un préstamo personal evita aceptar condiciones que asfixian tu presupuesto. La mayoría de los bancos en España y Latinoamérica utilizan el sistema francés de amortización: pagas una cuota fija cada mes, pero la proporción interna entre intereses y capital cambia por completo a lo largo del préstamo.',
+      'Esta calculadora gratuita de préstamos e hipotecas calcula al instante la cuota mensual, el total de intereses que cobrará el banco y el calendario de amortización completo, permitiéndote comparar plazos, tipos de interés (TIN y TAE) y el ahorro real de hacer amortizaciones anticipadas.'
     ],
-    howItWorksTitle: 'Cómo Calcular la Cuota de tu Préstamo',
+    howItWorksTitle: 'Cómo Calcular la Cuota de tu Préstamo Paso a Paso',
     howItWorksSteps: [
-      { step: '1. Introduce el Capital', desc: 'La cantidad exacta de dinero que necesitas solicitar a la entidad bancaria.' },
-      { step: '2. Indica el Tipo de Interés Anual (TIN/TAE)', desc: 'El porcentaje que cobrará el banco cada año por prestarte el dinero.' },
-      { step: '3. Elige el Plazo de Devolución', desc: 'El número de años o meses para pagar el préstamo. A mayor plazo, menor cuota mensual pero mayores intereses totales.' }
+      { step: '1. Introduce el Capital Solicitado', desc: 'Indica el importe neto que vas a pedir prestado tras restar la entrada o ahorro aportado (en viviendas suele recomendarse aportar al menos un 20% de entrada más gastos).' },
+      { step: '2. Indica el Tipo de Interés Anual (TIN / TAE)', desc: 'Introduce el Tipo de Interés Nominal anual para calcular la cuota pura. Si comparas dos bancos, revisa siempre la TAE para incluir comisiones de apertura y seguros.' },
+      { step: '3. Elige el Plazo en Años o Meses', desc: 'Alargar el plazo baja la cuota mensual pero dispara los intereses acumulados. Prueba plazos de 15, 20, 25 y 30 años para encontrar el equilibrio.' }
     ],
     formulaTitle: 'Fórmula de Amortización Francesa',
     formulaMath: 'Cuota = [C × i × (1 + i)^n] / [(1 + i)^n - 1]',
-    formulaExplanation: 'Donde C es el Capital prestado, i es el tipo de interés mensual (TIN anual / 12 / 100) y n es el número total de mensualidades.',
-    exampleTitle: 'Ejemplo Práctico',
-    exampleText: 'Para una hipoteca de 150.000 € a un interés fijo del 3,25% a 25 años (300 meses), la cuota mensual será de 731,43 €. Los intereses totales ascenderán a 69.429 €, con un coste total final de 219.429 €.',
-    faqsTitle: 'Preguntas Frecuentes sobre Préstamos',
+    formulaExplanation: 'Donde C es el Capital prestado, i es el tipo de interés mensual (TIN anual ÷ 12 ÷ 100) y n es el número total de cuotas mensuales (Años × 12). En el mes 1, los intereses son C × i y el resto de la cuota amortiza capital.',
+    exampleTitle: 'Ejemplo Completo: Hipoteca de 150.000 € al 3,25% a 25 años',
+    exampleText: 'Para un préstamo hipotecario de 150.000 € al 3,25% TIN fijo a 25 años (300 cuotas), el tipo mensual es 0,27083% y la cuota mensual exacta es de 730,97 €. En el primer mes pagas 406,25 € de intereses y solo 324,72 € de capital. Al cabo de 25 años habrás devuelto 219.292 €, de los cuales 69.292 € son intereses.',
+    extraHtml: `
+      <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+        <div style="font-size: 0.8125rem; color: #475569; background: #f8fafc; padding: 0.75rem 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; border: 1px solid #e2e8f0;">
+          Por <a href="/about" style="color: #2563eb; font-weight: 700; text-decoration: none;">Merazul Khan</a> · Fundador y desarrollador de SmartCalcLab · Datos verificados con la fórmula de amortización francesa
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Cuadro de amortización real: cómo evoluciona tu deuda mes a mes</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Con el sistema francés, aunque la cuota mensual de <strong>730,97 €</strong> no varía en una hipoteca fija, en los primeros años la mayor parte del pago se destina a intereses porque el saldo pendiente es muy alto. Observa cómo cambia la distribución en un préstamo de 150.000 € al 3,25% a 25 años:
+        </p>
+        <div style="overflow-x: auto; margin-bottom: 1.75rem; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+            <thead>
+              <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                <th style="padding: 0.75rem 1rem;">Cuota / Mes</th>
+                <th style="padding: 0.75rem 1rem;">Cuota Fija</th>
+                <th style="padding: 0.75rem 1rem;">Intereses Pagados</th>
+                <th style="padding: 0.75rem 1rem;">Capital Amortizado</th>
+                <th style="padding: 0.75rem 1rem;">Capital Pendiente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Mes 1</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">406,25 €</td><td style="padding: 0.7rem 1rem;">324,72 €</td><td style="padding: 0.7rem 1rem;">149.675 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Año 1 (Mes 12)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">396,44 €</td><td style="padding: 0.7rem 1rem;">334,53 €</td><td style="padding: 0.7rem 1rem;">146.045 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Año 5 (Mes 60)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">350,07 €</td><td style="padding: 0.7rem 1rem;">380,91 €</td><td style="padding: 0.7rem 1rem;">128.875 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Año 10 (Mes 120)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">282,96 €</td><td style="padding: 0.7rem 1rem;">448,02 €</td><td style="padding: 0.7rem 1rem;">104.028 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Año 15 (Mes 180)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">204,02 €</td><td style="padding: 0.7rem 1rem;">526,95 €</td><td style="padding: 0.7rem 1rem;">74.804 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">Año 20 (Mes 240)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">111,18 €</td><td style="padding: 0.7rem 1rem;">619,80 €</td><td style="padding: 0.7rem 1rem;">40.430 €</td></tr>
+              <tr><td style="padding: 0.7rem 1rem;">Año 25 (Mes 300)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">1,97 €</td><td style="padding: 0.7rem 1rem;">729,00 €</td><td style="padding: 0.7rem 1rem;">0,00 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Comparativa de plazos: 15, 20, 25 y 30 años para 150.000 € al 3,25%</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Muchas personas solo miran si la cuota mensual cabe en su sueldo. Sin embargo, pasar de 15 a 30 años para bajar la cuota 401 €/mes hace que pagues más del doble en intereses totales:
+        </p>
+        <div style="overflow-x: auto; margin-bottom: 1.75rem; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+            <thead>
+              <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                <th style="padding: 0.75rem 1rem;">Plazo</th>
+                <th style="padding: 0.75rem 1rem;">Cuota Mensual</th>
+                <th style="padding: 0.75rem 1rem;">Total Intereses</th>
+                <th style="padding: 0.75rem 1rem;">Total Devuelto</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">15 años (180 meses)</td><td style="padding: 0.7rem 1rem;">1.054,00 €</td><td style="padding: 0.7rem 1rem;">39.721 €</td><td style="padding: 0.7rem 1rem;">189.721 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">20 años (240 meses)</td><td style="padding: 0.7rem 1rem;">850,79 €</td><td style="padding: 0.7rem 1rem;">54.190 €</td><td style="padding: 0.7rem 1rem;">204.190 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">25 años (300 meses)</td><td style="padding: 0.7rem 1rem;">730,97 €</td><td style="padding: 0.7rem 1rem;">69.292 €</td><td style="padding: 0.7rem 1rem;">219.292 €</td></tr>
+              <tr><td style="padding: 0.7rem 1rem;">30 años (360 meses)</td><td style="padding: 0.7rem 1rem;">652,81 €</td><td style="padding: 0.7rem 1rem;">85.011 €</td><td style="padding: 0.7rem 1rem;">235.011 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Impacto del tipo de interés: 2,50% frente a 4,50%</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          En la misma hipoteca de 150.000 € a 25 años, conseguir un <strong>2,50% TIN</strong> deja la cuota en <strong>672,93 €</strong> (51.878 € de intereses), mientras que subir al <strong>4,50% TIN</strong> eleva la cuota a <strong>833,75 €</strong> y dispara los intereses hasta <strong>100.125 €</strong>. Negociar unas décimas con tres entidades distintas antes de firmar supone decenas de miles de euros de ahorro.
+        </p>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Errores frecuentes al calcular préstamos e hipotecas</h2>
+        <ul style="font-size: 0.95rem; color: #334155; line-height: 1.7; padding-left: 1.25rem; margin-bottom: 1.5rem;">
+          <li><strong>Mirar solo el TIN y olvidar la TAE:</strong> Una hipoteca al 2,90% TIN vinculada a seguros caros de hogar y vida puede tener una TAE superior a otra al 3,30% sin comisiones ni productos combinados.</li>
+          <li><strong>No sumar impuestos ni gastos de compraventa:</strong> ITP o IVA, notaría, registro y tasación suelen exigir entre un 8% y un 12% adicional de ahorros aparte de la entrada.</li>
+          <li><strong>Amortizar cuota cuando no necesitas liquidez:</strong> Si puedes afrontar tu cuota actual con holgura, amortizar anticipadamente reduciendo plazo ahorra muchos más intereses que reducir cuota.</li>
+        </ul>
+
+        <p style="font-size: 0.85rem; color: #64748b;">
+          ¿Dudas o correcciones en el cálculo? Escríbenos a <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>. También puedes probar nuestra <a href="/es/compound" style="color: #2563eb;">Calculadora de Interés Compuesto</a> o la <a href="/es/autoloan" style="color: #2563eb;">Calculadora de Préstamo de Coche</a>.
+        </p>
+      </section>
+    `,
+    faqsTitle: 'Preguntas Frecuentes sobre Préstamos e Hipotecas',
     faqs: [
-      { q: '¿Qué diferencia hay entre TIN y TAE?', a: 'El TIN es el Tipo de Interés Nominal puro. La TAE (Tasa Anual Equivalente) incluye además comisiones bancarias, gastos y seguros asociados, reflejando el coste real global.' },
-      { q: '¿Conviene amortizar cuota o amortizar plazo?', a: 'Amortizar plazo ahorra muchos más intereses bancarios a lo largo de la vida del préstamo, mientras que amortizar cuota da más desahogo financiero cada mes.' }
+      { q: '¿Qué diferencia hay entre TIN y TAE?', a: 'El TIN (Tipo de Interés Nominal) es el porcentaje puro que cobra el banco por prestar el dinero y es el dato usado para calcular tu cuota mensual. La TAE (Tasa Anual Equivalente) incorpora además comisiones de apertura, mantenimiento y el coste de productos vinculados obligatorios, permitiendo comparar ofertas bancarias en igualdad de condiciones.' },
+      { q: '¿Qué es el sistema francés de amortización?', a: 'Es el método más utilizado en España y Latinoamérica. Mantiene una cuota total constante cada mes (si el interés es fijo), pero al inicio pagas principalmente intereses sobre el capital pendiente; conforme baja la deuda, sube la parte de cuota que amortiza capital.' },
+      { q: '¿Conviene amortizar cuota o amortizar plazo?', a: 'Desde el punto de vista financiero, amortizar plazo ahorra muchos más intereses porque recortas meses enteros de deuda. Amortizar cuota solo conviene si necesitas aliviar tu presupuesto mensual o reducir el riesgo ante una posible subida de tipos.' },
+      { q: '¿Qué porcentaje de mis ingresos debería destinar a la cuota del préstamo?', a: 'La regla prudente utilizada por los departamentos de riesgo bancario fija un máximo del 30% al 35% de tus ingresos netos mensuales sumando todas tus cuotas de financiación (hipoteca, coche y préstamos personales).' },
+      { q: '¿Esta calculadora sirve para préstamos personales en México, Colombia o Argentina?', a: 'Sí. La matemática de amortización de cuota fija es idéntica en cualquier divisa (euros, pesos o dólares). Ten en cuenta únicamente que en algunos países se añade IVA sobre los intereses o seguros obligatorios aparte de la cuota base.' }
     ],
     tips: [
       'Los expertos recomiendan que la cuota de tu hipoteca o préstamo no supere el 30%-35% de tus ingresos netos mensuales.',
@@ -1137,24 +1213,90 @@ const MULTILINGUAL_PAGES = [
     badge: 'Crecimiento Patrimonial',
     shortDesc: 'Proyecta el crecimiento de tus ahorros e inversiones a largo plazo gracias al interés compuesto.',
     introParagraphs: [
-      'El interés compuesto es la fuerza financiera que permite hacer crecer el patrimonio con el paso del tiempo. Consiste en reinvertir los beneficios o intereses generados, de modo que en el siguiente periodo se generan intereses sobre los intereses previos.',
-      'Esta herramienta te muestra con precisión matemática cómo pequeñas aportaciones mensuales pueden convertirse en sumas millonarias a largo plazo.'
+      'El interés compuesto consiste en reinvertir los rendimientos que genera tu capital para que esos beneficios también produzcan nuevos intereses en los periodos siguientes. Al principio el avance parece lento, pero a partir de los 10 a 15 años la curva se vuelve exponencial y los intereses generados terminan superando con creces tus aportaciones de bolsillo.',
+      'Con este simulador de interés compuesto puedes calcular el valor futuro de tus ahorros o inversiones en fondos indexados, depósitos o planes de retiro combinando capital inicial, aportación mensual, tasa anual estimada y horizonte temporal con tabla año por año.'
     ],
-    howItWorksTitle: 'Cómo Configurar tu Simulación',
+    howItWorksTitle: 'Cómo Configurar tu Simulación de Interés Compuesto',
     howItWorksSteps: [
-      { step: '1. Capital Inicial', desc: 'El dinero con el que comienzas tu cuenta de inversión o depósito.' },
-      { step: '2. Aportación Periódica Mensual', desc: 'La cantidad que tienes previsto ahorrar e ingresar cada mes.' },
-      { step: '3. Rentabilidad Anual Estimada y Años', desc: 'El rendimiento anual medio previsto (ej. 7%-9% en fondos indexados globales) y el horizonte temporal.' }
+      { step: '1. Capital Inicial', desc: 'El importe de partida que ya tienes ahorrado o invertido hoy (puede ser 0 € si empiezas desde cero).' },
+      { step: '2. Aportación Periódica Mensual', desc: 'La cantidad fija que planeas aportar cada mes de forma automática para aprovechar el promediado del coste.' },
+      { step: '3. Rentabilidad Anual y Horizonte', desc: 'Introduce el rendimiento anual esperado (por ejemplo, entre 6% y 8% histórico nominal en renta variable global diversificada) y los años de inversión.' }
     ],
-    formulaTitle: 'Ecuación del Interés Compuesto',
-    formulaMath: 'A = P(1 + r/n)^(nt) + PMT × [((1 + r/n)^(nt) - 1) / (r/n)]',
-    formulaExplanation: 'Donde P es el Capital inicial, r es la tasa anual, n es la frecuencia anual de capitalización, t son los años y PMT la aportación mensual.',
-    exampleTitle: 'Ejemplo de Inversión a 25 Años',
-    exampleText: 'Comenzando con 3.000 € y aportando 200 € al mes con un 8% anual durante 25 años, acumulas 208.570 €. Tu aportación personal es de 63.000 €, ¡y los intereses generados son 145.570 €!',
+    formulaTitle: 'Ecuación del Interés Compuesto con Aportaciones',
+    formulaMath: 'VF = C × (1 + r/n)^(nt) + PMT × [((1 + r/n)^(nt) - 1) / (r/n)]',
+    formulaExplanation: 'Donde C es el capital inicial, r es la rentabilidad anual en decimal, n es el número de capitalizaciones al año (12 si es mensual), t son los años totales y PMT la aportación periódica al final de cada mes.',
+    exampleTitle: 'Ejemplo Real: 3.000 € iniciales + 250 €/mes al 8% anual',
+    exampleText: 'Si empiezas con 3.000 € y aportas 250 € cada mes al 8% anual capitalizado mensualmente durante 25 años, habrás puesto de tu bolsillo 78.000 € y terminarás con 259.777 €. ¡Los intereses compuestos generan 181.777 €, más del doble de todo lo que ahorraste!',
+    extraHtml: `
+      <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+        <div style="font-size: 0.8125rem; color: #475569; background: #f8fafc; padding: 0.75rem 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; border: 1px solid #e2e8f0;">
+          Por <a href="/about" style="color: #2563eb; font-weight: 700; text-decoration: none;">Merazul Khan</a> · Fundador y desarrollador de SmartCalcLab · Cálculos verificados con capitalización mensual
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Tabla de crecimiento año por año (3.000 € + 250 €/mes al 8% anual)</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Esta tabla muestra por qué el tiempo es el factor más determinante en el interés compuesto. Durante los primeros 5 años tus aportaciones representan el 79% del saldo; a los 30 años, el 77% del patrimonio final proviene únicamente de los intereses acumulados:
+        </p>
+        <div style="overflow-x: auto; margin-bottom: 1.75rem; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+            <thead>
+              <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                <th style="padding: 0.75rem 1rem;">Horizonte</th>
+                <th style="padding: 0.75rem 1rem;">Total Aportado</th>
+                <th style="padding: 0.75rem 1rem;">Intereses Generados</th>
+                <th style="padding: 0.75rem 1rem;">Capital Total Final</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">5 años</td><td style="padding: 0.7rem 1rem;">18.000 €</td><td style="padding: 0.7rem 1rem;">4.839 €</td><td style="padding: 0.7rem 1rem;">22.839 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">10 años</td><td style="padding: 0.7rem 1rem;">33.000 €</td><td style="padding: 0.7rem 1rem;">19.395 €</td><td style="padding: 0.7rem 1rem;">52.395 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">15 años</td><td style="padding: 0.7rem 1rem;">48.000 €</td><td style="padding: 0.7rem 1rem;">48.430 €</td><td style="padding: 0.7rem 1rem;">96.430 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">20 años</td><td style="padding: 0.7rem 1rem;">63.000 €</td><td style="padding: 0.7rem 1rem;">99.036 €</td><td style="padding: 0.7rem 1rem;">162.036 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">25 años</td><td style="padding: 0.7rem 1rem;">78.000 €</td><td style="padding: 0.7rem 1rem;">181.777 €</td><td style="padding: 0.7rem 1rem;">259.777 €</td></tr>
+              <tr><td style="padding: 0.7rem 1rem;">30 años</td><td style="padding: 0.7rem 1rem;">93.000 €</td><td style="padding: 0.7rem 1rem;">312.397 €</td><td style="padding: 0.7rem 1rem;">405.397 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Cómo afecta la rentabilidad anual (5%, 7%, 8% y 10%) a 25 años</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Manteniendo los mismos 3.000 € iniciales y 250 €/mes durante 25 años (78.000 € aportados), una diferencia de pocos puntos porcentuales cambia radicalmente el resultado por culpa de la capitalización compuesta:
+        </p>
+        <div style="overflow-x: auto; margin-bottom: 1.75rem; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+            <thead>
+              <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                <th style="padding: 0.75rem 1rem;">Rentabilidad Anual</th>
+                <th style="padding: 0.75rem 1rem;">Intereses Generados</th>
+                <th style="padding: 0.75rem 1rem;">Capital Final</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">5% anual</td><td style="padding: 0.7rem 1rem;">81.321 €</td><td style="padding: 0.7rem 1rem;">159.321 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">7% anual</td><td style="padding: 0.7rem 1rem;">141.694 €</td><td style="padding: 0.7rem 1rem;">219.694 €</td></tr>
+              <tr style="border-bottom: 1px solid #f1f5f9;"><td style="padding: 0.7rem 1rem;">8% anual</td><td style="padding: 0.7rem 1rem;">181.777 €</td><td style="padding: 0.7rem 1rem;">259.777 €</td></tr>
+              <tr><td style="padding: 0.7rem 1rem;">10% anual</td><td style="padding: 0.7rem 1rem;">289.879 €</td><td style="padding: 0.7rem 1rem;">367.879 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 style="font-size: 1.45rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">Comisiones bancarias e inflación: los dos frenos del interés compuesto</h2>
+        <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+          Al simular inversiones en fondos indexados o planes de pensiones, ten en cuenta dos detalles clave: primero, las <strong>comisiones de gestión (TER)</strong> actúan como un interés compuesto negativo (pagar un 1,5% de comisión anual frente a un 0,20% en fondos indexados puede restarte decenas de miles de euros a 25 años). Segundo, la <strong>inflación</strong> reduce el poder adquisitivo futuro: si esperas un 8% nominal y una inflación media del 2,5%, calcula tu simulación con una rentabilidad real aproximada del <strong>5,5%</strong> para saber cuánto valdrá ese dinero en euros de hoy.
+        </p>
+
+        <p style="font-size: 0.85rem; color: #64748b;">
+          Contacto para sugerencias o correcciones: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>. Explora también la <a href="/es/loan" style="color: #2563eb;">Calculadora de Préstamos e Hipotecas</a> y la <a href="/es/salary" style="color: #2563eb;">Calculadora de Sueldo Neto</a>.
+        </p>
+      </section>
+    `,
     faqsTitle: 'Preguntas Frecuentes sobre Interés Compuesto',
     faqs: [
-      { q: '¿Qué es la Regla del 72?', a: 'Divide 72 entre la rentabilidad anual esperada para calcular cuántos años tardará tu dinero en duplicarse. Al 8%, tu capital se duplica cada 9 años aproximadamente.' },
-      { q: '¿Es mejor aportar mensual o anualmente?', a: 'Aportar mensualmente maximiza la capitalización de intereses, ya que cada aportación empieza a rentar antes.' }
+      { q: '¿Qué es la Regla del 72?', a: 'Divide 72 entre la rentabilidad anual esperada para estimar cuántos años tardará tu dinero en duplicarse. Al 8% anual se duplica en unos 9 años (72 ÷ 8 = 9); al 6% anual tarda aproximadamente 12 años.' },
+      { q: '¿Es mejor aportar mensual o anualmente?', a: 'Aportar cada mes pone tu dinero a trabajar antes y te ayuda a mantener el hábito automático, además de promediar el precio de compra cuando los mercados suben y bajan.' },
+      { q: '¿Qué rentabilidad usar para simular fondos indexados?', a: 'Los índices globales de renta variable como el MSCI World han promediado históricamente entre un 7% y un 9% anual nominal a muy largo plazo, aunque con fuertes caídas temporales. Para estimar poder adquisitivo real tras inflación, conviene probar escenarios conservadores del 5% al 6%.' },
+      { q: '¿Cómo influyen los impuestos en el interés compuesto?', a: 'En productos donde tributas cada año por los intereses (como depósitos o cuentas remuneradas), pagas impuestos sobre cada cobro y reinviertes menos. En fondos de acumulación traspasables o vehículos con diferimiento fiscal, todo el capital bruto sigue componiendo hasta el momento del reembolso.' },
+      { q: '¿Cuál es la diferencia entre interés simple e interés compuesto?', a: 'El interés simple se calcula siempre sobre el capital inicial aportado. El interés compuesto suma los beneficios de cada periodo al capital acumulado, generando intereses sobre los propios intereses anteriores.' }
     ],
     tips: [
       'Cuanto antes empieces a invertir, mayor será el efecto multiplicador del interés compuesto sobre tus ahorros.',
@@ -1457,7 +1599,7 @@ for (const p of ALL_LANG_PAGES) {
           </div>
         </section>
 
-        <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+        <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
           <h3 style="font-size: 1.375rem; font-weight: 700; color: #0f172a; margin-bottom: 1.5rem;">${p.faqsTitle}</h3>
           <div style="display: flex; flex-direction: column; gap: 1rem;">
             ${p.faqs.map(f => `
@@ -1468,6 +1610,7 @@ for (const p of ALL_LANG_PAGES) {
             `).join('')}
           </div>
         </section>
+        ${p.extraHtml || ''}
       </main>
 
       <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-8 px-6 text-sm text-slate-500">

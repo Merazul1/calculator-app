@@ -33,9 +33,9 @@ export const PercentageArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">
-                David Vance
+                Merazul Khan
               </a>
-              , Senior Financial Modeler &amp; SmartCalcLab Quantitative Board
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <div className="flex items-center gap-4 text-slate-500">
@@ -168,7 +168,7 @@ export const PercentageArticle: React.FC = () => {
           </h2>
           <p className="leading-relaxed">
             All arithmetic models conform to standard algebraic definitions. Figures are rounded to two decimal places. 
-            For inquiries or corrections, contact <a href="mailto:support@smartcalclab.com" className="underline">support@smartcalclab.com</a>.
+            For inquiries or corrections, contact <a href="mailto:contact@smartcalclab.com" className="underline">contact@smartcalclab.com</a>.
           </p>
         </div>
 

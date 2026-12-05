@@ -33,9 +33,9 @@ export const SalaryArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">
-                Sarah Jenkins, CPA
+                Merazul Khan
               </a>
-              , Payroll &amp; Tax Accounting Specialist
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <div className="flex items-center gap-4 text-slate-500">
@@ -282,8 +282,8 @@ export const SalaryArticle: React.FC = () => {
             Tax Methodology &amp; Official Sources
           </h2>
           <p className="leading-relaxed">
-            All calculations incorporate official 2026 tax bracket brackets, standard deduction parameters ($16,100 single / $32,200 joint), 
-            and the 2026 Social Security cap ($184,500) released by the Internal Revenue Service and Social Security Administration. 
+            All calculations incorporate 2026 federal tax brackets, standard deduction parameters ($16,100 single / $32,200 joint), 
+            and the 2026 Social Security cap ($184,500) published by the Internal Revenue Service and Social Security Administration. 
             For exact payroll withholding methodology, consult{' '}
             <a
               href="https://www.irs.gov/publications/p15t"
@@ -292,7 +292,8 @@ export const SalaryArticle: React.FC = () => {
               className="text-indigo-600 dark:text-indigo-400 underline font-medium inline-flex items-center gap-1"
             >
               IRS Publication 15-T <ExternalLink className="w-3.5 h-3.5" />
-            </a>. This simulator is provided for educational planning only and does not constitute formal tax advice.
+            </a>. This simulator is provided for educational planning only and does not constitute formal tax advice. Corrections:{' '}
+            <a href="mailto:contact@smartcalclab.com" className="underline">contact@smartcalclab.com</a>.
           </p>
         </div>
 

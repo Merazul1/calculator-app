@@ -33,15 +33,15 @@ export const CurrencyArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">
-                David Vance
+                Merazul Khan
               </a>
-              , Senior Financial Modeler
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <div className="flex items-center gap-4 text-slate-500">
-            <span>Rate Feed: <strong>European Central Bank (ECB)</strong></span>
+            <span>Rate Feed: <strong>ECB (Frankfurter) &amp; ExchangeRate-API</strong></span>
             <span>•</span>
-            <span>Refreshed: <strong>Daily at 16:00 UTC</strong></span>
+            <span>Refreshed: <strong>Daily</strong></span>
           </div>
         </div>
 
@@ -214,7 +214,7 @@ export const CurrencyArticle: React.FC = () => {
             Foreign Exchange Methodology &amp; Sources
           </h2>
           <p className="leading-relaxed">
-            Indicative reference exchange rates are sourced via European Central Bank (ECB) reference publications and interbank liquidity feeds, updated daily. 
+            Daily reference exchange rates are fetched from the European Central Bank (via Frankfurter API) for major currencies and ExchangeRate-API for additional currencies, with built-in fallback estimates if offline. 
             For consumer protections surrounding international remittances, refer to the{' '}
             <a
               href="https://www.consumerfinance.gov/consumer-tools/sending-money/"
@@ -223,7 +223,7 @@ export const CurrencyArticle: React.FC = () => {
               className="text-indigo-600 dark:text-indigo-400 underline font-medium inline-flex items-center gap-1"
             >
               CFPB International Money Transfer Guides <ExternalLink className="w-3.5 h-3.5" />
-            </a>. Corrections: <a href="mailto:support@smartcalclab.com" className="underline">support@smartcalclab.com</a>.
+            </a>. Corrections: <a href="mailto:contact@smartcalclab.com" className="underline">contact@smartcalclab.com</a>.
           </p>
         </div>
 

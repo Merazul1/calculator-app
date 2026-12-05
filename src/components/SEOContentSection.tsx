@@ -21,7 +21,7 @@ export const SEOContentSection: React.FC<SEOContentSectionProps> = ({ seo }) => 
         <div className="flex flex-wrap items-center justify-between gap-3 p-3.5 mb-6 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-300">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
-            <span><strong className="text-slate-900 dark:text-white">Editorial Verification:</strong> Reviewed by <a href="/about" className="text-blue-600 dark:text-blue-400 font-semibold hover:underline">SmartCalcLab Editorial &amp; Quantitative Review Board</a></span>
+            <span><strong className="text-slate-900 dark:text-white">Author:</strong> <a href="/about" className="text-blue-600 dark:text-blue-400 font-semibold hover:underline">Merazul Khan</a> (Founder, SmartCalcLab)</span>
           </div>
           <div className="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
             <span>Last Recalibrated: <strong className="text-slate-800 dark:text-slate-200">November 2026</strong></span>

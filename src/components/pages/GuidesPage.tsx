@@ -22,7 +22,7 @@ export const GuidesPage: React.FC<GuidesPageProps> = ({ onSelectGuide, onNavigat
             Financial &amp; Health Calculation Guides
           </h1>
           <p className="text-base sm:text-lg text-blue-100/90 leading-relaxed">
-            In-depth educational guides, mathematical breakdowns, and actionable benchmarks crafted by the SmartCalcLab editorial team. Master your mortgage, paycheck withholdings, compound growth, and health metrics.
+            Plain-English calculation guides, worked examples, and public formula references maintained by Merazul Khan at SmartCalcLab. Master mortgages, paycheck withholdings, compound growth, and health metrics.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 mt-6 text-xs text-blue-200/80">

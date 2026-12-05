@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Language } from '../../types';
 import { TRANSLATIONS } from '../../translations';
-import { RefreshCw, ArrowRightLeft, TrendingUp, Info } from 'lucide-react';
+import { RefreshCw, ArrowRightLeft, Info } from 'lucide-react';
 
 interface CurrencyConverterProps {
   currentLang: Language;
@@ -30,6 +30,20 @@ const CURRENCIES: CurrencyInfo[] = [
   { code: 'JPY', name: 'Japanese Yen', symbol: '¥', flag: '🇯🇵', rateToUSD: 154.20 },
 ];
 
+const FX_CACHE_KEY = 'smartcalclab_fx_v1';
+const FX_CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+
+interface FxState {
+  rates: Record<string, number>;
+  status: 'loading' | 'live' | 'fallback';
+  sourceLabel: string;
+  updatedAt: string;
+}
+
+const DEFAULT_RATES: Record<string, number> = Object.fromEntries(
+  CURRENCIES.map((c) => [c.code, c.rateToUSD])
+);
+
 export const CurrencyConverter: React.FC<CurrencyConverterProps> = ({ currentLang }) => {
   const t = TRANSLATIONS[currentLang];
   
@@ -40,12 +54,117 @@ export const CurrencyConverter: React.FC<CurrencyConverterProps> = ({ currentLan
   const [fromCode, setFromCode] = useState<string>(defaultFrom);
   const [toCode, setToCode] = useState<string>(defaultTo);
   const [amount, setAmount] = useState<number>(1000);
+  const [fx, setFx] = useState<FxState>({
+    rates: DEFAULT_RATES,
+    status: 'loading',
+    sourceLabel: 'Loading daily rates...',
+    updatedAt: '',
+  });
+
+  useEffect(() => {
+    let cancelled = false;
+    const controller = new AbortController();
+
+    async function loadRates() {
+      try {
+        const cachedRaw = localStorage.getItem(FX_CACHE_KEY);
+        if (cachedRaw) {
+          const cached = JSON.parse(cachedRaw);
+          if (cached?.ts && Date.now() - cached.ts < FX_CACHE_TTL_MS && cached.rates) {
+            if (!cancelled) {
+              setFx({
+                rates: { ...DEFAULT_RATES, ...cached.rates },
+                status: 'live',
+                sourceLabel: cached.sourceLabel,
+                updatedAt: cached.updatedAt,
+              });
+            }
+            return;
+          }
+        }
+      } catch {
+        // Ignore storage errors
+      }
+
+      const [ecbRes, erRes] = await Promise.allSettled([
+        fetch('https://api.frankfurter.app/latest?from=USD', { signal: controller.signal }).then((r) =>
+          r.ok ? r.json() : Promise.reject(new Error('ECB fetch failed'))
+        ),
+        fetch('https://open.er-api.com/v6/latest/USD', { signal: controller.signal }).then((r) =>
+          r.ok ? r.json() : Promise.reject(new Error('ER fetch failed'))
+        ),
+      ]);
+
+      if (cancelled) return;
+
+      const mergedRates: Record<string, number> = { ...DEFAULT_RATES, USD: 1.0 };
+      const sources: string[] = [];
+      let updatedDate = '';
+
+      if (erRes.status === 'fulfilled' && erRes.value?.rates) {
+        for (const c of CURRENCIES) {
+          if (typeof erRes.value.rates[c.code] === 'number') {
+            mergedRates[c.code] = erRes.value.rates[c.code];
+          }
+        }
+        sources.push('ExchangeRate-API');
+        if (erRes.value.time_last_update_utc) {
+          const d = new Date(erRes.value.time_last_update_utc);
+          if (!Number.isNaN(d.getTime())) {
+            updatedDate = d.toISOString().slice(0, 10);
+          }
+        }
+      }
+
+      if (ecbRes.status === 'fulfilled' && ecbRes.value?.rates) {
+        for (const [code, val] of Object.entries(ecbRes.value.rates)) {
+          if (typeof val === 'number') {
+            mergedRates[code] = val;
+          }
+        }
+        sources.unshift('ECB (Frankfurter)');
+        if (!updatedDate && ecbRes.value.date) {
+          updatedDate = ecbRes.value.date;
+        }
+      }
+
+      if (sources.length > 0) {
+        const sourceLabel = sources.join(' & ');
+        const updatedAt = updatedDate || new Date().toISOString().slice(0, 10);
+        setFx({ rates: mergedRates, status: 'live', sourceLabel, updatedAt });
+        try {
+          localStorage.setItem(
+            FX_CACHE_KEY,
+            JSON.stringify({ ts: Date.now(), rates: mergedRates, sourceLabel, updatedAt })
+          );
+        } catch {
+          // Ignore storage errors
+        }
+      } else {
+        setFx({
+          rates: DEFAULT_RATES,
+          status: 'fallback',
+          sourceLabel: 'Built-in reference rates (live feed unreachable)',
+          updatedAt: '',
+        });
+      }
+    }
+
+    loadRates();
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, []);
 
   const fromCurr = CURRENCIES.find((c) => c.code === fromCode) || CURRENCIES[0];
   const toCurr = CURRENCIES.find((c) => c.code === toCode) || CURRENCIES[1];
 
+  const fromRate = fx.rates[fromCurr.code] ?? fromCurr.rateToUSD;
+  const toRate = fx.rates[toCurr.code] ?? toCurr.rateToUSD;
+
   // Exchange rate: 1 From = X To
-  const rate = (1 / fromCurr.rateToUSD) * toCurr.rateToUSD;
+  const rate = (1 / fromRate) * toRate;
   const inverseRate = 1 / rate;
   const convertedAmount = amount * rate;
 
@@ -146,6 +265,21 @@ export const CurrencyConverter: React.FC<CurrencyConverterProps> = ({ currentLan
           </div>
           <div className="text-xs sm:text-sm text-emerald-100 font-mono">
             1 {fromCurr.code} = {rate.toFixed(4)} {toCurr.code} &nbsp;|&nbsp; 1 {toCurr.code} = {inverseRate.toFixed(4)} {fromCurr.code}
+          </div>
+          <div className="mt-3 pt-2.5 border-t border-emerald-500/40 flex flex-wrap items-center justify-between gap-2 text-[11px] text-emerald-100/90">
+            <span>
+              {fx.status === 'live'
+                ? `Daily rates: ${fx.sourceLabel}${fx.updatedAt ? ` (${fx.updatedAt})` : ''}`
+                : fx.sourceLabel}
+            </span>
+            <a
+              href="https://www.exchangerate-api.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-white"
+            >
+              Rates by ExchangeRate-API &amp; ECB
+            </a>
           </div>
         </div>
 

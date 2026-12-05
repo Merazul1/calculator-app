@@ -33,15 +33,15 @@ export const BMIArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">
-                Dr. Elena Rostova
+                Merazul Khan
               </a>
-              , M.P.H. Biostatistics &amp; Health Metrics
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <div className="flex items-center gap-4 text-slate-500">
-            <span>Clinical Standard: <strong>WHO Guidelines</strong></span>
+            <span>Formula Standard: <strong>WHO Guidelines</strong></span>
             <span>•</span>
-            <span>Medically Reviewed: <strong>November 20, 2026</strong></span>
+            <span>Last Updated: <strong>November 2026</strong></span>
           </div>
         </div>
 
@@ -217,7 +217,7 @@ export const BMIArticle: React.FC = () => {
               className="text-indigo-600 dark:text-indigo-400 underline font-medium inline-flex items-center gap-1"
             >
               WHO Global Health Observatory BMI Classifications <ExternalLink className="w-3.5 h-3.5" />
-            </a>. This calculator is designed strictly for informational health screening and does not substitute for licensed medical examination. Corrections: <a href="mailto:support@smartcalclab.com" className="underline">support@smartcalclab.com</a>.
+            </a>. This calculator is provided strictly for educational health screening and is not medical advice or a substitute for clinical examination. Corrections: <a href="mailto:contact@smartcalclab.com" className="underline">contact@smartcalclab.com</a>.
           </p>
         </div>
 

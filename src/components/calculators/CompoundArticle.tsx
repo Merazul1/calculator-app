@@ -33,9 +33,9 @@ export const CompoundArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-indigo-600 dark:text-indigo-400 font-semibold hover:underline">
-                David Vance
+                Merazul Khan
               </a>
-              , Senior Financial Modeler
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <div className="flex items-center gap-4 text-slate-500">
@@ -204,7 +204,7 @@ export const CompoundArticle: React.FC = () => {
               className="text-indigo-600 dark:text-indigo-400 underline font-medium inline-flex items-center gap-1"
             >
               Investor.gov Educational Portal <ExternalLink className="w-3.5 h-3.5" />
-            </a>. Corrections: <a href="mailto:support@smartcalclab.com" className="underline">support@smartcalclab.com</a>.
+            </a>. Corrections: <a href="mailto:contact@smartcalclab.com" className="underline">contact@smartcalclab.com</a>.
           </p>
         </div>
 

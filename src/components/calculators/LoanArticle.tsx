@@ -41,9 +41,9 @@ export const LoanArticle: React.FC = () => {
             <span>
               By{' '}
               <a href="/about" className="text-blue-600 dark:text-blue-400 font-bold hover:underline">
-                David Vance
+                Merazul Khan
               </a>
-              , Senior Financial Analyst &amp; Modeler who built SmartCalcLab's calculation engine after analyzing complex French amortization loan offers.
+              , Founder &amp; Developer at SmartCalcLab
             </span>
           </div>
           <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
@@ -367,8 +367,8 @@ export const LoanArticle: React.FC = () => {
         </p>
         <p className="text-slate-500 dark:text-slate-400 text-xs pt-1">
           Disclaimer: This guide is published purely for informational and educational purposes and does not constitute formal underwriting or financial counsel. For questions or reader formula corrections, email{' '}
-          <a href="mailto:support@smartcalclab.com" className="text-blue-600 dark:text-blue-400 underline">
-            support@smartcalclab.com
+          <a href="mailto:contact@smartcalclab.com" className="text-blue-600 dark:text-blue-400 underline">
+            contact@smartcalclab.com
           </a>.
         </p>
       </section>

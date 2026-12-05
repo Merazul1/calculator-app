@@ -17,9 +17,10 @@ const sources = [
     seoTitle: 'Loan Calculator: Monthly Mortgage Estimator | SmartCalcLab',
     metaDesc: 'Estimate monthly mortgage or loan payments with taxes, insurance and PMI. See 15 vs 30 year costs, rate sensitivity and how extra payments cut interest.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'David Vance' },
-      { from: /\[one-line bio[^\]]*\]/g, to: 'Senior Financial Modeler & Quantitative Analyst' },
-      { from: /\[BIO\]/g, to: 'Senior Financial Modeler & Quantitative Analyst' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[one-line bio[^\]]*\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -29,8 +30,9 @@ const sources = [
     seoTitle: 'Salary Calculator: Gross to Net Pay (2026) | SmartCalcLab',
     metaDesc: 'Convert annual, monthly or hourly pay to take-home salary after 2026 federal tax, Social Security, Medicare and 401(k). Calculate raises and net bonuses.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'Sarah Jenkins, CPA' },
-      { from: /\[BIO\]/g, to: 'Payroll & Tax Accounting Specialist' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -40,8 +42,9 @@ const sources = [
     seoTitle: 'Auto Loan Calculator: Car Payment & APR | SmartCalcLab',
     metaDesc: 'Calculate your monthly car payment with sales tax, trade-in and down payment. Compare 48 to 84 month terms and see how APR and negative equity change cost.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'Marcus Thorne' },
-      { from: /\[BIO\]/g, to: 'Consumer Credit & Auto Lending Specialist' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -51,10 +54,12 @@ const sources = [
     seoTitle: 'Currency Converter: Mid-Market Rates & Fees | SmartCalcLab',
     metaDesc: 'Convert 30+ currencies at mid-market rates and see what banks, cards and transfer services really charge through exchange-rate markups. Free and accurate.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'David Vance' },
-      { from: /\[BIO\]/g, to: 'Senior Financial Modeler' },
-      { from: /\[RATE SOURCE\]/g, to: 'European Central Bank (ECB) and interbank foreign exchange markets' },
-      { from: /\[REFRESH INTERVAL\]/g, to: 'daily at 16:00 UTC' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /\[RATE SOURCE\]/g, to: 'the European Central Bank (via Frankfurter API) and ExchangeRate-API' },
+      { from: /every \[REFRESH INTERVAL\]/g, to: 'daily' },
+      { from: /\[REFRESH INTERVAL\]/g, to: '24 hours' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -64,10 +69,10 @@ const sources = [
     seoTitle: 'BMI Calculator: Metric, Imperial & Ranges | SmartCalcLab',
     metaDesc: 'Calculate BMI in kg/cm or lb/in, see WHO adult categories, healthy weight ranges, and why BMI can mislead athletes, older adults and Asian populations.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'Dr. Elena Rostova' },
-      { from: /\[BIO\]/g, to: 'M.P.H. Biostatistics & Health Metrics' },
-      { from: /\[NAME, CREDENTIAL\]/g, to: 'Dr. Elena Rostova, M.P.H.' },
-      { from: /\[DATE\]/g, to: 'November 20, 2026' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /\s*·\s*Medically reviewed by \[NAME, CREDENTIAL\] on \[DATE\]/g, to: ' · Informational WHO formula guide (not medical advice)' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -77,8 +82,9 @@ const sources = [
     seoTitle: 'Compound Interest Calculator: Growth & Fees | SmartCalcLab',
     metaDesc: 'See how savings grow with compound interest and monthly deposits. Real worked examples on starting early, fund fees drag, inflation and the Rule of 72.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'David Vance' },
-      { from: /\[BIO\]/g, to: 'Senior Financial Modeler' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   },
   {
@@ -88,8 +94,9 @@ const sources = [
     seoTitle: 'Percentage Calculator: Discounts & Change | SmartCalcLab',
     metaDesc: 'Calculate percent of a number, percentage increase or decrease, discounts and reverse percentages. Includes stacked discounts, GST and margin vs markup.',
     replacements: [
-      { from: /\[YOUR NAME\]/g, to: 'David Vance' },
-      { from: /\[BIO\]/g, to: 'Senior Financial Modeler & SmartCalcLab Review Board' }
+      { from: /\[YOUR NAME\]/g, to: 'Merazul Khan' },
+      { from: /\[BIO\]/g, to: 'Founder & Developer at SmartCalcLab' },
+      { from: /support@smartcalclab\.com/g, to: 'contact@smartcalclab.com' }
     ]
   }
 ];

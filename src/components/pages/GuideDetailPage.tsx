@@ -63,7 +63,7 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ slug, onNaviga
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-emerald-500 flex-shrink-0" />
             <span>
-              <strong>Editorial Authors:</strong> {guide.author}
+              <strong>Author:</strong> {guide.author}
             </span>
           </div>
           <div>
