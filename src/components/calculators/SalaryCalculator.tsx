@@ -115,7 +115,7 @@ export const SalaryCalculator: React.FC<SalaryCalculatorProps> = ({ currentLang 
           </div>
           <div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {t.tools.salary.name}
+              {currentLang === 'en' ? 'Salary Calculator' : t.tools.salary.name}
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {t.tools.salary.shortDesc}

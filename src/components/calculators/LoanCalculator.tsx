@@ -250,7 +250,7 @@ export const LoanCalculator: React.FC<LoanCalculatorProps> = ({ currentLang }) =
           </div>
           <div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {mode === 'mortgage' ? 'Mortgage Cost Estimator & Calculator' : t.tools.loan.name}
+              {currentLang === 'en' ? 'Loan Calculator' : t.tools.loan.name}
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {mode === 'mortgage'

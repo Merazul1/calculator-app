@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { TRANSLATIONS } from '../src/translations/index.ts'
+import { GUIDES as FULL_GUIDES } from '../src/data/guides.ts'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
@@ -855,7 +856,7 @@ for (const page of LEGAL_PAGES) {
         </section>
 
         <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.75rem; margin-bottom: 3rem;">
-          ${GUIDES.map(g => `
+          ${FULL_GUIDES.map(g => `
             <article style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
@@ -907,8 +908,8 @@ for (const page of LEGAL_PAGES) {
   console.log('[prerender] Rendered: /guides Hub')
 }
 
-// 4. Pre-render Individual Guides (/guides/:slug)
-for (const guide of GUIDES) {
+// 4. Pre-render Individual Guides (/guides/:slug) using full sections, tables, callouts & FAQs from src/data/guides.ts
+for (const guide of FULL_GUIDES) {
   let html = template
   const canonicalUrl = `https://smartcalclab.com/guides/${guide.slug}`
   
@@ -916,6 +917,78 @@ for (const guide of GUIDES) {
   html = html.replace(/<meta name="title" content=".*?" \/>/, `<meta name="title" content="${guide.title} | SmartCalcLab" />`)
   html = html.replace(/<meta name="description" content=".*?" \/>/, `<meta name="description" content="${guide.summary}" />`)
   html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="${canonicalUrl}" />`)
+  html = html.replace(/<meta property="og:title" content=".*?" \/>/, `<meta property="og:title" content="${guide.title} | SmartCalcLab" />`)
+  html = html.replace(/<meta property="og:description" content=".*?" \/>/, `<meta property="og:description" content="${guide.summary}" />`)
+  html = html.replace(/<meta property="og:url" content=".*?" \/>/, `<meta property="og:url" content="${canonicalUrl}" />`)
+
+  const sectionsHtml = guide.sections.map((sec) => {
+    const paragraphsHtml = sec.paragraphs
+      .map((p) => `<p style="font-size: 1.02rem; color: #334155; line-height: 1.8; margin-bottom: 1.15rem;">${p}</p>`)
+      .join('')
+    const tableHtml = sec.table
+      ? `<div style="overflow-x: auto; margin: 1.5rem 0; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+            <thead>
+              <tr style="background: #f8fafc; border-bottom: 1px solid #e2e8f0;">
+                ${sec.table.headers.map((h) => `<th style="padding: 0.75rem 1rem; font-weight: 700; color: #0f172a;">${h}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${sec.table.rows.map((row) => `<tr style="border-bottom: 1px solid #f1f5f9;">${row.map((cell) => `<td style="padding: 0.75rem 1rem; color: #334155;">${cell}</td>`).join('')}</tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`
+      : ''
+    const calloutHtml = sec.callout
+      ? `<div style="margin: 1.25rem 0; padding: 1rem 1.25rem; background: #eff6ff; border-left: 4px solid #2563eb; border-radius: 0.5rem;">
+          <strong style="display: block; color: #1e40af; font-size: 0.875rem; margin-bottom: 0.25rem;">${sec.callout.title}</strong>
+          <p style="margin: 0; font-size: 0.875rem; color: #1e3a8a; line-height: 1.6;">${sec.callout.text}</p>
+        </div>`
+      : ''
+    return `<section style="margin-bottom: 2rem;">
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin-bottom: 0.85rem;">${sec.heading}</h2>
+        ${paragraphsHtml}
+        ${tableHtml}
+        ${calloutHtml}
+      </section>`
+  }).join('')
+
+  const faqsHtml = guide.faqs?.length
+    ? `<section style="margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid #e2e8f0;">
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin-bottom: 1rem;">Frequently Asked Questions</h2>
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+          ${guide.faqs.map((f) => `<div style="padding: 1rem 1.25rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+              <h3 style="font-size: 1rem; font-weight: 700; color: #0f172a; margin: 0 0 0.4rem;">${f.q}</h3>
+              <p style="font-size: 0.9rem; color: #475569; margin: 0; line-height: 1.6;">${f.a}</p>
+            </div>`).join('')}
+        </div>
+      </section>`
+    : ''
+
+  if (guide.faqs?.length) {
+    const guideSchema = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          headline: guide.title,
+          description: guide.summary,
+          author: { '@type': 'Person', name: guide.author },
+          publisher: { '@type': 'Organization', name: 'SmartCalcLab', url: 'https://smartcalclab.com' },
+          mainEntityOfPage: canonicalUrl,
+        },
+        {
+          '@type': 'FAQPage',
+          mainEntity: guide.faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        },
+      ],
+    }
+    html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${JSON.stringify(guideSchema, null, 2)}\n    </script>`)
+  }
 
   const guideHtml = `
       <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 py-4 px-6">
@@ -955,7 +1028,7 @@ for (const guide of GUIDES) {
           </p>
 
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 0.875rem 1.25rem; font-size: 0.8125rem; color: #475569; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
-            <span>🛡️ <strong>Editorial Byline:</strong> ${guide.author}</span>
+            <span><strong>Editorial Byline:</strong> ${guide.author}</span>
             <span>Reviewed Standards: <strong>${guide.reviewedBy}</strong></span>
           </div>
         </header>
@@ -973,7 +1046,8 @@ for (const guide of GUIDES) {
 
         <!-- Article Body Content -->
         <article style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2.5rem; margin-bottom: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-          ${guide.paragraphs.map(p => `<p style="font-size: 1.05rem; color: #334155; line-height: 1.8; margin-bottom: 1.5rem;">${p}</p>`).join('')}
+          ${sectionsHtml}
+          ${faqsHtml}
         </article>
 
         <!-- Return to Guides -->

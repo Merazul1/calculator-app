@@ -1,6 +1,38 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.smartcalclab.com"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "(?<lang>es|pt|fr|de|ar|hi)"
+        }
+      ],
+      "destination": "https://smartcalclab.com/:lang",
+      "permanent": true
+    },
+    {
+      "source": "/:page(salary|loan|autoloan|currency|bmi|percentage|compound)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.smartcalclab.com"
+        },
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "(?<lang>es|pt|fr|de|ar|hi)"
+        }
+      ],
+      "destination": "https://smartcalclab.com/:lang/:page",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

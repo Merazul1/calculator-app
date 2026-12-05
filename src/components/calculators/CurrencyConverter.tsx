@@ -63,7 +63,7 @@ export const CurrencyConverter: React.FC<CurrencyConverterProps> = ({ currentLan
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-            {t.tools.currency.name}
+            {currentLang === 'en' ? 'Currency Converter' : t.tools.currency.name}
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             {t.tools.currency.shortDesc}

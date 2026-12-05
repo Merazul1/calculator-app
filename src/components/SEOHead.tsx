@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Language, PageId, ToolId } from '../types';
 import { TRANSLATIONS } from '../translations';
 import { LANG_CODES, SITE, absUrl, buildPath, isLocalizedPage } from '../lib/routes';
+import { GUIDES } from '../data/guides';
 
 interface SEOHeadProps {
   currentLang: Language;
@@ -19,8 +20,30 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
   useEffect(() => {
     const canonicalUrl = absUrl(currentLang, currentPage, guideSlug);
 
-    // Guides: English-only URL; title/meta come from the prerendered HTML
+    // Guides: English-only URL; update title/desc dynamically on SPA navigation
     if (currentPage === 'guides') {
+      const guide = guideSlug ? GUIDES.find((g) => g.slug === guideSlug) : null;
+      const gTitle = guide
+        ? `${guide.title} | ${t.siteName}`
+        : 'Financial, Mortgage & Health Educational Guides | SmartCalcLab';
+      const gDesc = guide
+        ? guide.summary
+        : 'In-depth financial calculation guides, mortgage amortization schedules, take-home pay tax withholdings, and health metrics published by SmartCalcLab.';
+      document.title = gTitle;
+      const setGuideMeta = (attr: string, key: string, val: string) => {
+        let el = document.querySelector(`meta[${attr}="${key}"]`);
+        if (!el) {
+          el = document.createElement('meta');
+          el.setAttribute(attr, key);
+          document.head.appendChild(el);
+        }
+        el.setAttribute('content', val);
+      };
+      setGuideMeta('name', 'description', gDesc);
+      setGuideMeta('name', 'title', gTitle);
+      setGuideMeta('property', 'og:title', gTitle);
+      setGuideMeta('property', 'og:description', gDesc);
+      setGuideMeta('property', 'og:url', canonicalUrl);
       let c = document.querySelector('link[rel="canonical"]');
       if (!c) {
         c = document.createElement('link');

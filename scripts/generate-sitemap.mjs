@@ -1,14 +1,17 @@
 // Writes public/sitemap.xml: every language URL + hreflang alternates (runs before vite build)
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 
 const SITE = 'https://smartcalclab.com'
 const LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ar', 'hi']
 const LOCALIZED = ['', 'salary', 'loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound']
+
+// Read all guide slugs directly from src/data/guides.ts so sitemap never misses a guide
+const guidesSrc = readFileSync('src/data/guides.ts', 'utf8')
+const guideSlugs = [...guidesSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => `guides/${m[1]}`)
+
 const ENGLISH_ONLY = [
   'about', 'contact', 'privacy', 'terms', 'disclaimer', 'guides',
-  'guides/mortgage-amortization-piti-guide', 'guides/gross-vs-net-salary-guide',
-  'guides/auto-loan-financing-guide', 'guides/compound-interest-wealth-guide',
-  'guides/bmi-body-composition-guide', 'guides/currency-exchange-bank-fees-guide',
+  ...guideSlugs,
 ]
 
 const url = (l, p) => SITE + (l === 'en' ? (p ? `/${p}` : '/') : p ? `/${l}/${p}` : `/${l}`)

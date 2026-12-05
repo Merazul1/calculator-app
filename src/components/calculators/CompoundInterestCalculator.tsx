@@ -70,7 +70,7 @@ export const CompoundInterestCalculator: React.FC<CompoundInterestCalculatorProp
         </div>
         <div>
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-            {t.tools.compound.name}
+            {currentLang === 'en' ? 'Compound Interest Calculator' : t.tools.compound.name}
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             {t.tools.compound.shortDesc}

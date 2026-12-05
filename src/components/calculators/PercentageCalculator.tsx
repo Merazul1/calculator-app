@@ -43,7 +43,7 @@ export const PercentageCalculator: React.FC<PercentageCalculatorProps> = ({ curr
           </div>
           <div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {t.tools.percentage.name}
+              {currentLang === 'en' ? 'Percentage Calculator' : t.tools.percentage.name}
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {t.tools.percentage.shortDesc}

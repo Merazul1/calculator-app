@@ -171,9 +171,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Compute monthly loan and mortgage payments, down payment, property taxes, insurance, and amortization schedule.',
         category: 'finance',
         seo: {
-          title: 'Loan Calculator - Mortgage & Payment Estimator',
+          title: 'Loan Calculator: Monthly Mortgage Estimator',
           subtitle: 'Accurately compute monthly mortgage payments, calculate down payment savings, property taxes, homeowners insurance, and analyze your principal vs interest chart.',
-          metaDesc: 'Free loan calculator to compute monthly mortgage and loan payments with taxes, insurance, down payment, interest rates, and full amortization schedule.',
+          metaDesc: 'Estimate monthly mortgage or loan payments with taxes, insurance and PMI. See 15 vs 30 year costs, rate sensitivity and how extra payments cut interest.',
           badge: 'High Precision Loan & Mortgage Tool',
           introParagraphs: [
             'Estimating your total monthly homeownership cost is the most critical step before shopping for real estate or negotiating a home loan. Our free Mortgage Cost Estimator and Loan Calculator allows you to compute your exact monthly mortgage payment, factoring in principal, interest, property taxes, homeowners insurance (hazard insurance), and private mortgage insurance (PMI).',
@@ -209,9 +209,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Calculate monthly car payments, trade-in value, down payment, sales tax, and loan amortization.',
         category: 'finance',
         seo: {
-          title: 'Auto Loan Calculator | Car Payment & Interest Estimator with Trade-in & Tax',
+          title: 'Auto Loan Calculator: Car Payment & APR',
           subtitle: 'Estimate monthly car financing payments, trade-in credit, sales tax, APR, and total loan interest.',
-          metaDesc: 'Free auto loan calculator and car payment estimator. Compute monthly car financing payments, trade-in value, down payment, sales tax, and amortization.',
+          metaDesc: 'Calculate your monthly car payment with sales tax, trade-in and down payment. Compare 48 to 84 month terms and see how APR and negative equity change cost.',
           badge: 'High Precision Auto Tool',
           introParagraphs: [
             'Financing a new or used vehicle is one of the most common and significant recurring monthly expenses. Our free Auto Loan and Car Payment Calculator computes your exact monthly car loan payment, accounting for vehicle purchase price, cash down payment, trade-in allowance, state/local sales tax, and dealership loan APR.',
@@ -246,9 +246,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Convert between world currencies with live market rates and fee estimates.',
         category: 'finance',
         seo: {
-          title: 'Live Currency Exchange Rate Converter | Real-Time Rates',
+          title: 'Currency Converter: Mid-Market Rates & Fees',
           subtitle: 'Instantly convert USD, EUR, GBP, MXN, INR, SAR, and 30+ global currencies.',
-          metaDesc: 'Convert global currencies instantly with live updated exchange rates. Free tool for travelers, international business, and remittances.',
+          metaDesc: 'Convert 30+ currencies at mid-market rates and see what banks, cards and transfer services really charge through exchange-rate markups. Free and accurate.',
           badge: 'High Demand Utility',
           introParagraphs: [
             'Currency fluctuations impact everything from international travel and e-commerce shopping to overseas wire transfers and business invoices.',
@@ -281,9 +281,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Calculate Body Mass Index (BMI) in kg & cm, check WHO healthy weight charts, and ideal body weight.',
         category: 'health',
         seo: {
-          title: 'Body Mass Index (BMI) Calculator (kg & cm) | WHO Chart',
+          title: 'BMI Calculator: Metric, Imperial & Ranges',
           subtitle: 'Accurately calculate BMI using metric (cm & kg) or imperial units. Check WHO health categories and ideal weight ranges.',
-          metaDesc: 'Free Body Mass Index (BMI) calculator for kg and cm. Instant metric BMI calculation, WHO category classification, and healthy weight range.',
+          metaDesc: 'Calculate BMI in kg/cm or lb/in, see WHO adult categories, healthy weight ranges, and why BMI can mislead athletes, older adults and Asian populations.',
           badge: 'WHO Metric Standards',
           introParagraphs: [
             'Body Mass Index (BMI) is a recognized screening benchmark used by physicians and public health organizations worldwide to assess whether a person has a healthy body weight for their height.',
@@ -318,9 +318,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Calculate percentage changes, find X% of Y, and compute sales discounts with tax.',
         category: 'daily',
         seo: {
-          title: 'Online Percentage & Discount Calculator | 3-in-1 Math Tool',
+          title: 'Percentage Calculator: Discounts & Change',
           subtitle: 'Effortlessly solve percentage increases, shopping sale discounts, and proportions.',
-          metaDesc: 'Free 3-in-1 percentage calculator: calculate percentage of a number, percentage difference/change, and final discount prices with sales tax.',
+          metaDesc: 'Calculate percent of a number, percentage increase or decrease, discounts and reverse percentages. Includes stacked discounts, GST and margin vs markup.',
           badge: 'Daily Math Utility',
           introParagraphs: [
             'Percentages are an everyday math necessity, whether you are calculating a discount on retail clothes, computing sales tax, figuring out a restaurant tip, or evaluating year-over-year revenue growth.',
@@ -353,9 +353,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'See how your investments and savings grow over time with compounding returns.',
         category: 'finance',
         seo: {
-          title: 'Compound Interest Calculator – Savings & Investment Growth',
+          title: 'Compound Interest Calculator: Growth & Fees',
           subtitle: 'Simulate the power of compounding interest, regular contributions, and annual growth.',
-          metaDesc: 'Free compound interest calculator. Calculate future investment value, interest earned, and wealth accumulation with monthly or annual contributions.',
+          metaDesc: 'See how savings grow with compound interest and monthly deposits. Real worked examples on starting early, fund fees drag, inflation and the Rule of 72.',
           badge: 'Wealth & Investment Tool',
           introParagraphs: [
             'Albert Einstein famously called compound interest the eighth wonder of the world: "He who understands it, earns it; he who doesn\'t, pays it."',
@@ -388,9 +388,9 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
         shortDesc: 'Calculate annual to gross wages, hourly to yearly pay, income tax deductions, and net take-home salary.',
         category: 'finance',
         seo: {
-          title: 'US Salary Calculator - Gross to Net Paycheck',
+          title: 'Salary Calculator: Gross to Net Pay (2026)',
           subtitle: 'Convert between annual salary, monthly pay, and hourly wages to calculate your exact net take-home paycheck after federal, state, and local taxes.',
-          metaDesc: 'Free US salary calculator to convert hourly, monthly, and annual pay to net take-home pay after federal and state taxes. Calculate your paycheck now.',
+          metaDesc: 'Convert annual, monthly or hourly pay to take-home salary after 2026 federal tax, Social Security, Medicare and 401(k). Calculate raises and net bonuses.',
           badge: 'Annual & Gross Wage Converter',
           introParagraphs: [
             'Calculating your net take-home pay from your gross pay is essential when evaluating job offers, planning income growth, or budgeting monthly household expenses against median income benchmarks. Our free Annual to Gross and Net Salary Calculator converts between hourly rate, monthly wage, and annual salary, projecting your spendable paycheck after federal income tax, state income tax, local income tax, and statutory payroll deductions.',

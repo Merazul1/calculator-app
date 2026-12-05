@@ -80,7 +80,7 @@ export const BMICalculator: React.FC<BMICalculatorProps> = ({ currentLang }) => 
           </div>
           <div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {t.tools.bmi.name}
+              {currentLang === 'en' ? 'BMI Calculator' : t.tools.bmi.name}
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {t.tools.bmi.shortDesc}

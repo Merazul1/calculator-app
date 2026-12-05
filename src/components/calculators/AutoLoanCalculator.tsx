@@ -165,7 +165,7 @@ export const AutoLoanCalculator: React.FC<AutoLoanCalculatorProps> = ({ currentL
           </div>
           <div>
             <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              {t.tools.autoloan?.name || 'Auto Loan & Car Payment Calculator'}
+              {currentLang === 'en' ? 'Auto Loan Calculator' : (t.tools.autoloan?.name || 'Auto Loan & Car Payment Calculator')}
             </h1>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {t.tools.autoloan?.shortDesc || 'Calculate monthly car payments, trade-in allowance, sales tax, and APR interest.'}
