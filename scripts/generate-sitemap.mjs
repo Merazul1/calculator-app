@@ -10,7 +10,7 @@ const guidesSrc = readFileSync('src/data/guides.ts', 'utf8')
 const guideSlugs = [...guidesSrc.matchAll(/slug:\s*'([^']+)'/g)].map((m) => `guides/${m[1]}`)
 
 const ENGLISH_ONLY = [
-  'about', 'contact', 'privacy', 'terms', 'disclaimer', 'guides',
+  'about', 'contact', 'privacy', 'terms', 'disclaimer', 'methodology', 'guides',
   'es/calculadora-fondos-indexados',
   ...guideSlugs,
 ]

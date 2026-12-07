@@ -226,6 +226,10 @@
       "destination": "/disclaimer.html"
     },
     {
+      "source": "/methodology",
+      "destination": "/methodology.html"
+    },
+    {
       "source": "/guides",
       "destination": "/guides.html"
     },

@@ -4,7 +4,7 @@ export const SITE = 'https://smartcalclab.com';
 export const LANG_CODES: Language[] = ['en', 'es', 'pt', 'fr', 'de', 'ar', 'hi'];
 export const VALID_PAGES: PageId[] = [
   'home', 'loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound', 'salary', 'indexfunds',
-  'privacy', 'terms', 'about', 'contact', 'disclaimer', 'guides',
+  'privacy', 'terms', 'about', 'contact', 'disclaimer', 'guides', 'methodology',
 ];
 
 // Pages that get /es/..., /pt/... URLs (prerendered per language in scripts/prerender.mjs).

@@ -50,10 +50,7 @@ export const SalaryArticle: React.FC = () => {
             Start with the paycheck, not the formula
           </h2>
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
-            A salary offer is a gross headline number. What reaches your bank account each payday is significantly smaller, 
-            and the exact difference depends on your filing status, retirement contributions, state residency, and payroll rules 
-            that most people never see broken down. The calculator above computes the exact numbers. 
-            This comprehensive guide explains each step so you can sanity-check any result, including your employer&apos;s payroll stubs.
+            A salary offer is a gross headline number. What reaches your bank account depends on filing status, retirement contributions, state residency, and payroll rules. The calculator above does not apply those rules. It subtracts the two percentages you set. The walk-through below is a separate single-filer federal example, so you can see what a real bracket calculation includes.
           </p>
         </div>
       </section>
@@ -64,7 +61,7 @@ export const SalaryArticle: React.FC = () => {
           Worked Example: A $75,000 Salary, Single Filer (2026 Tax Rules)
         </h2>
         <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-          The figures below reflect the 2026 IRS federal rules for an unmarried individual with no dependents, taking the standard deduction, before any state or local taxes:
+          This table is not the calculator output. It is a manual single-filer example using a standard deduction and progressive federal brackets, before state tax. To match it in the box above you would have to choose one blended tax rate yourself. The box will not apply the brackets for you.
         </p>
 
         <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700/80">
@@ -282,9 +279,8 @@ export const SalaryArticle: React.FC = () => {
             Tax Methodology &amp; Official Sources
           </h2>
           <p className="leading-relaxed">
-            All calculations incorporate 2026 federal tax brackets, standard deduction parameters ($16,100 single / $32,200 joint), 
-            and the 2026 Social Security cap ($184,500) published by the Internal Revenue Service and Social Security Administration. 
-            For exact payroll withholding methodology, consult{' '}
+            The salary box on this page applies the two percentages you set. It does not apply federal tax brackets, the standard deduction, or the Social Security wage cap. 
+            The bracket explanation above is background reading. For the withholding tables employers actually use, consult{' '}
             <a
               href="https://www.irs.gov/publications/p15t"
               target="_blank"

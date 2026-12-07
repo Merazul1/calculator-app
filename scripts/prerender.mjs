@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { TRANSLATIONS } from '../src/translations/index.ts'
 import { GUIDES as FULL_GUIDES } from '../src/data/guides.ts'
+import { TOOL_NOTES, METHOD_INTRO, METHOD_UPDATED, HOME_NOTES } from '../src/data/calculatorNotes.ts'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
@@ -23,23 +24,23 @@ const TOOLS = [
     shortDesc: 'Calculate annual to gross wages, hourly to yearly pay, income tax deductions, and net take-home salary.',
     title: 'US Salary Calculator - Gross to Net Paycheck',
     subtitle: 'Convert between annual salary, monthly pay, and hourly wages to calculate your exact net take-home paycheck after federal, state, and local taxes.',
-    metaDesc: 'Free US salary calculator to convert hourly, monthly, and annual pay to net take-home pay after federal and state taxes. Calculate your paycheck now.',
-    badge: 'Annual & Gross Wage Converter',
+    metaDesc: 'Estimate take-home pay from a gross wage. Enter your own income-tax and social-contribution rates. The US default is 15% plus 7.65% FICA, not a full IRS bracket calculation.',
+    badge: 'Flat-rate paycheck estimate',
     introParagraphs: [
-      'Calculating your net take-home pay from your gross pay is essential when evaluating job offers, planning income growth, or budgeting monthly household expenses against median income benchmarks. Our free Annual to Gross and Net Salary Calculator converts between hourly rate, monthly wage, and annual salary, projecting your spendable paycheck after federal income tax, state income tax, local income tax, and statutory payroll deductions.',
-      'Whether your compensation is distributed across 52 weekly pay periods, 26 bi-weekly periods, or 24 semi-monthly pay intervals, this tool gives you an accurate schedule. It factors in non-wage income, pre-tax contributions (such as traditional 401k and health plans), post-tax contributions (like Roth IRAs), standard W-4 information aligned with IRS Publication 15-T withholding methods, self-employment tax (SECA), and potential wages garnishment.'
+      'This calculator answers one question: if a flat percentage comes out for income tax and another flat percentage comes out for social contributions, what is left? On the US preset those rates are 15% and 7.65%. A $60,000 salary then nets $46,410 a year, or $3,867.50 a month over 12 pays.',
+      'It does not apply IRS tax brackets, the standard deduction, Form W-4, a 401(k), or the Social Security wage cap. Country buttons only fill the two rates (and, for Spain, switch the year to 14 pays). The guides on this site explain how real brackets work; they are not wired into this box.'
     ],
-    howItWorksTitle: 'How to Calculate Net Take-Home Pay',
+    howItWorksTitle: 'How the net-pay estimate is built',
     howItWorksSteps: [
-      { step: '1. Select Wage Frequency & Gross Pay', desc: 'Specify your annual salary, monthly compensation, or hourly rate across 2,080 annual working hours (or 24 semi-monthly pay periods).' },
-      { step: '2. Estimate Federal, State & Local Withholding', desc: 'Apply IRS Publication 15-T withholding guidelines, state income tax brackets, and local taxes to determine your taxable income.' },
-      { step: '3. Include Pre-Tax Deductions & Contributions', desc: 'Factor in pre-tax contributions (401k, HSA, health insurance), self-employment tax, or court-ordered wages garnishment to find net take-home pay.' }
+      { step: '1. Enter the gross wage', desc: 'Type an annual salary, a monthly wage, or an hourly rate. Hourly pay is multiplied by 2,080 hours (52 weeks × 40 hours).' },
+      { step: '2. Set the two rates', desc: 'The first rate is treated as income tax. The second is treated as a social contribution such as FICA. Both are applied to the full gross wage.' },
+      { step: '3. Read net pay', desc: 'Net = gross − gross × tax rate − gross × social rate. Divide by 12, or by 14 on the Spain preset, for one paycheck.' }
     ],
-    formulaTitle: 'Net Salary & Paycheck Formula',
-    formulaMath: 'Net Pay = Gross Pay - (Federal Income Tax + State Tax + Local Tax + FICA) - (Pre-Tax Deductions + Post-Tax Withholdings)',
-    formulaExplanation: 'Gross pay is your total earned compensation before any withholdings. Taxable income equals gross earnings minus allowable pre-tax deductions. Your net take-home pay is the final amount deposited into your bank account after all income tax withholding and benefit deductions.',
-    exampleTitle: 'Sample Salary Breakdown ($65,000 Annual Salary)',
-    exampleText: 'An annual gross salary of $65,000 equals $5,416.67 per month, $2,500.00 semi-monthly (24 pay periods), or $31.25/hour. Subtracting 14% federal income tax ($9,100), 5% state income tax ($3,250), 7.65% FICA ($4,972.50), and $200/mo in pre-tax retirement contributions ($2,400) leaves an estimated net annual take-home pay of $45,277.50, or $3,773.13 per month.',
+    formulaTitle: 'Net pay formula used on this page',
+    formulaMath: 'Net = Gross × (1 − tax rate − social rate)',
+    formulaExplanation: 'Both rates apply to the full gross amount. They are not progressive, and the second rate is not capped. A $60,000 gross wage at 15% and 7.65% nets $46,410.',
+    exampleTitle: 'Default US preset on $60,000',
+    exampleText: '$60,000 × 15% = $9,000 income tax. $60,000 × 7.65% = $4,590 social contribution. Net pay is $46,410 a year ($3,867.50 a month). Gross hourly pay is $60,000 / 2,080 = $28.85. If your real combined rate is different, move the sliders. The page will not look the rate up.',
     faqsTitle: 'Salary, Paycheck & Tax Withholding FAQs',
     faqs: [
       {
@@ -48,7 +49,7 @@ const TOOLS = [
       },
       {
         q: 'How do you calculate gross salary to net take-home pay?',
-        a: 'To find your net take-home pay, subtract all statutory deductions from your gross earnings: Net Pay = Gross Pay - (Federal Income Tax + State Tax + Local Tax + 7.65% FICA) - Pre-tax & Post-tax Deductions. Pre-tax contributions such as traditional 401(k), HSA, and health insurance reduce your taxable gross income before income taxes are calculated.'
+        a: 'On this page, net pay is gross times (1 − the tax rate you enter − the social rate you enter). A real paycheck can also subtract pre-tax 401(k) contributions, health premiums, and local tax. Those lines are not separate inputs here. Lower the gross wage if you want to approximate a pre-tax deduction.'
       },
       {
         q: 'What is the difference between bi-weekly (26 pay periods) and semi-monthly (24 pay periods)?',
@@ -810,6 +811,76 @@ for (const page of LEGAL_PAGES) {
   console.log(`[prerender] Rendered: /${page.key}`)
 }
 
+// 2b. Formula record (/methodology), generated from src/data/calculatorNotes.ts
+{
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  const sections = TOOL_NOTES.map((note) => `
+    <section id="${note.id}" style="margin-top: 2.5rem;">
+      <h2 style="font-size: 1.5rem; font-weight: 800; color: #0f172a;">${esc(note.name)}</h2>
+      <p><a href="${note.path}" style="color: #2563eb; font-weight: 600;">Open the calculator</a></p>
+      <p style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #0f172a; color: #fde68a; padding: 1rem; border-radius: 0.75rem;">${esc(note.formula)}</p>
+      <h3 style="font-size: 1.05rem; font-weight: 700;">What it includes</h3>
+      <ul>${note.does.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>
+      <h3 style="font-size: 1.05rem; font-weight: 700;">What it leaves out</h3>
+      <ul>${note.doesNot.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>
+      <h3 style="font-size: 1.05rem; font-weight: 700;">${esc(note.exampleTitle)}</h3>
+      ${note.example.map((para) => `<p>${esc(para)}</p>`).join('')}
+      ${note.table ? `<table style="width: 100%; border-collapse: collapse; font-size: 0.875rem;"><thead><tr>${note.table.headers.map((h) => `<th style="text-align: left; border-bottom: 1px solid #e2e8f0; padding: 0.4rem;">${esc(h)}</th>`).join('')}</tr></thead><tbody>${note.table.rows.map((row) => `<tr>${row.map((cell) => `<td style="border-bottom: 1px solid #f1f5f9; padding: 0.4rem;">${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}
+      <ul>${note.sources.map((source) => `<li><a href="${source.href}" style="color: #2563eb;">${esc(source.label)}</a></li>`).join('')}</ul>
+    </section>`).join('')
+  const methodPage = {
+    key: 'methodology',
+    title: 'How the calculators work | SmartCalcLab',
+    desc: 'The formula each SmartCalcLab calculator runs, a worked example you can check by hand, and what the tool leaves out.',
+    content: `
+      <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0;">
+        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a;">How the calculators work</h1>
+        <p style="color: #64748b; font-size: 0.875rem;">Written by Merazul Khan. Last checked against the calculator code on ${esc(METHOD_UPDATED)}.</p>
+        ${METHOD_INTRO.map((para) => `<p>${esc(para)}</p>`).join('')}
+        ${sections}
+        <h2 style="font-size: 1.35rem; font-weight: 800; margin-top: 2.5rem;">What changed in December 2026</h2>
+        <p>The salary pages used to say the calculator applied federal brackets, Publication 15-T, and a separate 401(k) line. The calculator applies the two rates you type. The pages now say that.</p>
+        <p>The mortgage guide table listed the first month’s interest next to a year-end balance. It now shows interest and principal for the full year on a $320,000 loan at 6.5% for 30 years.</p>
+        <p><a href="/guides" style="color: #2563eb; font-weight: 600;">Read the longer guides</a></p>
+      </main>`
+  }
+  LEGAL_PAGES.push(methodPage)
+}
+
+// Re-render methodology after it was appended. The loop above already ran, so write it here.
+{
+  const page = LEGAL_PAGES[LEGAL_PAGES.length - 1]
+  let html = template
+  html = html.replace(/<title>.*?<\/title>/, `<title>${page.title}</title>`)
+  html = html.replace(/<meta name="title" content=".*?" \/>/, `<meta name="title" content="${page.title}" />`)
+  html = html.replace(/<meta name="description" content=".*?" \/>/, `<meta name="description" content="${page.desc}" />`)
+  html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="https://smartcalclab.com/${page.key}" />`)
+  const fullLegalHtml = `
+      <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 py-4 px-6">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <a href="/" style="font-weight: 800; font-size: 1.35rem; color: #2563eb; text-decoration: none;">SmartCalcLab</a>
+          <nav style="display: flex; gap: 1.25rem; font-size: 0.875rem; flex-wrap: wrap;">
+            <a href="/salary" style="color: #475569; text-decoration: none; font-weight: 500;">Salary</a>
+            <a href="/loan" style="color: #475569; text-decoration: none; font-weight: 500;">Mortgage & Loan</a>
+            <a href="/methodology" style="color: #4f46e5; text-decoration: none; font-weight: 600;">How the math works</a>
+            <a href="/guides" style="color: #4f46e5; text-decoration: none; font-weight: 600;">Guides</a>
+          </nav>
+        </div>
+      </header>
+      ${page.content}
+      <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-8 px-6 text-sm text-slate-500">
+        <div style="max-width: 1200px; margin: 0 auto;">
+          <a href="/methodology" style="color: #2563eb; text-decoration: none; font-weight: 600;">How the math works</a>
+        </div>
+      </footer>`
+  html = replaceRoot(html, fullLegalHtml)
+  const targetDir = path.resolve(distDir, page.key)
+  fs.mkdirSync(targetDir, { recursive: true })
+  fs.writeFileSync(path.resolve(targetDir, 'index.html'), html, 'utf-8')
+  fs.writeFileSync(path.resolve(distDir, `${page.key}.html`), html, 'utf-8')
+  console.log('[prerender] Rendered: /methodology')
+}
+
 // 3. Pre-render Guides Hub (/guides)
 {
   let html = template
@@ -1029,7 +1100,7 @@ for (const guide of FULL_GUIDES) {
 
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 0.875rem 1.25rem; font-size: 0.8125rem; color: #475569; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
             <span><strong>Editorial Byline:</strong> ${guide.author}</span>
-            <span>Reviewed Standards: <strong>${guide.reviewedBy}</strong></span>
+            <span>Public sources cited: <strong>${guide.reviewedBy}</strong></span>
           </div>
         </header>
 
@@ -1729,7 +1800,9 @@ for (const lang of NON_EN) {
     : ''
   const homeHtml = `${langHeader(lang)}
       <main style="max-width: 1100px; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #1e293b;" dir="${DIRS[lang]}">
-        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 1.5rem; line-height: 1.2;">${t.tagline}</h1>
+        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 1rem; line-height: 1.2;">${t.tagline}</h1>
+        ${(HOME_NOTES[lang] || []).map((para) => `<p style="font-size: 1rem; color: #334155; margin-bottom: 0.75rem;">${para}</p>`).join('')}
+        <p style="margin-bottom: 1.5rem;"><a href="/methodology" style="color: #2563eb; font-weight: 600;">Formulas</a></p>
         <h2 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.25rem;">${L.all}</h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
           ${cards}${extraEsCard}

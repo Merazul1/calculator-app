@@ -109,6 +109,12 @@ export const Footer: React.FC<FooterProps> = ({ currentLang, onNavigate }) => {
                 </NavLink>
               </li>
               <li>
+                <NavLink lang={currentLang} page="methodology" onNavigate={onNavigate} className="flex items-center gap-1.5 hover:text-blue-400 transition-colors">
+                  <FileText className="w-3.5 h-3.5" />
+                  How the math works
+                </NavLink>
+              </li>
+              <li>
                 <NavLink lang={currentLang} page="about" onNavigate={onNavigate} className="flex items-center gap-1.5 hover:text-blue-400 transition-colors">
                   <HelpCircle className="w-3.5 h-3.5" />
                   {t.navigation.about}

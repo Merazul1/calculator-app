@@ -84,6 +84,9 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
     } else if (currentPage === 'disclaimer') {
       title = `${t.legal.disclaimerTitle} | ${t.siteName}`;
       desc = 'Financial and health calculation disclaimers for SmartCalcLab users.';
+    } else if (currentPage === 'methodology') {
+      title = `How the calculators work | ${t.siteName}`;
+      desc = 'The formula each SmartCalcLab calculator runs, a worked example you can check by hand, and what the tool leaves out.';
     }
 
     // 1. Update Title

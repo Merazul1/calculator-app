@@ -67,7 +67,7 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ slug, onNaviga
             </span>
           </div>
           <div>
-            <span>Verified Benchmarks: <strong>{guide.reviewedBy}</strong></span>
+            <span>Public sources cited: <strong>{guide.reviewedBy}</strong></span>
           </div>
         </div>
       </header>

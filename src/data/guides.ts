@@ -56,16 +56,17 @@ export const GUIDES: GuideArticle[] = [
         paragraphs: [
           'Amortization describes the process of gradually paying off a long-term debt through equal, scheduled monthly installments. Under the standard French amortization system used across the US, UK, and Europe, your monthly payment amount remains fixed throughout the loan term, but the internal distribution between principal and interest shifts dramatically.',
           'During the first 5 to 10 years of a 30-year fixed loan, roughly 70% to 80% of your monthly payment goes directly toward interest, while only a small fraction pays down your actual loan principal balance. As the principal balance slowly decreases over time, the monthly interest charge shrinks, allowing a larger portion of each subsequent payment to chip away at the principal balance.',
+          'The table below is the full year, not the first month, for a $320,000 loan at 6.5% over 30 years (monthly principal and interest of $2,022.62). Month one alone sends $1,733.33 to interest. Across all twelve months of year 1, interest is $20,694.69 and principal is $3,576.72.',
           'Understanding this curve is vital: if you plan to move or refinance after 5 to 7 years, you will have paid predominantly interest with very little equity built from payments alone.'
         ],
         table: {
-          headers: ['Year of 30-Yr Mortgage', 'Monthly Payment', 'Portion to Interest', 'Portion to Principal', 'Remaining Principal Balance'],
+          headers: ['Year of 30-Yr Mortgage', 'Monthly principal & interest', 'Interest paid that year', 'Principal paid that year', 'Balance at year end'],
           rows: [
-            ['Year 1', '$2,022.62', '$1,733.33 (85%)', '$289.29 (15%)', '$316,420'],
-            ['Year 5', '$2,022.62', '$1,624.18 (80%)', '$398.44 (20%)', '$299,630'],
-            ['Year 10', '$2,022.62', '$1,440.12 (71%)', '$582.50 (29%)', '$272,310'],
-            ['Year 20', '$2,022.62', '$866.45 (43%)', '$1,156.17 (57%)', '$178,250'],
-            ['Year 30', '$2,022.62', '$10.92 (0.5%)', '$2,011.70 (99.5%)', '$0']
+            ['Year 1', '$2,022.62', '$20,694.69 (85%)', '$3,576.72 (15%)', '$316,423'],
+            ['Year 5', '$2,022.62', '$19,635.91 (81%)', '$4,635.50 (19%)', '$299,555'],
+            ['Year 10', '$2,022.62', '$17,861.36 (74%)', '$6,410.06 (26%)', '$271,284'],
+            ['Year 20', '$2,022.62', '$12,014.21 (50%)', '$12,257.20 (50%)', '$178,129'],
+            ['Year 30', '$2,022.62', '$833.39 (3%)', '$23,438.03 (97%)', '$0']
           ]
         }
       },

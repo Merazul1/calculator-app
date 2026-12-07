@@ -35,6 +35,7 @@ const TermsOfService = lazy(() => import('./components/pages/TermsOfService').th
 const AboutUs = lazy(() => import('./components/pages/AboutUs').then(m => ({ default: m.AboutUs })));
 const ContactUs = lazy(() => import('./components/pages/ContactUs').then(m => ({ default: m.ContactUs })));
 const Disclaimer = lazy(() => import('./components/pages/Disclaimer').then(m => ({ default: m.Disclaimer })));
+const Methodology = lazy(() => import('./components/pages/Methodology').then(m => ({ default: m.Methodology })));
 
 // Lazy-loaded Educational Guides Hub
 const GuidesPage = lazy(() => import('./components/pages/GuidesPage').then(m => ({ default: m.GuidesPage })));
@@ -280,13 +281,14 @@ export default function App() {
         )}
 
         {/* Legal & Trust Pages for AdSense Compliance */}
-        {['privacy', 'terms', 'about', 'contact', 'disclaimer'].includes(currentPage) && (
+        {['privacy', 'terms', 'about', 'contact', 'disclaimer', 'methodology'].includes(currentPage) && (
           <Suspense fallback={<LoadingSpinner />}>
             {currentPage === 'privacy' && <PrivacyPolicy currentLang={currentLang} />}
             {currentPage === 'terms' && <TermsOfService currentLang={currentLang} />}
             {currentPage === 'about' && <AboutUs currentLang={currentLang} />}
             {currentPage === 'contact' && <ContactUs currentLang={currentLang} />}
             {currentPage === 'disclaimer' && <Disclaimer currentLang={currentLang} />}
+            {currentPage === 'methodology' && <Methodology onNavigate={handleNavigate} />}
           </Suspense>
         )}
       </main>
