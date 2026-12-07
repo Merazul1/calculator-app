@@ -1527,8 +1527,10 @@ const DIRS = { en: 'ltr', es: 'ltr', pt: 'ltr', fr: 'ltr', de: 'ltr', ar: 'rtl',
 const langPath = (l, page) => (l === 'en' ? (page ? `/${page}` : '/') : page ? `/${l}/${page}` : `/${l}`)
 const langUrl = (l, page) => SITE + langPath(l, page)
 const attr = (str) => String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
+const ES_INDEXABLE = ['loan', 'compound']
+const isIndexable = (l, page) => l === 'en' || (l === 'es' && ES_INDEXABLE.includes(page))
 const hreflangTags = (page) =>
-  [...LANGS.map((l) => [l, langUrl(l, page)]), ['x-default', langUrl('en', page)]]
+  [...LANGS.filter((l) => isIndexable(l, page)).map((l) => [l, langUrl(l, page)]), ['x-default', langUrl('en', page)]]
     .map(([l, href]) => `    <link rel="alternate" hreflang="${l}" href="${href}" data-dynamic-hreflang="true" />`)
     .join('\n')
 
@@ -2000,6 +2002,23 @@ for (const key of ['', ...TOOL_KEYS]) {
     if (h.includes('hreflang="x-default"')) continue
     h = h.replace('</head>', `${hreflangTags(key)}\n  </head>`)
     fs.writeFileSync(f, h, 'utf-8')
+  }
+}
+
+// 9. noindex every localized page that has no full hand-written article (thin translated copies)
+for (const lang of NON_EN) {
+  for (const key of ['', ...TOOL_KEYS]) {
+    if (isIndexable(lang, key)) continue
+    const targets = key
+      ? [path.resolve(distDir, lang, `${key}.html`), path.resolve(distDir, lang, key, 'index.html')]
+      : [path.resolve(distDir, `${lang}.html`), path.resolve(distDir, lang, 'index.html')]
+    for (const f of targets) {
+      if (!fs.existsSync(f)) continue
+      let h = fs.readFileSync(f, 'utf-8')
+      h = h.replace(/<meta name="robots" content=".*?" \/>/, '<meta name="robots" content="noindex, follow" />')
+      h = h.replace(/\s*<link rel="alternate" hreflang="[^"]*"[^>]*\/>/g, '')
+      fs.writeFileSync(f, h, 'utf-8')
+    }
   }
 }
 

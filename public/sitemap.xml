@@ -2,750 +2,134 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://smartcalclab.com/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/salary</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/salary"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/salary"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/salary"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/salary"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/salary"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/salary"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/salary"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/salary"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/loan</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
   </url>
   <url>
     <loc>https://smartcalclab.com/es/loan</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/loan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/loan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/loan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/loan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/loan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/loan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/loan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/loan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/loan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/loan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/loan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/loan"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/loan"/>
   </url>
   <url>
     <loc>https://smartcalclab.com/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/autoloan</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/autoloan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/autoloan"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/currency</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/currency"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/currency"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/currency"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/currency"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/currency"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/currency"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/currency"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/currency"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/bmi</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/bmi"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/bmi"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/bmi"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/bmi"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/bmi"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/bmi"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/bmi"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/bmi"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/es/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/percentage</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/percentage"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/percentage"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/percentage"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/percentage"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/percentage"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/percentage"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/percentage"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/percentage"/>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/compound</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
   </url>
   <url>
     <loc>https://smartcalclab.com/es/compound</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/pt/compound</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/fr/compound</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/de/compound</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/ar/compound</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
-  </url>
-  <url>
-    <loc>https://smartcalclab.com/hi/compound</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/compound"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es/compound"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://smartcalclab.com/pt/compound"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://smartcalclab.com/fr/compound"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://smartcalclab.com/de/compound"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://smartcalclab.com/ar/compound"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://smartcalclab.com/hi/compound"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/compound"/>
   </url>
   <url>
     <loc>https://smartcalclab.com/about</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/contact</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/privacy</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/terms</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/disclaimer</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://smartcalclab.com/methodology</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/es/calculadora-fondos-indexados</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/mortgage-amortization-piti-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/gross-vs-net-salary-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/auto-loan-financing-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/compound-interest-wealth-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/bmi-body-composition-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/currency-exchange-bank-fees-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/mortgage-refinance-break-even-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/extra-principal-payments-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/federal-tax-brackets-standard-deductions-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/apr-vs-interest-rate-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/compound-growth-401k-vs-roth-ira-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://smartcalclab.com/guides/car-leasing-vs-buying-guide</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

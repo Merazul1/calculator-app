@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { Language, PageId, ToolId } from '../types';
 import { TRANSLATIONS } from '../translations';
-import { LANG_CODES, SITE, absUrl, buildPath, isLocalizedPage } from '../lib/routes';
+import { SITE, absUrl, buildPath, isLocalizedPage, isIndexable, indexableLangs } from '../lib/routes';
 import { GUIDES } from '../data/guides';
 
 interface SEOHeadProps {
@@ -39,6 +39,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
         }
         el.setAttribute('content', val);
       };
+      setGuideMeta('name', 'robots', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
       setGuideMeta('name', 'description', gDesc);
       setGuideMeta('name', 'title', gTitle);
       setGuideMeta('property', 'og:title', gTitle);
@@ -103,6 +104,9 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
       element.setAttribute('content', content);
     };
 
+    setMetaTag('name', 'robots', isIndexable(currentLang, currentPage)
+      ? 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+      : 'noindex, follow');
     setMetaTag('name', 'description', desc);
     setMetaTag('name', 'title', title);
     setMetaTag('property', 'og:title', title);
@@ -123,7 +127,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
 
     // 4. hreflang: only for pages that exist in every language (path-based URLs)
     document.querySelectorAll('link[data-dynamic-hreflang="true"]').forEach((el) => el.remove());
-    if (isLocalizedPage(currentPage)) {
+    if (isLocalizedPage(currentPage) && isIndexable(currentLang, currentPage)) {
       const addAlt = (hreflang: string, href: string) => {
         const l = document.createElement('link');
         l.setAttribute('rel', 'alternate');
@@ -132,7 +136,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
         l.setAttribute('href', href);
         document.head.appendChild(l);
       };
-      LANG_CODES.forEach((code) => addAlt(code, SITE + buildPath(code, currentPage)));
+      indexableLangs(currentPage).forEach((code) => addAlt(code, SITE + buildPath(code, currentPage)));
       addAlt('x-default', SITE + buildPath('en', currentPage));
     }
 
