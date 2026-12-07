@@ -69,3 +69,12 @@ export function buildPath(lang: Language, page: PageId, guideSlug: string | null
 
 export const absUrl = (lang: Language, page: PageId, guideSlug: string | null = null) =>
   SITE + buildPath(lang, page, guideSlug);
+
+// Only languages with full, hand-written articles are indexable. Everything else stays usable
+// for visitors (language switcher) but is noindex + out of the sitemap, so Google/AdSense
+// see fewer, deeper pages instead of ~40 thin translated copies.
+const ES_INDEXABLE: PageId[] = ['loan', 'compound', 'indexfunds'];
+export const isIndexable = (lang: Language, page: PageId): boolean =>
+  lang === 'en' || (lang === 'es' && ES_INDEXABLE.includes(page)) || !isLocalizedPage(page);
+export const indexableLangs = (page: PageId): Language[] =>
+  LANG_CODES.filter((l) => isIndexable(l, page));

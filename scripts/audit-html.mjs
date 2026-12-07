@@ -97,13 +97,33 @@ console.log('es/loan.html hreflang tags count:', esLoanHreflang.length);
 const esCanonMatch = esLoanHtml.match(/<link rel="canonical" href="([^"]+)"/);
 console.log('es/loan.html canonical:', esCanonMatch ? esCanonMatch[1] : 'NONE');
 
-if (loanHreflang.length !== 8) {
-  console.error(`[ERROR] Expected 8 hreflang tags on loan.html, got ${loanHreflang.length}`);
+if (loanHreflang.length !== 3) {
+  console.error(`[ERROR] Expected 3 indexable hreflang tags on loan.html (en, es, x-default), got ${loanHreflang.length}`);
   allPassed = false;
 }
 if (!esCanonMatch || esCanonMatch[1] !== 'https://smartcalclab.com/es/loan') {
   console.error(`[ERROR] es/loan.html canonical mismatch, got ${esCanonMatch?.[1]}`);
   allPassed = false;
+}
+
+for (const slug of ['loan.html', 'es/loan.html', 'es/compound.html', 'es/calculadora-fondos-indexados.html', 'methodology.html']) {
+  const html = fs.readFileSync(path.resolve(distDir, slug), 'utf-8');
+  if (!html.includes('content="index, follow')) {
+    console.error(`[ERROR] Indexable page ${slug} is missing index, follow robots meta!`);
+    allPassed = false;
+  }
+}
+
+for (const slug of ['de/loan.html', 'es/salary.html', 'es.html', 'pt/compound.html', 'fr.html']) {
+  const html = fs.readFileSync(path.resolve(distDir, slug), 'utf-8');
+  if (!html.includes('content="noindex, follow"')) {
+    console.error(`[ERROR] Thin page ${slug} is missing noindex, follow robots meta!`);
+    allPassed = false;
+  }
+  if (/rel="alternate" hreflang=/.test(html)) {
+    console.error(`[ERROR] Thin page ${slug} still contains hreflang alternates!`);
+    allPassed = false;
+  }
 }
 
 if (allPassed) {
