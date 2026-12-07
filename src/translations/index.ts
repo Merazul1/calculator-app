@@ -385,28 +385,28 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       },
       salary: {
         name: 'Annual to Gross & Net Salary Calculator',
-        shortDesc: 'Calculate annual to gross wages, hourly to yearly pay, income tax deductions, and net take-home salary.',
+        shortDesc: 'Estimate net pay from a gross wage using the income-tax and social-contribution rates you enter.',
         category: 'finance',
         seo: {
-          title: 'Salary Calculator: Gross to Net Pay (2026)',
-          subtitle: 'Convert between annual salary, monthly pay, and hourly wages to calculate your exact net take-home paycheck after federal, state, and local taxes.',
-          metaDesc: 'Convert annual, monthly or hourly pay to take-home salary after 2026 federal tax, Social Security, Medicare and 401(k). Calculate raises and net bonuses.',
-          badge: 'Annual & Gross Wage Converter',
+          title: 'Salary Calculator: Gross Wage Minus the Rates You Enter',
+          subtitle: 'Convert annual, monthly, or hourly pay into an estimated net paycheck. You set the two deduction rates. The tool does not look up tax brackets.',
+          metaDesc: 'Estimate take-home pay from a gross wage. Enter your own income-tax and social-contribution rates. The US default is 15% plus 7.65% FICA, not a full IRS bracket calculation.',
+          badge: 'Flat-rate paycheck estimate',
           introParagraphs: [
-            'Calculating your net take-home pay from your gross pay is essential when evaluating job offers, planning income growth, or budgeting monthly household expenses against median income benchmarks. Our free Annual to Gross and Net Salary Calculator converts between hourly rate, monthly wage, and annual salary, projecting your spendable paycheck after federal income tax, state income tax, local income tax, and statutory payroll deductions.',
-            'Whether your compensation is distributed across 52 weekly pay periods, 26 bi-weekly periods, or 24 semi-monthly pay intervals, this tool gives you an accurate schedule. It factors in non-wage income, pre-tax contributions (such as traditional 401k and health plans), post-tax contributions (like Roth IRAs), standard W-4 information aligned with IRS Publication 15-T withholding methods, self-employment tax (SECA), and potential wages garnishment.'
+            'This calculator answers one question: if a flat percentage comes out for income tax and another flat percentage comes out for social contributions, what is left? On the US preset those rates are 15% and 7.65%. A $60,000 salary then nets $46,410 a year, or $3,867.50 a month over 12 pays.',
+            'It does not apply IRS tax brackets, the standard deduction, Form W-4, a 401(k), or the Social Security wage cap. Country buttons only fill the two rates (and, for Spain, switch the year to 14 pays). To approximate a pre-tax retirement contribution, reduce the gross wage before you calculate. The guides on this site explain how real brackets work; they are not wired into this box.'
           ],
-          howItWorksTitle: 'How to Calculate Net Take-Home Pay',
+          howItWorksTitle: 'How the net-pay estimate is built',
           howItWorksSteps: [
-            { step: '1. Select Wage Frequency & Gross Pay', desc: 'Specify your annual salary, monthly compensation, or hourly rate across 2,080 annual working hours (or 24 semi-monthly pay periods).' },
-            { step: '2. Estimate Federal, State & Local Withholding', desc: 'Apply IRS Publication 15-T withholding guidelines, state income tax brackets, and local taxes to determine your taxable income.' },
-            { step: '3. Include Pre-Tax Deductions & Contributions', desc: 'Factor in pre-tax contributions (401k, HSA, health insurance), self-employment tax, or court-ordered wages garnishment to find net take-home pay.' }
+            { step: '1. Enter the gross wage', desc: 'Type an annual salary, a monthly wage, or an hourly rate. Hourly pay is multiplied by 2,080 hours (52 weeks × 40 hours).' },
+            { step: '2. Set the two rates', desc: 'The first rate is treated as income tax. The second is treated as a social contribution such as FICA. Both are applied to the full gross wage.' },
+            { step: '3. Read net pay', desc: 'Net = gross − gross × tax rate − gross × social rate. Divide by 12, or by 14 on the Spain preset, for one paycheck.' }
           ],
-          formulaTitle: 'Net Salary & Paycheck Formula',
-          formulaMath: 'Net Pay = Gross Pay - (Federal Income Tax + State Tax + Local Tax + FICA) - (Pre-Tax Deductions + Post-Tax Withholdings)',
-          formulaExplanation: 'Gross pay is your total earned compensation before any withholdings. Taxable income equals gross earnings minus allowable pre-tax deductions. Your net take-home pay is the final amount deposited into your bank account after all income tax withholding and benefit deductions.',
-          exampleTitle: 'Sample Salary Breakdown ($65,000 Annual Salary)',
-          exampleText: 'An annual gross salary of $65,000 equals $5,416.67 per month, $2,500.00 semi-monthly (24 pay periods), or $31.25/hour. Subtracting 14% federal income tax ($9,100), 5% state income tax ($3,250), 7.65% FICA ($4,972.50), and $200/mo in pre-tax retirement contributions ($2,400) leaves an estimated net annual take-home pay of $45,277.50, or $3,773.13 per month.',
+          formulaTitle: 'Net pay formula used on this page',
+          formulaMath: 'Net = Gross × (1 − tax rate − social rate)',
+          formulaExplanation: 'Both rates apply to the full gross amount. They are not progressive, and the second rate is not capped. A $60,000 gross wage at 15% and 7.65% nets $46,410.',
+          exampleTitle: 'Default US preset on $60,000',
+          exampleText: '$60,000 × 15% = $9,000 income tax. $60,000 × 7.65% = $4,590 social contribution. Net pay is $46,410 a year ($3,867.50 a month). Gross hourly pay is $60,000 / 2,080 = $28.85. If your real combined rate is different, move the sliders. The page will not look the rate up.',
           faqsTitle: 'Salary, Paycheck & Tax Withholding FAQs',
           faqs: [
             { q: 'How does an annual to gross calculator work?', a: 'An annual to gross calculator determines your total gross earnings before any taxes or withholdings are deducted. If you earn an hourly rate, multiply the hourly pay by 40 hours per week and 52 weeks (2,080 standard hours) to calculate total annual gross compensation.' },

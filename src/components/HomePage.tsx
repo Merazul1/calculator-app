@@ -4,7 +4,8 @@ import { TRANSLATIONS, LANGUAGES } from '../translations';
 import { GUIDES } from '../data/guides';
 import { ToolCard } from './ToolCard';
 import { AdSlot } from './AdSlot';
-import { Search, Sparkles, Shield, Cpu, Zap, Globe2, BookOpen, ArrowRight, Award } from 'lucide-react';
+import { Search, Sparkles, Globe2, BookOpen, ArrowRight } from 'lucide-react';
+import { HomeValueSection } from './HomeValueSection';
 
 interface HomePageProps {
   currentLang: Language;
@@ -159,6 +160,8 @@ export const HomePage: React.FC<HomePageProps> = ({
         )}
       </section>
 
+      <HomeValueSection currentLang={currentLang} onNavigate={onNavigate} />
+
       {/* Featured Educational Guides & Research Hub */}
       <section className="space-y-6 pt-4">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
@@ -237,7 +240,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             Available in Global Languages &amp; Regional Formats
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Serving students, homebuyers, and financial professionals worldwide with localized currency symbols, decimal notations, and tax standards.
+            The same calculators, with the page language and currency symbol switched. The formulas and worked examples are written out in English.
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
@@ -260,50 +263,6 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* Feature Value Props */}
-      <section className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
-        <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start gap-4">
-          <div className="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-950 text-blue-600 dark:text-blue-400 flex items-center justify-center flex-shrink-0">
-            <Shield className="w-5 h-5" />
-          </div>
-          <div>
-            <h4 className="font-bold text-slate-900 dark:text-white text-sm mb-1">
-              100% Client-Side Privacy
-            </h4>
-            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-              Calculations run in your browser. We never log or store your sensitive personal finances or metrics.
-            </p>
-          </div>
-        </div>
-
-        <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start gap-4">
-          <div className="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center flex-shrink-0">
-            <Cpu className="w-5 h-5" />
-          </div>
-          <div>
-            <h4 className="font-bold text-slate-900 dark:text-white text-sm mb-1">
-              Google Core Web Vitals (95+)
-            </h4>
-            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-              Ultra-lightweight static architecture optimized for instant page speeds and high search rankings.
-            </p>
-          </div>
-        </div>
-
-        <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm flex items-start gap-4">
-          <div className="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center flex-shrink-0">
-            <Award className="w-5 h-5" />
-          </div>
-          <div>
-            <h4 className="font-bold text-slate-900 dark:text-white text-sm mb-1">
-              Statutory Accuracy &amp; Standards
-            </h4>
-            <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-              Every formula is cross-referenced with official standards from the CFPB, IRS Publication 15-T, and World Health Organization guidelines.
-            </p>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };

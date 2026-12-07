@@ -120,6 +120,11 @@ export const SalaryCalculator: React.FC<SalaryCalculatorProps> = ({ currentLang 
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               {t.tools.salary.shortDesc}
             </p>
+            {currentLang === 'en' && (
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-2 max-w-xl leading-relaxed">
+                Net pay is your gross wage minus the two rates below. Country buttons only fill those rates. This does not look up tax brackets or subtract a retirement contribution.
+              </p>
+            )}
           </div>
         </div>
 

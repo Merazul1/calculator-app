@@ -119,7 +119,9 @@ export const AboutUs: React.FC<AboutUsProps> = ({ currentLang }) => {
             Merazul Khan is the creator and developer behind SmartCalcLab. Frustrated by slow, ad-cluttered calculator websites that hide assumptions or require sign-ups, he built SmartCalcLab so anyone can run mortgage, auto loan, salary, compound interest, currency, BMI, and percentage calculations directly in the browser with full formula transparency.
           </p>
           <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-            Every calculator displays its underlying equation and references public documentation (CFPB, IRS Publication 15-T, WHO, and live ECB/ExchangeRate-API feeds). Calculators are intended for planning and education and are not professional financial, tax, or medical advice.
+            The formula each calculator runs, a worked example, and what it leaves out are written on the{' '}
+            <a href="/methodology" className="text-blue-600 dark:text-blue-400 font-semibold underline">methodology page</a>.
+            The salary tool applies the two rates you enter. It does not look up IRS brackets. Calculators are for planning and are not financial, tax, or medical advice.
           </p>
         </div>
       </section>
@@ -134,7 +136,7 @@ export const AboutUs: React.FC<AboutUsProps> = ({ currentLang }) => {
           Commitment to Honest, Unbiased Calculations
         </h3>
         <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-          SmartCalcLab does not accept paid endorsements to alter calculation formulas or rankings. All mathematical logic follows standard public formulas and published benchmarks (IRS, CFPB, Federal Reserve, and WHO).
+          SmartCalcLab does not accept paid placement inside a formula. The mortgage payment is the standard fixed-rate formula. BMI uses the WHO adult cutoffs. Salary subtracts the two rates you type.
         </p>
         <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
           Notice a bug, outdated tax figure, or edge case? Send a correction directly to <a href="mailto:contact@smartcalclab.com" className="text-blue-600 dark:text-blue-400 font-semibold underline">contact@smartcalclab.com</a>.

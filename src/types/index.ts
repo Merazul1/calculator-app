@@ -18,7 +18,8 @@ export type PageId =
   | 'about' 
   | 'contact' 
   | 'disclaimer'
-  | 'guides';
+  | 'guides'
+  | 'methodology';
 
 export interface LanguageInfo {
   code: Language;
