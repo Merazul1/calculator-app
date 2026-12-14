@@ -35,6 +35,10 @@ for (const expected of [
   'How do I calculate a monthly mortgage payment with PITI?',
   'How is net take-home salary estimated from gross pay?',
   'Frequently Asked Questions',
+  'Understanding Mortgage Amortization &amp; PITI (Principal, Interest, Taxes &amp; Insurance) — Complete 2026 Guide',
+  'Gross Pay vs. Net Pay: Complete 2026 Paycheck &amp; Tax Withholding Breakdown',
+  "How Car Financing &amp; Auto Loan APR Works: A Complete Buyer's Guide",
+  'Available in Global Languages &amp; Regional Formats',
 ]) {
   if (!html.includes(expected)) {
     console.error(`Missing static HTML content: ${expected}`);
