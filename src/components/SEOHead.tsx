@@ -54,13 +54,15 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
       c.setAttribute('href', canonicalUrl);
       document.querySelectorAll('link[data-dynamic-hreflang="true"]').forEach((el) => el.remove());
       const sch = document.getElementById('dynamic-page-schema');
-      if (sch) sch.textContent = '';
+      if (sch) sch.remove();
       return;
     }
 
     const isTool = ['loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound', 'salary'].includes(currentPage);
     
-    let title = `${t.siteName} - ${t.tagline}`;
+    let title = currentLang === 'en'
+      ? 'SmartCalcLab - Free Finance, Health & Math Calculators'
+      : `${t.siteName} - ${t.tagline}`;
     let desc = 'Free online calculators for mortgage loans, car payments, live currency exchange, BMI (kg & cm), and annual to gross salary in 7 global languages.';
 
     if (currentPage === 'indexfunds') {
@@ -140,8 +142,14 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
       addAlt('x-default', SITE + buildPath('en', currentPage));
     }
 
-    // 4. Inject Dynamic Schema.org JSON-LD (FAQPage + SoftwareApplication)
-    let schemaScript = document.getElementById('dynamic-page-schema') as HTMLScriptElement | null;
+    // 4. Inject Dynamic Schema.org JSON-LD (FAQPage + SoftwareApplication) only on pages that need it
+    const existingSchemaScript = document.getElementById('dynamic-page-schema') as HTMLScriptElement | null;
+    if (currentPage !== 'indexfunds' && !isTool) {
+      if (existingSchemaScript) existingSchemaScript.remove();
+      return;
+    }
+
+    let schemaScript = existingSchemaScript;
     if (!schemaScript) {
       schemaScript = document.createElement('script');
       schemaScript.id = 'dynamic-page-schema';
@@ -264,8 +272,6 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
         ],
       };
       schemaScript.textContent = JSON.stringify(faqSchema);
-    } else {
-      schemaScript.textContent = '';
     }
   }, [currentLang, currentPage, guideSlug, t]);
 

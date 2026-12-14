@@ -229,6 +229,81 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* Middle AdSlot */}
       <AdSlot currentLang={currentLang} format="in-article" />
 
+      {currentLang === 'en' && (
+        <section className="space-y-8">
+          {/* Direct Answer Question-Style Headings */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                How accurate are SmartCalcLab&apos;s online calculators?
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                SmartCalcLab calculators use standard CFPB, IRS, and WHO formulas executed locally in your browser with zero server tracking. Every principal-and-interest mortgage calculation matches published amortization tables to the cent.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                How do I calculate a monthly mortgage payment with PITI?
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Multiply your loan principal by the monthly amortization factor, then add one-twelfth of annual property taxes, homeowners insurance, and PMI. For a $400,000 home with 20% down at 6.5% over 30 years, principal and interest is $2,022.62 per month.
+              </p>
+            </article>
+
+            <article className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-2">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                How is net take-home salary estimated from gross pay?
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Net pay is calculated as gross salary multiplied by (1 − income tax rate − social contribution rate). Using the US preset of 15% tax and 7.65% FICA, a $60,000 gross salary nets $46,410 per year or $3,867.50 per month.
+              </p>
+            </article>
+          </div>
+
+          {/* Frequently Asked Questions */}
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-6">
+            <h2 className="text-2xl font-bold text-slate-900 dark:text-white">
+              Frequently Asked Questions
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="space-y-1.5">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  Are SmartCalcLab calculators free to use?
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Yes. All 7 calculators and educational guides on SmartCalcLab are 100% free with no account, subscription, or usage limits.
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  Do SmartCalcLab tools store or upload my financial data?
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  No. Every calculation runs client-side in your browser, so your income, loan amounts, and health inputs never leave your device.
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  Where do live currency exchange rates come from?
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  The Currency Converter fetches mid-market reference rates from Frankfurter (European Central Bank data) with an automatic fallback feed when needed.
+                </p>
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  Which languages does SmartCalcLab support?
+                </h3>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  SmartCalcLab supports English, Spanish, Portuguese, French, German, Arabic, and Hindi, adapting currency symbols and number formatting for each region.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Multilingual Market Selector Banner */}
       <section className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 rounded-3xl p-8 text-white shadow-xl">
         <div className="max-w-3xl mx-auto text-center space-y-4">
