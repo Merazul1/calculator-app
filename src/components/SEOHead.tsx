@@ -106,7 +106,8 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
       element.setAttribute('content', content);
     };
 
-    setMetaTag('name', 'robots', isIndexable(currentLang, currentPage)
+    const isLegalNoindex = ['privacy', 'terms', 'disclaimer', 'contact'].includes(currentPage);
+    setMetaTag('name', 'robots', isIndexable(currentLang, currentPage) && !isLegalNoindex
       ? 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
       : 'noindex, follow');
     setMetaTag('name', 'description', desc);

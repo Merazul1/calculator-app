@@ -292,75 +292,91 @@ const TOOLS = [
 const LEGAL_PAGES = [
   {
     key: 'privacy',
+    noindex: true,
     title: 'Privacy Policy & Cookie Disclosures | SmartCalcLab',
     desc: 'SmartCalcLab privacy policy detailing our strict zero-data-retention commitment, GDPR, CCPA, and Google AdSense cookie compliance.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Privacy Policy</h1>
-        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Last Updated: November 2026</p>
+        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Last Updated: December 2026</p>
         <p>Welcome to SmartCalcLab ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data. All calculations run strictly in your web browser (client-side).</p>
         <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">1. Information We Do Not Collect</h2>
         <p>When you use our financial, salary, loan, BMI, or currency calculators, all input numbers, salaries, loan terms, and health data remain strictly within your local browser session. We never transmit, store, or log your calculations on any external server.</p>
-        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">2. Cookies & Advertising</h2>
-        <p>We use Google AdSense to serve ads when you visit our website. Google, as a third-party vendor, uses cookies to serve ads on our site.</p>
-        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">3. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">2. Cookies, Local Storage &amp; Advertising</h2>
+        <p>We store only your light/dark theme preference in browser localStorage. We use Google AdSense to serve ads when you visit our website. Google, as a third-party vendor, uses cookies to serve ads based on a user's prior visits to this website or other websites. You may opt out of personalized advertising by visiting Google Ads Settings.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">3. Third-Party Data Feeds</h2>
+        <p>The Live Currency Converter fetches public mid-market exchange rates from Frankfurter (European Central Bank reference data) and open.er-api.com without sending any personal identifiers.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">4. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, GDPR, or CCPA rights, please contact us at <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>.</p>
       </main>
     `
   },
   {
     key: 'terms',
+    noindex: true,
     title: 'Terms of Service | SmartCalcLab',
     desc: 'Terms and conditions governing the use of SmartCalcLab free online calculators and financial utility services.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Terms of Service</h1>
-        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Last Updated: November 2026</p>
-        <p>By accessing and using SmartCalcLab, you accept and agree to be bound by the terms and provision of this agreement.</p>
-        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">Use of Calculation Tools</h2>
-        <p>Our tools are provided for general educational, illustrative, and informational purposes only. Results do not constitute binding financial, tax, or legal quotes.</p>
+        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Last Updated: December 2026</p>
+        <p>By accessing and using SmartCalcLab (https://smartcalclab.com/), you accept and agree to be bound by the terms and provisions of this agreement.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">1. Use of Calculation Tools</h2>
+        <p>Our tools and educational guides are provided free of charge for general educational, illustrative, and planning purposes only. Outputs do not constitute binding loan offers, tax returns, payroll withholding instructions, or medical diagnoses.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">2. Accuracy &amp; Verification</h2>
+        <p>While we verify every formula against published CFPB, IRS, WHO, and ECB benchmarks on our <a href="/methodology" style="color: #2563eb;">Methodology</a> page, you should confirm critical figures with a licensed lender, accountant, or clinician before making financial or medical decisions.</p>
       </main>
     `
   },
   {
     key: 'about',
+    noindex: false,
     title: 'About SmartCalcLab & Founder Merazul Khan',
     desc: 'Learn about SmartCalcLab, built by founder and developer Merazul Khan to deliver fast, transparent, client-side financial and health calculators.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">About SmartCalcLab</h1>
         <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Built by Merazul Khan — Fast, Free, Client-Side Calculators</p>
-        <p>SmartCalcLab is created and maintained by <strong>Merazul Khan</strong> (Founder &amp; Developer). Frustrated by calculator sites cluttered with pop-ups, paywalls, and hidden formulas, Merazul built SmartCalcLab so anyone can compute mortgage payments, car loans, salaries, compound interest, currency conversions, BMI, and percentages directly in their browser.</p>
+        <p>SmartCalcLab is created and maintained by <strong>Merazul Khan</strong> (Founder &amp; Developer). Frustrated by calculator sites cluttered with pop-ups, paywalls, and hidden formulas, Merazul built SmartCalcLab so anyone can compute mortgage payments, car loans, salaries, compound interest, currency conversions, BMI, and percentages directly in their browser with transparent math.</p>
         <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">How Calculations Work</h2>
-        <p><strong>1. Instant Client-Side Computation:</strong> All calculations execute directly inside your browser with zero server delay and zero personal data storage.</p>
-        <p><strong>2. Public Formula References:</strong> Loan amortization, tax brackets, BMI thresholds, and exchange-rate conversions follow published references from the CFPB, IRS Publication 15-T, WHO, and daily ECB / ExchangeRate-API feeds.</p>
-        <p><strong>3. Transparency &amp; Corrections:</strong> All results are for educational and planning purposes only and are not financial, tax, or medical advice. To report a bug or correction, email <a href="mailto:contact@smartcalclab.com" style="color: #2563eb;">contact@smartcalclab.com</a>.</p>
+        <p><strong>1. Instant Client-Side Computation:</strong> All calculations execute directly inside your browser with zero server delay and zero personal data storage. Your salary, loan balance, and health inputs never leave your device.</p>
+        <p><strong>2. Public Formula References:</strong> Loan amortization, tax withholding concepts, BMI thresholds, and exchange-rate conversions follow published references from the Consumer Financial Protection Bureau (CFPB), IRS Publication 15-T, the World Health Organization (WHO), and daily European Central Bank (ECB) reference feeds via Frankfurter.</p>
+        <p><strong>3. Worked Examples &amp; Limitations:</strong> Every tool's exact equation, a hand-checkable worked example, and the variables it intentionally omits (such as closing costs or progressive state brackets) are documented openly on <a href="/methodology" style="color: #2563eb; font-weight: 600;">How the calculators work</a>.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">Editorial Standards &amp; Ongoing Curation</h2>
+        <p>Each educational guide in our <a href="/guides" style="color: #2563eb; font-weight: 600;">Guides Hub</a> is written to explain the real-world math behind borrowing, saving, taxes, and body composition—including amortization schedules, APR fee spreads, and break-even timelines. Guides and formulas are reviewed and updated whenever annual statutory benchmarks change.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">Transparency &amp; Corrections</h2>
+        <p>All results are for educational and planning purposes only and are not financial, tax, or medical advice. If you spot a discrepancy or want to suggest a new calculator, email <a href="mailto:contact@smartcalclab.com" style="color: #2563eb; font-weight: 600;">contact@smartcalclab.com</a>.</p>
       </main>
     `
   },
   {
     key: 'contact',
+    noindex: true,
     title: 'Contact Us & Editorial Support | SmartCalcLab',
     desc: 'Get in touch with the SmartCalcLab engineering and editorial support team. We welcome formula feedback, corrections, and tool suggestions.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
         <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Contact SmartCalcLab</h1>
-        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">We value your feedback, corrections, and inquiries.</p>
-        <p>If you notice any formula discrepancies, have suggestions for new calculators, or wish to inquire about partnerships, please reach out to our team:</p>
+        <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">We value your feedback, formula corrections, and tool suggestions.</p>
+        <p>If you notice any formula discrepancies, broken links, translation improvements, or have suggestions for new calculators, please reach out directly to our engineering and editorial team:</p>
         <p style="font-size: 1.125rem; font-weight: 600; color: #2563eb; margin: 1.5rem 0;">Email: <a href="mailto:contact@smartcalclab.com" style="color: #2563eb; text-decoration: none;">contact@smartcalclab.com</a></p>
+        <p>We review all formula reports against our <a href="/methodology" style="color: #2563eb;">published methodology</a> and typically respond within 1 to 2 business days.</p>
       </main>
     `
   },
   {
     key: 'disclaimer',
+    noindex: true,
     title: 'Legal, Financial & Medical Disclaimer | SmartCalcLab',
     desc: 'Important legal notices and disclaimers regarding the financial and health calculation tools on SmartCalcLab.',
     content: `
       <main style="max-width: 900px; margin: 2.5rem auto; padding: 2rem; font-family: system-ui, sans-serif; line-height: 1.7; color: #1e293b; background: #ffffff; border-radius: 1rem; border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Legal, Financial & Medical Disclaimer</h1>
+        <h1 style="font-size: 2.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">Legal, Financial &amp; Medical Disclaimer</h1>
         <p style="color: #64748b; font-size: 0.875rem; margin-bottom: 1.5rem;">Important User Disclosures</p>
-        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">1. Financial & Tax Information</h2>
-        <p>The calculations and estimates provided by SmartCalcLab are for educational and illustrative purposes only. They do not constitute certified financial planning, tax advice, or mortgage qualification from a licensed financial advisor or accountant.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">1. Financial &amp; Tax Information</h2>
+        <p>The calculations and estimates provided by SmartCalcLab are for educational and illustrative purposes only. They do not constitute certified financial planning, tax advice, or mortgage qualification from a licensed financial advisor, lender, or accountant.</p>
+        <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin: 1.5rem 0 0.5rem;">2. Health &amp; BMI Information</h2>
+        <p>The Body Mass Index (BMI) calculator provides a statistical screening ratio based on World Health Organization (WHO) adult cutoffs. It does not measure body fat directly and is not a medical diagnosis. Consult a qualified healthcare provider for clinical assessments.</p>
       </main>
     `
   }
@@ -764,6 +780,9 @@ for (const page of LEGAL_PAGES) {
   html = html.replace(/<meta name="title" content=".*?" \/>/, `<meta name="title" content="${page.title}" />`)
   html = html.replace(/<meta name="description" content=".*?" \/>/, `<meta name="description" content="${page.desc}" />`)
   html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="https://smartcalclab.com/${page.key}" />`)
+  if (page.noindex) {
+    html = html.replace(/<meta name="robots" content=".*?" \/>/, '<meta name="robots" content="noindex, follow" />')
+  }
 
   const fullLegalHtml = `
       <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 py-4 px-6">
@@ -855,6 +874,9 @@ for (const page of LEGAL_PAGES) {
   html = html.replace(/<meta name="title" content=".*?" \/>/, `<meta name="title" content="${page.title}" />`)
   html = html.replace(/<meta name="description" content=".*?" \/>/, `<meta name="description" content="${page.desc}" />`)
   html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="https://smartcalclab.com/${page.key}" />`)
+  if (page.noindex) {
+    html = html.replace(/<meta name="robots" content=".*?" \/>/, '<meta name="robots" content="noindex, follow" />')
+  }
   const fullLegalHtml = `
       <header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 py-4 px-6">
         <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">

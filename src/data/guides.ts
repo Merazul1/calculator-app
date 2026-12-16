@@ -257,6 +257,20 @@ export const GUIDES: GuideArticle[] = [
           'The Rule of 72 is an intuitive shortcut used by investors to determine approximately how many years it will take for an investment to double at a given annual rate of return. Simply divide 72 by your expected annual return percentage.',
           'At a 6% return rate, your portfolio doubles every 12 years (72 ÷ 6 = 12). At a 9% return rate (historically aligned with broad stock market index funds), your money doubles every 8 years (72 ÷ 9 = 8). Over a 40-year career, an investment doubling five times multiplies your original wealth by 32x.'
         ]
+      },
+      {
+        heading: '4. The Silent Drag: How Fees and Inflation Shrink Real Returns',
+        paragraphs: [
+          'Nominal compound growth looks dramatic on paper, but two real-world forces eat into purchasing power: annual fund expense ratios and inflation. A 1.00% annual advisory or fund fee does not just take 1% of your gains—it removes capital that would otherwise compound for the next 20 or 30 years.',
+          'On $5,000 upfront plus $300 per month over 30 years at an 8% gross return, a low-cost 0.15% index fund ends near $487,000, while a 1.50% fee fund ends near $373,000—a gap of more than $114,000 lost to fees alone. To estimate purchasing power in today\'s dollars, subtract expected inflation (around 2.5% to 3.0%) from your nominal return before projecting.'
+        ]
+      },
+      {
+        heading: '5. Worked Example & Practical Action Checklist',
+        paragraphs: [
+          'In our Compound Interest Calculator, starting with $5,000, adding $300 every month, and earning 8% compounded monthly produces $201,340.14 after 20 years. Total cash contributed is $77,000 ($5,000 + $72,000), meaning $124,340.14—over 61% of the final balance—comes purely from compounding.',
+          'To maximize compounding: (1) automate monthly transfers on payday so contributions never skip a month, (2) keep expense ratios under 0.25% on long-term equity funds, and (3) reinvest all dividends rather than taking cash payouts during your accumulation years.'
+        ]
       }
     ],
     faqs: [
@@ -267,6 +281,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'What is the difference between APR and APY?',
         a: 'Annual Percentage Rate (APR) represents the nominal yearly rate without factoring in compounding. Annual Percentage Yield (APY) reflects the true annual return taking into account the effects of daily or monthly compounding.'
+      },
+      {
+        q: 'Does monthly vs. annual compounding make a large difference?',
+        a: 'For the same nominal rate, monthly compounding yields slightly more than annual compounding (for example, 8% compounded monthly equals 8.30% APY). However, increasing your monthly contribution or extending your time horizon by even 3 years has a far larger impact than compounding frequency.'
       }
     ]
   },
@@ -317,6 +335,20 @@ export const GUIDES: GuideArticle[] = [
           'BMI calculates weight relative to height, but it cannot differentiate between skeletal muscle mass, bone density, and visceral adipose tissue. Because muscle tissue is approximately 18% denser than fat tissue, highly trained athletes, bodybuilders, and fitness enthusiasts frequently register as overweight or obese despite possessing low body fat.',
           'Conversely, elderly individuals or sedentary people with low muscle mass may have a normal BMI while carrying dangerous levels of visceral abdominal fat (a condition known clinically as normal-weight obesity). Healthcare providers recommend pairing BMI measurements with waist-to-height ratio (WHtR) and skinfold or DEXA scans for an accurate health evaluation.'
         ]
+      },
+      {
+        heading: '4. Step-by-Step Worked Examples (Metric & Imperial)',
+        paragraphs: [
+          'Using metric units: an adult who is 175 cm (1.75 m) tall and weighs 72 kg has a BMI of 72 / (1.75 × 1.75) = 72 / 3.0625 = 23.51, which sits comfortably inside the WHO normal weight band (18.5 to 24.9). At 175 cm, the healthy weight interval spans from 56.7 kg (BMI 18.5) to 76.3 kg (BMI 24.9).',
+          'Using imperial units: multiply weight in pounds by 703 and divide by height in inches squared. Someone who is 5 ft 9 in (69 inches) and 160 lbs calculates (160 × 703) / (69 × 69) = 112,480 / 4,761 = 23.63. Both formulas are mathematically identical once units are converted.'
+        ]
+      },
+      {
+        heading: '5. Ethnic Variations & Clinical Context',
+        paragraphs: [
+          'WHO expert consultations note that Asian populations often experience elevated type 2 diabetes and cardiovascular risk at lower BMI thresholds than European populations. Many public health guidelines therefore flag a BMI of 23.0 or higher as increased risk and 27.5 or higher as high risk for Asian adults.',
+          'BMI is also not designed for children, teenagers (who require age- and sex-specific CDC growth percentiles), or pregnant women. Always treat BMI as one screening data point alongside blood pressure, fasting glucose, lipid panels, and waist circumference.'
+        ]
       }
     ],
     faqs: [
@@ -327,6 +359,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'What is a healthy waist-to-height ratio?',
         a: 'As a clinical rule of thumb, your waist circumference should measure less than half your height (ratio under 0.50) to minimize cardiovascular and metabolic health risks.'
+      },
+      {
+        q: 'Does BMI apply to children or teenagers?',
+        a: 'No. Standard adult WHO cutoffs (18.5, 25, 30) only apply to adults aged 20 and older. Children and teens are evaluated using age- and sex-specific BMI-for-age percentile charts.'
       }
     ]
   },
@@ -370,7 +406,21 @@ export const GUIDES: GuideArticle[] = [
         heading: '3. The Dynamic Currency Conversion (DCC) Trap When Traveling',
         paragraphs: [
           'When paying with a credit or debit card at a restaurant or shop abroad, the card payment terminal often prompts: "Would you like to be charged in your home currency (USD) or the local currency (EUR/MXN)?"',
-          'Always choose the LOCAL CURRENCY. Choosing your home currency triggers Dynamic Currency Conversion (DCC), allowing the merchant’s local bank to set their own predatory exchange rate, often adding a 5% to 8% markup on top of your purchase.'
+          'Always choose the LOCAL CURRENCY. Choosing your home currency triggers Dynamic Currency Conversion (DCC), allowing the merchant\'s local bank to set their own predatory exchange rate, often adding a 5% to 8% markup on top of your purchase.'
+        ]
+      },
+      {
+        heading: '4. How to Measure Your Real FX Cost Before Sending Money',
+        paragraphs: [
+          'To spot a hidden exchange fee, compare the provider\'s quoted rate against the mid-market rate shown in our Currency Converter. Calculate: Markup (%) = (Mid-Market Rate − Offered Rate) / Mid-Market Rate × 100, then add any flat wire fee.',
+          'For example, if the mid-market rate is 1 USD = 0.9200 EUR and a bank offers 0.8850 EUR plus a $25 wire fee on a $1,000 transfer, you lose 3.80% ($38) in the spread plus $25 upfront—a total cost of $63 (6.3%) instead of the $25 fee advertised.'
+        ]
+      },
+      {
+        heading: '5. Practical Checklist for International Transfers & Travel',
+        paragraphs: [
+          'For large cross-border wires (tuition, property deposits, supplier invoices), compare at least two multi-currency fintech providers against your bank\'s total landed amount—how many units of the target currency actually arrive in the recipient\'s account after all intermediary SWIFT fees.',
+          'When withdrawing cash abroad, use an ATM attached to a major local bank, decline any on-screen "guaranteed conversion rate," and carry a debit card that reimburses out-of-network ATM surcharges.'
         ]
       }
     ],
@@ -382,6 +432,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'What is the best payment method when traveling abroad?',
         a: 'Use a travel credit card that explicitly offers zero foreign transaction fees, and always decline payment in USD when asked by foreign merchant card terminals.'
+      },
+      {
+        q: 'Are weekend currency conversions more expensive?',
+        a: 'Often yes. Global forex markets close from Friday evening to Sunday evening (EST), so many fintech apps and card issuers add a 0.5% to 1.5% weekend buffer to protect against Monday opening price gaps.'
       }
     ]
   },
@@ -559,6 +613,20 @@ export const GUIDES: GuideArticle[] = [
           'Your marginal tax rate is the highest rate paid on your last dollar of taxable income. Your effective tax rate is your actual overall tax percentage: total federal taxes paid divided by total gross earnings.',
           'For example, a single filer earning $75,000 gross salary has a marginal rate of 22%. However, after taking the standard deduction and flowing income through the 10% and 12% tiers, their actual effective federal income tax rate is only roughly 11.5% to 12.8% of their gross earnings.'
         ]
+      },
+      {
+        heading: '4. Worked Bracket Calculation on a $75,000 Single Salary',
+        paragraphs: [
+          'Start with $75,000 gross pay and subtract a $15,000 standard deduction to get $60,000 in taxable income. Under progressive tiers: the first $11,925 is taxed at 10% ($1,192.50); the next $36,550 ($11,926 to $48,475) is taxed at 12% ($4,386.00); and the remaining $11,525 ($48,476 to $60,000) is taxed at 22% ($2,535.50).',
+          'Adding those three buckets gives $8,114.00 in federal income tax—an effective federal rate of 10.82% on the $75,000 gross salary, even though the filer sits in the 22% marginal bracket. Note that FICA payroll taxes (6.2% Social Security + 1.45% Medicare = 7.65%, or $5,737.50) are assessed separately on gross wages.'
+        ]
+      },
+      {
+        heading: '5. Legal Strategies to Lower Taxable Income',
+        paragraphs: [
+          'Above-the-line and pre-tax payroll deductions reduce taxable income dollar for dollar at your highest marginal bracket. Contributing $6,000 to a traditional 401(k) and $3,000 to an HSA while in the 22% bracket trims $9,000 from taxable income, saving $1,980 in federal income tax immediately.',
+          'Note that our online Salary Calculator applies two flat percentages you choose (defaulting to 15% income tax and 7.65% FICA in the US preset) rather than running full IRS bracket tables, so you can test blended effective rates directly.'
+        ]
       }
     ],
     faqs: [
@@ -569,6 +637,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'How do pre-tax 401(k) contributions lower my tax bracket?',
         a: 'Pre-tax retirement contributions (traditional 401k, 403b, or traditional IRA) are deducted directly from your gross income before federal and state income taxes are calculated, reducing your taxable income at your highest marginal rate.'
+      },
+      {
+        q: 'Do FICA taxes use the same brackets as federal income tax?',
+        a: 'No. FICA is a flat payroll tax: 6.2% for Social Security (up to the annual wage base limit) and 1.45% for Medicare on all covered wages, with an additional 0.9% Medicare surtax above $200,000 for single filers.'
       }
     ]
   },
@@ -608,6 +680,20 @@ export const GUIDES: GuideArticle[] = [
             ['5.90%', '$2,500 Fees + GAP Insurance', '$626.75', '9.28% APR', '$2,892']
           ]
         }
+      },
+      {
+        heading: '3. How Mortgage Points and Loan Term Affect APR',
+        paragraphs: [
+          'In mortgage lending, APR also folds in lender origination fees, discount points (where 1 point equals 1% of the loan amount paid upfront to buy down the rate), and mandatory mortgage insurance. Because APR spreads upfront fees across the full 30-year term, paying 2 points ($6,400 on a $320,000 loan) might only add ~0.20% to a 30-year APR—yet if you sell or refinance in 4 years, your true annualized cost is much higher.',
+          'For short holding periods (under 5 years), ask lenders for a "zero-point, low-fee" quote alongside the standard APR sheet so you do not overpay upfront for a rate reduction you will not hold long enough to recoup.'
+        ]
+      },
+      {
+        heading: '4. Practical Steps Before Signing a Loan Estimate',
+        paragraphs: [
+          'Always get at least one pre-approval from a credit union or direct bank before visiting a car dealership. Having a written 60-month pre-approval at 6.2% APR gives you an immediate benchmark so the finance office cannot quietly mark up your buy rate by 1.5% to 2.0%.',
+          'Before signing, inspect Itemized Closing Costs or the Truth in Lending disclosure box: verify the Amount Financed, Finance Charge, Total of Payments, and APR side by side.'
+        ]
       }
     ],
     faqs: [
@@ -618,6 +704,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'Can APR be lower than the interest rate?',
         a: 'No. APR is almost always equal to or higher than the nominal interest rate because it folds financing fees into the borrowing cost equation.'
+      },
+      {
+        q: 'Does a dealer promotional 0% APR auto loan really cost 0%?',
+        a: 'Only if you do not forfeit a large manufacturer cash rebate. If choosing 0% APR requires giving up a $3,000 cash-back incentive on a $28,000 car, that $3,000 opportunity cost acts like prepaid interest—often equivalent to a 4% to 5% effective APR.'
       }
     ]
   },
@@ -659,6 +749,20 @@ export const GUIDES: GuideArticle[] = [
           title: 'The Roth Advantage',
           text: 'Notice that after 30 years, over $430,000 of the total $610,000 balance is pure investment gains. In a Roth IRA, that entire $430,000 profit is withdrawn completely tax-free.'
         }
+      },
+      {
+        heading: '3. Tax-Rate Symmetry: When Traditional Beats Roth (and Vice Versa)',
+        paragraphs: [
+          'If your marginal tax rate today is identical to your effective tax rate in retirement (for example, 22% both now and later), Traditional and Roth accounts produce the exact same after-tax spending power—provided you invest the upfront tax savings from a Traditional contribution.',
+          'Roth wins decisively when your current tax rate is lower than your expected retirement rate (early-career earners in the 10% or 12% bracket, or savers expecting higher future tax rates). Traditional 401(k) contributions win when you are in peak earning years (24%, 32%, or 35% bracket) and expect to draw down in lower brackets during retirement.'
+        ]
+      },
+      {
+        heading: '4. Practical Order of Operations for Retirement Savers',
+        paragraphs: [
+          'A widely used savings waterfall balances immediate guaranteed returns with long-term tax flexibility: (1) contribute to your workplace 401(k) up to the full employer match, (2) fund a Health Savings Account (HSA) if eligible for triple-tax-free medical growth, (3) max out a Roth IRA (using Backdoor Roth if above income limits), and (4) return to your 401(k) to raise total savings toward 15%–20% of gross income.',
+          'Carrying both pre-tax (Traditional 401k) and tax-free (Roth IRA) buckets into retirement lets you control your taxable income year by year, avoiding surprise Medicare IRMAA surcharges and keeping Social Security taxation lower.'
+        ]
       }
     ],
     faqs: [
@@ -669,6 +773,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'What is the Rule of 72 in compound investing?',
         a: 'The Rule of 72 estimates how many years it takes for your investment to double. Divide 72 by your expected annual return rate. At an 8% annual return, your money doubles approximately every 9 years (72 ÷ 8 = 9).'
+      },
+      {
+        q: 'Can I contribute to both a 401(k) and a Roth IRA in the same year?',
+        a: 'Yes. 401(k) employee deferral limits and IRA contribution limits are separate statutory buckets, so eligible savers can fund both accounts in the same tax year.'
       }
     ]
   },
@@ -707,6 +815,20 @@ export const GUIDES: GuideArticle[] = [
             ['Net True Financial Cost', '$29,540', '$37,560 (+$8,020 More Expensive)']
           ]
         }
+      },
+      {
+        heading: '3. Hidden Lease Costs: Mileage Penalties, Wear-and-Tear & Disposition Fees',
+        paragraphs: [
+          'Lease contracts cap annual driving at 10,000, 12,000, or 15,000 miles. Exceeding that allowance triggers overage penalties of $0.20 to $0.30 per mile—meaning driving 4,000 extra miles a year over a 36-month lease adds $2,400 to $3,600 in turn-in charges.',
+          'Lessee contracts also include acquisition fees ($595–$895 upfront), disposition fees ($350–$495 at turn-in if you do not lease another car from the same brand), and strict end-of-lease wear-and-tear inspections for tires, windshield chips, and dings.'
+        ]
+      },
+      {
+        heading: '4. How to Decide Using the 20/4/10 Rule',
+        paragraphs: [
+          'If you plan to keep a reliable vehicle for 7 to 10 years, buying with a 60-month (or shorter) loan almost always wins mathematically because years 6 through 10 carry zero monthly car payment while the vehicle still provides daily transportation.',
+          'Use the 20/4/10 guideline before signing: put at least 20% down (including trade-in), finance for no more than 4 years (or 5 years max on low-APR deals), and keep total monthly vehicle expenses—payment, insurance, and fuel—under 10% of gross monthly income.'
+        ]
       }
     ],
     faqs: [
@@ -717,6 +839,10 @@ export const GUIDES: GuideArticle[] = [
       {
         q: 'When does leasing make financial sense?',
         a: 'Leasing makes sense if you use the car strictly for business tax write-offs, drive under 10,000 miles per year, and prioritize always having a vehicle under manufacturer bumper-to-bumper warranty.'
+      },
+      {
+        q: 'Is buying out my car at the end of a lease a good idea?',
+        a: 'Only if the vehicle\'s current private-party market value is higher than the lease\'s contract residual buyout price. Otherwise, you are paying above market value for a used car.'
       }
     ]
   }
