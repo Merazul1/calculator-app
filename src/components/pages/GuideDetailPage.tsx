@@ -1,5 +1,6 @@
 import React from 'react';
 import { GuideArticle, GUIDES } from '../../data/guides';
+import { ToolRecord } from '../ToolRecord';
 import { PageId } from '../../types';
 import { Clock, ShieldCheck, ArrowLeft, ArrowRight, Calculator, HelpCircle, CheckCircle2, Bookmark } from 'lucide-react';
 
@@ -152,6 +153,8 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ slug, onNaviga
           </section>
         ))}
       </div>
+
+      <ToolRecord toolId={guide.toolPath.replace(/^\//, '')} />
 
       {/* Frequently Asked Questions */}
       {guide.faqs && guide.faqs.length > 0 && (

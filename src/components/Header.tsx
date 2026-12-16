@@ -111,7 +111,7 @@ export const Header: React.FC<HeaderProps> = ({
                   <div className="px-3 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">
                     Select Language / Idioma / اللغة
                   </div>
-                  {LANGUAGES.map((lang) => (
+                  {LANGUAGES.filter((lang) => lang.code === 'en' || lang.code === 'es').map((lang) => (
                     <a
                       key={lang.code}
                       href={buildPath(lang.code, currentPage)}

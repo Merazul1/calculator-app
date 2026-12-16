@@ -3,6 +3,16 @@
   <url>
     <loc>https://smartcalclab.com/</loc>
     <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
+  </url>
+  <url>
+    <loc>https://smartcalclab.com/es</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://smartcalclab.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://smartcalclab.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://smartcalclab.com/"/>
   </url>
   <url>
     <loc>https://smartcalclab.com/salary</loc>

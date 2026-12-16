@@ -5,7 +5,7 @@ const SITE = 'https://smartcalclab.com'
 const LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ar', 'hi']
 const LOCALIZED = ['', 'salary', 'loan', 'autoloan', 'currency', 'bmi', 'percentage', 'compound']
 // Keep aligned with ES_INDEXABLE / isIndexable in src/lib/routes.ts
-const ES_INDEXABLE = ['loan', 'compound']
+const ES_INDEXABLE = ['', 'loan', 'compound']
 const indexable = (l, p) => l === 'en' || (l === 'es' && ES_INDEXABLE.includes(p))
 
 // Read all guide slugs directly from src/data/guides.ts so sitemap never misses a guide

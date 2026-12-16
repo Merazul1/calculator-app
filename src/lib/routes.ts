@@ -73,7 +73,7 @@ export const absUrl = (lang: Language, page: PageId, guideSlug: string | null = 
 // Only languages with full, hand-written articles are indexable. Everything else stays usable
 // for visitors (language switcher) but is noindex + out of the sitemap, so Google/AdSense
 // see fewer, deeper pages instead of ~40 thin translated copies.
-const ES_INDEXABLE: PageId[] = ['loan', 'compound', 'indexfunds'];
+const ES_INDEXABLE: PageId[] = ['home', 'loan', 'compound', 'indexfunds'];
 export const isIndexable = (lang: Language, page: PageId): boolean =>
   lang === 'en' || (lang === 'es' && ES_INDEXABLE.includes(page)) || !isLocalizedPage(page);
 export const indexableLangs = (page: PageId): Language[] =>

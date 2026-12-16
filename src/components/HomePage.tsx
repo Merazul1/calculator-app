@@ -46,7 +46,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       <section className="text-center py-8 sm:py-12 max-w-4xl mx-auto px-4">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 text-blue-700 dark:text-blue-300 text-xs font-bold uppercase tracking-wider mb-4 animate-in fade-in duration-300">
           <Sparkles className="w-3.5 h-3.5" />
-          <span>Multilingual High-Precision Utility Suite</span>
+          <span>Formulas, worked examples, and the limits of each tool</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-tight sm:leading-none mb-4">
@@ -54,7 +54,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </h1>
 
         <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl mx-auto mb-8 leading-relaxed">
-          Free calculators for mortgages, live currencies, body mass index, percentages, and take-home salary. Fast, private, and 100% free with no registration required.
+          Seven free calculators for mortgages, car loans, salary, compound growth, currency, BMI, and percentages. Each page states the formula, a figure you can check by hand, and what the tool does not calculate.
         </p>
 
         {/* Search Bar */}
@@ -91,6 +91,8 @@ export const HomePage: React.FC<HomePageProps> = ({
           ))}
         </div>
       </section>
+
+      <HomeValueSection currentLang={currentLang} onNavigate={onNavigate} />
 
       {/* Top Banner AdSlot */}
       <AdSlot currentLang={currentLang} format="leaderboard" />
@@ -160,8 +162,6 @@ export const HomePage: React.FC<HomePageProps> = ({
         )}
       </section>
 
-      <HomeValueSection currentLang={currentLang} onNavigate={onNavigate} />
-
       {/* Featured Educational Guides & Research Hub */}
       <section className="space-y-6 pt-4">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
@@ -189,7 +189,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {GUIDES.slice(0, 3).map((guide) => (
+          {GUIDES.map((guide) => (
             <article
               key={guide.slug}
               className="flex flex-col justify-between p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-blue-300 dark:hover:border-blue-700 transition-all group"
@@ -209,10 +209,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
-                <span className="text-[11px] text-slate-400 truncate max-w-[170px]">
-                  🛡️ {guide.reviewedBy.split('&')[0]}
-                </span>
+              <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-end text-xs">
                 <button
                   onClick={() => onSelectGuide ? onSelectGuide(guide.slug) : (onNavigate && onNavigate('guides'))}
                   className="font-bold text-blue-600 dark:text-blue-400 hover:underline inline-flex items-center gap-1 cursor-pointer"
@@ -293,10 +290,10 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
               <div className="space-y-1.5">
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  Which languages does SmartCalcLab support?
+                  Which pages are written in Spanish?
                 </h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  SmartCalcLab supports English, Spanish, Portuguese, French, German, Arabic, and Hindi, adapting currency symbols and number formatting for each region.
+                  The mortgage calculator, the compound-interest calculator, and the index-fund calculator have full Spanish explanations. Salary, auto loan, currency, BMI, and percentage pages are published in English so the site is not a set of thin translated copies.
                 </p>
               </div>
             </div>
@@ -309,17 +306,17 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="max-w-3xl mx-auto text-center space-y-4">
           <div className="inline-flex items-center gap-2 text-blue-300 text-xs font-bold uppercase tracking-wider">
             <Globe2 className="w-4 h-4" />
-            <span>International Financial &amp; Metric Standards</span>
+            <span>English and Spanish</span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
-            Available in Global Languages &amp; Regional Formats
+            English site, with three Spanish guides
           </h3>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            The same calculators, with the page language and currency symbol switched. The formulas and worked examples are written out in English.
+            Spanish covers the loan calculator, compound interest, and index funds. The other tools stay in English, with the formula and a worked example on each page.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
-            {LANGUAGES.map((lang) => (
+          <div className="grid grid-cols-2 gap-3 pt-4 max-w-md mx-auto">
+            {LANGUAGES.filter((lang) => lang.code === 'en' || lang.code === 'es').map((lang) => (
               <button
                 key={lang.code}
                 onClick={() => onSelectLang(lang.code)}

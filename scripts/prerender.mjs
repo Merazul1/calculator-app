@@ -5,6 +5,34 @@ import { TRANSLATIONS } from '../src/translations/index.ts'
 import { GUIDES as FULL_GUIDES } from '../src/data/guides.ts'
 import { TOOL_NOTES, METHOD_INTRO, METHOD_UPDATED, HOME_NOTES } from '../src/data/calculatorNotes.ts'
 
+const toolNoteHtml = (id) => {
+  const note = TOOL_NOTES.find((item) => item.id === id)
+  if (!note) return ''
+  const items = (list) => list.map((item) => `<li style="margin-bottom: 0.35rem;">${item}</li>`).join('')
+  const table = note.table
+    ? `<div style="overflow-x: auto; margin: 1rem 0; border: 1px solid #e2e8f0; border-radius: 0.75rem;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+          <thead><tr style="background: #f8fafc;">${note.table.headers.map((h) => `<th style="padding: 0.7rem 1rem;">${h}</th>`).join('')}</tr></thead>
+          <tbody>${note.table.rows.map((row) => `<tr style="border-top: 1px solid #e2e8f0;">${row.map((cell) => `<td style="padding: 0.7rem 1rem;">${cell}</td>`).join('')}</tr>`).join('')}</tbody>
+        </table>
+      </div>`
+    : ''
+  const sources = note.sources.map((source) => `<a href="${source.href}" style="color: #2563eb;">${source.label}</a>`).join(' · ')
+  return `<section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 2rem; margin-bottom: 2rem;">
+    <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin-bottom: 0.75rem;">What this calculator includes, and what it leaves out</h2>
+    <p style="font-size: 1rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">The figures below come from the formula on this page. They are planning numbers, not a lender quote, a paycheck, or a diagnosis.</p>
+    <p style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #0f172a; color: #fde68a; padding: 1rem; border-radius: 0.75rem; font-size: 0.875rem; line-height: 1.6;">${note.formula}</p>
+    <h3 style="font-size: 1.05rem; margin: 1.25rem 0 0.4rem;">Included</h3>
+    <ul style="color: #334155; line-height: 1.6;">${items(note.does)}</ul>
+    <h3 style="font-size: 1.05rem; margin: 1.25rem 0 0.4rem;">Left out</h3>
+    <ul style="color: #334155; line-height: 1.6;">${items(note.doesNot)}</ul>
+    <h3 style="font-size: 1.05rem; margin: 1.25rem 0 0.4rem;">${note.exampleTitle}</h3>
+    ${note.example.map((para) => `<p style="font-size: 1rem; color: #334155; line-height: 1.7; margin-bottom: 0.75rem;">${para}</p>`).join('')}
+    ${table}
+    <p style="font-size: 0.875rem; color: #64748b;">Sources: ${sources}</p>
+  </section>`
+}
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
 const distDir = path.resolve(rootDir, 'dist')
@@ -721,6 +749,7 @@ for (const tool of TOOLS) {
         </section>
 
         ${articleBodyHtml}
+        ${toolNoteHtml(tool.key)}
       </main>
 
       <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-8 px-6 text-sm text-slate-500">
@@ -1046,6 +1075,8 @@ for (const guide of FULL_GUIDES) {
       </section>`
   }).join('')
 
+  const guideNoteHtml = toolNoteHtml(String(guide.toolPath || '').replace(/^\//, ''))
+
   const faqsHtml = guide.faqs?.length
     ? `<section style="margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid #e2e8f0;">
         <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; margin-bottom: 1rem;">Frequently Asked Questions</h2>
@@ -1140,6 +1171,7 @@ for (const guide of FULL_GUIDES) {
         <!-- Article Body Content -->
         <article style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2.5rem; margin-bottom: 2.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
           ${sectionsHtml}
+          ${guideNoteHtml}
           ${faqsHtml}
         </article>
 
@@ -1550,7 +1582,7 @@ const langPath = (l, page) => (l === 'en' ? (page ? `/${page}` : '/') : page ? `
 const langUrl = (l, page) => SITE + langPath(l, page)
 const attr = (str) => String(str).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 const ES_INDEXABLE = ['loan', 'compound']
-const isIndexable = (l, page) => l === 'en' || (l === 'es' && ES_INDEXABLE.includes(page))
+const isIndexable = (l, page) => l === 'en' || (l === 'es' && (page === '' || ES_INDEXABLE.includes(page)))
 const hreflangTags = (page) =>
   [...LANGS.filter((l) => isIndexable(l, page)).map((l) => [l, langUrl(l, page)]), ['x-default', langUrl('en', page)]]
     .map(([l, href]) => `    <link rel="alternate" hreflang="${l}" href="${href}" data-dynamic-hreflang="true" />`)
@@ -1568,7 +1600,7 @@ const LABELS = {
 // Localized crawlable header: real <a href> to /es/loan etc.
 const langHeader = (lang) => {
   const t = TRANSLATIONS[lang]
-  const links = TOOL_KEYS.map(
+  const links = TOOL_KEYS.filter((k) => isIndexable(lang, k)).map(
     (k) => `<a href="${langPath(lang, k)}" style="color: #475569; text-decoration: none; font-weight: 500;">${t.tools[k].name.split('(')[0].trim()}</a>`
   ).join('\n            ')
   return `<header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 py-4 px-6">
@@ -1621,6 +1653,7 @@ for (const lang of NON_EN) {
 const ALL_LANG_PAGES = [...MULTILINGUAL_PAGES, ...GENERATED_PAGES]
 
 for (const p of ALL_LANG_PAGES) {
+  if (!isIndexable(p.lang, p.toolKey)) continue
   const L = LABELS[p.lang]
   {
     const tr = TRANSLATIONS[p.lang]
@@ -1794,8 +1827,9 @@ for (const p of ALL_LANG_PAGES) {
   console.log(`[prerender] Rendered: /${p.lang}/${p.toolKey}`)
 }
 
-// 6. Language home pages: /es /pt /fr /de /ar /hi
+// 6. Spanish home only. Other language homes were thin copies of the same tools.
 for (const lang of NON_EN) {
+  if (lang !== 'es') continue
   const t = TRANSLATIONS[lang]
   const L = LABELS[lang]
   const title = `${t.siteName} - ${t.tagline}`
@@ -1810,7 +1844,7 @@ for (const lang of NON_EN) {
   html = html.replace(/<meta property="og:url" content=".*?" \/>/, () => `<meta property="og:url" content="${langUrl(lang, '')}" />`)
   html = html.replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="${langUrl(lang, '')}" />`)
   html = html.replace('</head>', `${hreflangTags('')}\n  </head>`)
-  const cards = TOOL_KEYS.map(
+  const cards = TOOL_KEYS.filter((k) => isIndexable(lang, k)).map(
     (k) => `<div style="padding: 1.5rem; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem;">
         <h3 style="font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem;"><a href="${langPath(lang, k)}" style="color: #2563eb; text-decoration: none;">${t.tools[k].name}</a></h3>
         <p style="font-size: 0.875rem; color: #475569;">${t.tools[k].shortDesc}</p>

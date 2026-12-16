@@ -209,9 +209,13 @@ export const TOOL_NOTES: ToolNote[] = [
 export const HOME_NOTES: Record<string, string[]> = {
   en: [],
   es: [
-    'Las calculadoras se ejecutan en el navegador y sirven para planificar. No sustituyen una oferta del banco, una nómina oficial ni un diagnóstico.',
-    'Una hipoteca de 320.000 $ al 6,5 % a 30 años da una cuota de capital e intereses de 2.022,62 $. En el primer año se pagan 20.694,69 $ de intereses y solo 3.576,72 $ de capital. El saldo al cerrar el año es 316.423,28 $.',
-    'El sueldo neto resta los dos porcentajes que tú escribes. El preajuste de Estados Unidos es 15 % y 7,65 %: 60.000 $ quedan en 46.410 $. No consulta tramos del IRPF ni de la IRS. Una persona de 175 cm y 72 kg tiene un IMC de 23,51, dentro de la banda 18,5–24,9 de la OMS.',
+    'SmartCalcLab publica la fórmula de cada calculadora, un ejemplo que se puede repetir a mano y la lista de lo que el cálculo deja fuera. Sirve para planificar. No es una oferta de hipoteca, una nómina ni un diagnóstico.',
+    'En español hay tres textos largos: la calculadora de préstamos, la de interés compuesto y la de fondos indexados (comisión TER e inflación). Salario, préstamo del coche, divisas, IMC y porcentajes se explican en inglés en la página de cada herramienta.',
+    'Hipoteca de ejemplo. Un préstamo de 320.000 dólares al 6,5 % a 30 años tiene una cuota de capital e intereses de 2.022,62 dólares. El primer mes, 1.733,33 dólares son intereses y 289,29 dólares son capital. En el año 1 se pagan 20.694,69 dólares de intereses y 3.576,72 dólares de capital. El saldo al cerrar el año es 316.423,28 dólares. Con una entrada del 20 % no se suma el seguro hipotecario privado. Si la entrada baja del 20 %, la herramienta añade una estimación fija del 0,6 % anual del préstamo, no la prima que cotizaría un banco.',
+    'Interés compuesto. La calculadora general capitaliza la aportación mensual con la tasa que escribes y no descuenta comisiones ni inflación. La calculadora de fondos indexados sí resta el TER mes a mes y muestra el valor real después de inflación. Con 5.000 euros iniciales y 300 euros al mes al 8 % bruto, un fondo al 0,20 % de TER llega a unos 480.880 euros en 30 años, frente a unos 348.622 euros si la comisión es del 1,75 %.',
+    'Salario. El neto es el bruto menos los dos porcentajes que indicas. El preajuste de Estados Unidos es 15 % de impuesto y 7,65 % de cotización: 60.000 dólares quedan en 46.410. No consulta tramos del IRS ni del IRPF, ni la deducción estándar, ni un plan de pensiones.',
+    'IMC. La fórmula es el peso en kilos dividido por la estatura en metros al cuadrado, con los cortes de la OMS para adultos. 175 cm y 72 kg dan 23,51, dentro de 18,5–24,9. No distingue músculo de grasa y no es un diagnóstico.',
+    'Si la cifra va a un contrato, una declaración o una consulta médica, confírmala con el prestamista, la nómina o un profesional. Correcciones: contact@smartcalclab.com.',
   ],
   pt: [
     'As calculadoras rodam no navegador e servem para planejar. Não substituem uma proposta de crédito, um holerite oficial nem um diagnóstico.',

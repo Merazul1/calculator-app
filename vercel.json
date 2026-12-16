@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/:lang(pt|fr|de|ar|hi)/:page(salary|loan|autoloan|currency|bmi|percentage|compound)",
+      "destination": "/:page",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(pt|fr|de|ar|hi)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(pt|fr|de|ar|hi)/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/es/:page(salary|autoloan|currency|bmi|percentage)",
+      "destination": "/:page",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {

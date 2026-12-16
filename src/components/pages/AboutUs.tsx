@@ -48,7 +48,7 @@ export const AboutUs: React.FC<AboutUsProps> = ({ currentLang }) => {
           <Users className="w-6 h-6 text-emerald-600 dark:text-emerald-400 mb-3" />
           <h3 className="font-bold text-slate-900 dark:text-white mb-2">Global &amp; Multilingual</h3>
           <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            Available natively in 7 major global languages (English, Spanish, Portuguese, French, German, Arabic, and Hindi) with native RTL support.
+            Published in English. Mortgage, compound interest, and index-fund pages also have full Spanish write-ups. Other languages are not published as separate copies of the same tools.
           </p>
         </div>
       </div>

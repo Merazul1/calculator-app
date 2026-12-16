@@ -7,7 +7,8 @@ import { HomePage } from './components/HomePage';
 import { AdSlot } from './components/AdSlot';
 import { SEOContentSection } from './components/SEOContentSection';
 import { SEOHead } from './components/SEOHead';
-import { parseRoute, buildPath } from './lib/routes';
+import { parseRoute, buildPath, isIndexable, isLocalizedPage } from './lib/routes';
+import { ToolRecord } from './components/ToolRecord';
 
 // Lazy-loaded Calculator components for fast initial load
 const LoanCalculator = lazy(() => import('./components/calculators/LoanCalculator').then(m => ({ default: m.LoanCalculator })));
@@ -146,9 +147,28 @@ export default function App() {
 
   // Language switch updates the URL: /loan <-> /es/loan
   const handleSelectLang = (lang: Language) => {
-    setCurrentLang(lang);
-    pushIfNew(buildPath(lang, currentPage, activeGuideSlug), { page: currentPage, lang });
+    const nextLang: Language = lang === 'es' ? 'es' : 'en';
+    let page = currentPage;
+    if (nextLang === 'es' && isLocalizedPage(page) && !isIndexable('es', page)) {
+      page = 'home';
+    }
+    setCurrentLang(nextLang);
+    setCurrentPage(page);
+    pushIfNew(buildPath(nextLang, page, page === 'guides' ? activeGuideSlug : null), { page, lang: nextLang });
   };
+
+  useEffect(() => {
+    if (currentLang !== 'en' && currentLang !== 'es') {
+      const page = currentPage;
+      setCurrentLang('en');
+      pushIfNew(buildPath('en', page, activeGuideSlug), { page, lang: 'en' });
+      return;
+    }
+    if (currentLang === 'es' && isLocalizedPage(currentPage) && !isIndexable('es', currentPage)) {
+      setCurrentLang('en');
+      pushIfNew(buildPath('en', currentPage), { page: currentPage, lang: 'en' });
+    }
+  }, [currentLang, currentPage, activeGuideSlug]);
 
   const isToolPage = [
     'loan',
@@ -222,6 +242,8 @@ export default function App() {
               {currentPage === 'percentage' && <PercentageCalculator currentLang={currentLang} />}
               {currentPage === 'compound' && <CompoundInterestCalculator currentLang={currentLang} />}
               {currentPage === 'salary' && <SalaryCalculator currentLang={currentLang} />}
+
+              {currentLang === 'en' && <ToolRecord toolId={currentPage} />}
 
               {/* In-Article Mid Ad Unit */}
               <AdSlot currentLang={currentLang} format="in-article" />
