@@ -14,13 +14,11 @@ SmartCalcLab (https://smartcalclab.com) is a high-speed, client-side calculator 
 - [Live Currency Converter](https://smartcalclab.com/currency): Real-time foreign exchange rates for USD, EUR, GBP, MXN, SAR, AED, INR, and global fiat currencies.
 - [Percentage & Discount Calculator](https://smartcalclab.com/percentage): Solves percentage increase/decrease, retail shopping discounts, and local sales tax.
 
-## Supported Languages
+## Guides, Methodology & Multilingual Pages
 
-SmartCalcLab supports 7 global languages with self-referencing canonical URLs and hreflang annotations:
-- English: https://smartcalclab.com/?lang=en
-- Spanish: https://smartcalclab.com/?lang=es
-- Portuguese: https://smartcalclab.com/?lang=pt
-- French: https://smartcalclab.com/?lang=fr
-- German: https://smartcalclab.com/?lang=de
-- Arabic: https://smartcalclab.com/?lang=ar
-- Hindi: https://smartcalclab.com/?lang=hi
+- [How the Calculators Work (Methodology)](https://smartcalclab.com/methodology): Exact formulas, worked examples, and documented limitations for all 7 tools.
+- [Financial & Health Guides Hub](https://smartcalclab.com/guides): 12 in-depth guides covering mortgage PITI, refinancing, taxes, auto financing, compound growth, currency spreads, and BMI.
+- [English Calculators](https://smartcalclab.com/): Full suite of 7 calculators and 12 guides.
+- [Calculadora de Préstamos (Español)](https://smartcalclab.com/es/loan): Spanish mortgage & loan calculator with amortization guide.
+- [Calculadora de Interés Compuesto (Español)](https://smartcalclab.com/es/compound): Spanish compound interest simulator & guide.
+- [Calculadora de Fondos Indexados (Español)](https://smartcalclab.com/es/calculadora-fondos-indexados): Spanish index fund TER & inflation simulator.

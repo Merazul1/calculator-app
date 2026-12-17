@@ -38,7 +38,7 @@ for (const expected of [
   'Understanding Mortgage Amortization &amp; PITI (Principal, Interest, Taxes &amp; Insurance) — Complete 2026 Guide',
   'Gross Pay vs. Net Pay: Complete 2026 Paycheck &amp; Tax Withholding Breakdown',
   "How Car Financing &amp; Auto Loan APR Works: A Complete Buyer's Guide",
-  'Available in Global Languages &amp; Regional Formats',
+  'English site, with three Spanish guides',
 ]) {
   if (!html.includes(expected)) {
     console.error(`Missing static HTML content: ${expected}`);

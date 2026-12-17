@@ -106,7 +106,7 @@ if (!esCanonMatch || esCanonMatch[1] !== 'https://smartcalclab.com/es/loan') {
   allPassed = false;
 }
 
-for (const slug of ['loan.html', 'es/loan.html', 'es/compound.html', 'es/calculadora-fondos-indexados.html', 'methodology.html']) {
+for (const slug of ['loan.html', 'es/loan.html', 'es/compound.html', 'es/calculadora-fondos-indexados.html', 'es.html', 'methodology.html']) {
   const html = fs.readFileSync(path.resolve(distDir, slug), 'utf-8');
   if (!html.includes('content="index, follow')) {
     console.error(`[ERROR] Indexable page ${slug} is missing index, follow robots meta!`);
@@ -114,14 +114,17 @@ for (const slug of ['loan.html', 'es/loan.html', 'es/compound.html', 'es/calcula
   }
 }
 
-for (const slug of ['de/loan.html', 'es/salary.html', 'es.html', 'pt/compound.html', 'fr.html']) {
+for (const slug of ['privacy.html', 'terms.html', 'disclaimer.html', 'contact.html']) {
   const html = fs.readFileSync(path.resolve(distDir, slug), 'utf-8');
   if (!html.includes('content="noindex, follow"')) {
-    console.error(`[ERROR] Thin page ${slug} is missing noindex, follow robots meta!`);
+    console.error(`[ERROR] Noindex page ${slug} is missing noindex, follow robots meta!`);
     allPassed = false;
   }
-  if (/rel="alternate" hreflang=/.test(html)) {
-    console.error(`[ERROR] Thin page ${slug} still contains hreflang alternates!`);
+}
+
+for (const removed of ['de/loan.html', 'es/salary.html', 'pt/compound.html', 'fr.html']) {
+  if (fs.existsSync(path.resolve(distDir, removed))) {
+    console.error(`[ERROR] Dropped thin page ${removed} still exists in dist!`);
     allPassed = false;
   }
 }
