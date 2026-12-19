@@ -756,7 +756,7 @@ for (const tool of TOOLS) {
         <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
           <div>
             <strong style="color: #0f172a;">SmartCalcLab</strong> — 100% Free Financial, Health &amp; Daily Multi-Calculators.
-            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. All calculations execute client-side with zero data tracking.</p>
+            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. Calculations run in your browser and your inputs are not sent to our servers. Ads may use cookies.</p>
           </div>
           <div style="display: flex; gap: 1.25rem; font-size: 0.8125rem;">
             <a href="/guides" style="color: #4f46e5; text-decoration: none; font-weight: 600;">Guides</a>
@@ -789,6 +789,15 @@ for (const tool of TOOLS) {
     }
     const jsonLdRegex = /<script type="application\/ld\+json">[\s\S]*?<\/script>/
     html = html.replace(jsonLdRegex, `<script type="application/ld+json">\n${JSON.stringify(faqSchema, null, 2)}\n    </script>`)
+  }
+
+  // Per-page modified date from the visible "Last updated" byline (keeps meta and page text consistent)
+  const lastUpdated = articleData?.articleHtml?.match(/Last updated:\s*([A-Za-z]+ \d{1,2}, \d{4})/)
+  if (lastUpdated) {
+    const parsed = new Date(lastUpdated[1] + ' UTC')
+    if (!Number.isNaN(parsed.getTime())) {
+      html = html.replace(/(<meta property="article:modified_time" content=")[^"]*(")/, `$1${parsed.toISOString().slice(0, 10)}T00:00:00Z$2`)
+    }
   }
 
   html = replaceRoot(html, contentHtml)
@@ -834,7 +843,7 @@ for (const page of LEGAL_PAGES) {
         <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
           <div>
             <strong style="color: #0f172a;">SmartCalcLab</strong> — 100% Free Financial, Health & Daily Multi-Calculators.
-            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. All calculations execute client-side with zero data tracking.</p>
+            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. Calculations run in your browser and your inputs are not sent to our servers. Ads may use cookies.</p>
           </div>
           <div style="display: flex; gap: 1.25rem; font-size: 0.8125rem;">
             <a href="/guides" style="color: #4f46e5; text-decoration: none; font-weight: 600;">Guides</a>
@@ -1005,7 +1014,7 @@ for (const page of LEGAL_PAGES) {
         <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
           <div>
             <strong style="color: #0f172a;">SmartCalcLab</strong> — 100% Free Financial, Health & Daily Multi-Calculators.
-            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. All calculations execute client-side with zero data tracking.</p>
+            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. Calculations run in your browser and your inputs are not sent to our servers. Ads may use cookies.</p>
           </div>
           <div style="display: flex; gap: 1.25rem; font-size: 0.8125rem;">
             <a href="/guides" style="color: #2563eb; text-decoration: none; font-weight: 600;">Guides</a>
@@ -1187,7 +1196,7 @@ for (const guide of FULL_GUIDES) {
         <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
           <div>
             <strong style="color: #0f172a;">SmartCalcLab</strong> — 100% Free Financial, Health & Daily Multi-Calculators.
-            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. All calculations execute client-side with zero data tracking.</p>
+            <p style="font-size: 0.75rem; margin-top: 0.35rem;">© 2026 SmartCalcLab. Calculations run in your browser and your inputs are not sent to our servers. Ads may use cookies.</p>
           </div>
           <div style="display: flex; gap: 1.25rem; font-size: 0.8125rem;">
             <a href="/guides" style="color: #2563eb; text-decoration: none; font-weight: 600;">Guides</a>

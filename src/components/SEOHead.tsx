@@ -63,7 +63,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
     let title = currentLang === 'en'
       ? 'SmartCalcLab - Free Finance, Health & Math Calculators'
       : `${t.siteName} - ${t.tagline}`;
-    let desc = 'Free online calculators for mortgage loans, car payments, live currency exchange, BMI (kg & cm), and annual to gross salary in 7 global languages.';
+    let desc = 'Free online calculators for mortgage loans, car payments, live currency exchange, BMI (kg & cm), and annual to gross salary, in English and Spanish.';
 
     if (currentPage === 'indexfunds') {
       title = 'Calculadora de Fondos Indexados | SmartCalcLab Español';
@@ -234,7 +234,8 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
             '@type': 'SoftwareApplication',
             'name': tool.name,
             'operatingSystem': 'All',
-            'applicationCategory': 'UtilitiesApplication',
+            'applicationCategory': currentPage === 'bmi' ? 'HealthApplication' : currentPage === 'percentage' ? 'UtilitiesApplication' : 'FinanceApplication',
+            'author': { '@type': 'Person', 'name': 'Merazul Khan', 'url': SITE + '/about' },
             'description': tool.shortDesc,
             'offers': {
               '@type': 'Offer',
@@ -258,18 +259,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ currentLang, currentPage, guid
                 'item': canonicalUrl,
               },
             ],
-          },
-          {
-            '@type': 'FAQPage',
-            'mainEntity': tool.seo.faqs.map((faq) => ({
-              '@type': 'Question',
-              'name': faq.q,
-              'acceptedAnswer': {
-                '@type': 'Answer',
-                'text': faq.a,
-              },
-            })),
-          },
+          }
         ],
       };
       schemaScript.textContent = JSON.stringify(faqSchema);

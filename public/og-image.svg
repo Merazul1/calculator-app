@@ -11,6 +11,6 @@
   <text x="110" y="255" fill="#ffffff" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">Free Finance, Health</text>
   <text x="110" y="325" fill="#ffffff" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800">&amp; Math Calculators</text>
   <text x="110" y="405" fill="#cbd5e1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="28" font-weight="400">Mortgage PITI · Auto Loan · Salary · Compound Interest · Currency · BMI</text>
-  <rect x="110" y="460" width="330" height="56" rx="14" fill="#2563eb" />
-  <text x="275" y="497" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">100% Free · 7 Languages</text>
+  <rect x="110" y="460" width="400" height="56" rx="14" fill="#2563eb" />
+  <text x="310" y="497" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">100% Free · English &amp; Spanish</text>
 </svg>

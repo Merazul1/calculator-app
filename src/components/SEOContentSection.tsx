@@ -26,7 +26,7 @@ export const SEOContentSection: React.FC<SEOContentSectionProps> = ({ seo }) => 
           <div className="flex items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400">
             <span>Last Recalibrated: <strong className="text-slate-800 dark:text-slate-200">November 2026</strong></span>
             <span>•</span>
-            <span>Standards: <strong className="text-slate-800 dark:text-slate-200">CFPB / WHO / IRS Benchmarks</strong></span>
+            <span>Sources: <strong className="text-slate-800 dark:text-slate-200">CFPB / WHO / IRS</strong></span>
           </div>
         </div>
 

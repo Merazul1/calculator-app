@@ -235,7 +235,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 How accurate are SmartCalcLab&apos;s online calculators?
               </h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                SmartCalcLab calculators use standard CFPB, IRS, and WHO formulas executed locally in your browser with zero server tracking. Every principal-and-interest mortgage calculation matches published amortization tables to the cent.
+                SmartCalcLab calculators use standard published formulas (amortization, WHO BMI bands, and a flat tax rate you enter for salary) and run in your browser, so your inputs are not sent to our servers. Every principal-and-interest mortgage calculation matches published amortization tables to the cent.
               </p>
             </article>
 
